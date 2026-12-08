@@ -48,11 +48,11 @@
    "cod": "CCL",
    "orden": 5,
    "nom": {
-    "es": "Café filtrado · Batch Brew",
-    "en": "Batch Brew Coffee",
-    "pt": "Café filtrado · Batch Brew",
-    "fr": "Café filtre · Batch Brew",
-    "it": "Caffè filtro · Batch Brew"
+    "es": "Café caliente",
+    "en": "Hot Coffee",
+    "pt": "Café quente",
+    "fr": "Café chaud",
+    "it": "Caffè caldo"
    }
   },
   {
@@ -70,11 +70,11 @@
    "cod": "CFR",
    "orden": 7,
    "nom": {
-    "es": "Café frío · Cold Brew",
-    "en": "Cold Brew Coffee",
-    "pt": "Café gelado · Cold Brew",
-    "fr": "Café froid · Cold Brew",
-    "it": "Caffè freddo · Cold Brew"
+    "es": "Café frío",
+    "en": "Iced Coffee",
+    "pt": "Café gelado",
+    "fr": "Café froid",
+    "it": "Caffè freddo"
    }
   },
   {
