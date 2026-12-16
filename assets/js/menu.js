@@ -632,6 +632,46 @@ function moverCarrusel(car, izq){
 }
 
 /* ---------- render principal ---------- */
+/* Orden en que se MUESTRA el menú (2026-12-16): primero la comida, después las
+   bebidas, juntando categorías chicas. Es solo presentación: los productos siguen
+   con su categoría de la planilla. Cada grupo toma primero sus "ids" y después
+   lo que quede de sus "cats"; una categoría no listada acá se muestra al final. */
+const SALADO = {es:'Salado',en:'Savoury',pt:'Salgado',fr:'Salé',it:'Salato'};
+const DULCE = {es:'Dulce',en:'Sweet',pt:'Doce',fr:'Sucré',it:'Dolce'};
+const SECCIONES = [
+ {id:'DYM', grupos:[{cats:['DYM']}]},
+ {id:'ACOMP', nom:{es:'Para acompañar',en:'On the side',pt:'Para acompanhar',fr:'Pour accompagner',it:'Per accompagnare'},
+  grupos:[{ids:['DEL004','DEL006','DEL003'], cats:['DEL']}]},
+ {id:'BRUNCH', nom:{es:'Brunch',en:'Brunch',pt:'Brunch',fr:'Brunch',it:'Brunch'},
+  grupos:[{ancla:'SAT', nom:SALADO, ids:['DEL001'], cats:['SAT']}, {ancla:'DULCE', nom:DULCE, ids:['DEL010','DEL002']}]},
+ {id:'TYT', grupos:[{cats:['TYT']}]},
+ {id:'TE', nom:{es:'Té',en:'Tea',pt:'Chá',fr:'Thé',it:'Tè'},
+  grupos:[{cats:['BLE']}, {cats:['TEH']}, {cats:['TIS']}]},
+ {id:'CAFE', nom:{es:'Café',en:'Coffee',pt:'Café',fr:'Café',it:'Caffè'},
+  grupos:[{cats:['CCL'], orden:['CCL001','CCL002','CCL004','CCL003','CCL006','CCL005','CCL007']}, {cats:['ESP']}]},
+ {id:'FRIOS', nom:{es:'Bebidas frías',en:'Cold drinks',pt:'Bebidas geladas',fr:'Boissons fraîches',it:'Bibite fresche'},
+  grupos:[{cats:['CFR']}, {cats:['BYJ']}]},
+ {id:'STC', grupos:[{cats:['STC']}]},
+];
+function armarSecciones(){
+  const usados=new Set();
+  const tomar=lista=>{ lista.forEach(p=>usados.add(p.id)); return lista; };
+  /* primero los "ids" de todos los grupos, para que ninguna "cats" se los lleve */
+  const porId=new Map();
+  SECCIONES.forEach(s=>s.grupos.forEach(g=>porId.set(g, tomar((g.ids||[]).map(id=>PRODS.find(p=>p.id===id)).filter(Boolean)))));
+  const extra=CATS.filter(c=>!SECCIONES.some(s=>s.grupos.some(g=>(g.cats||[]).includes(c.cod))))
+    .map(c=>({id:c.cod, grupos:[{cats:[c.cod]}]}));
+  return SECCIONES.concat(extra).map(s=>{
+    const grupos=s.grupos.map(g=>{
+      const items=(porId.get(g)||[]).concat(tomar(PRODS.filter(p=>!usados.has(p.id) && (g.cats||[]).includes(p.cat))));
+      if(g.orden){ const pos=p=>{ const i=g.orden.indexOf(p.id); return i<0?g.orden.length:i; }; items.sort((a,b)=>pos(a)-pos(b)); }
+      const cat=CATS.find(c=>c.cod===(g.cats||[])[0]);
+      return {g, items, cat, ancla:g.ancla||(cat&&cat.cod), nom:g.nom||(cat&&cat.nom)};
+    }).filter(x=>x.items.length);
+    const nom=s.nom||(grupos[0]&&grupos[0].cat&&grupos[0].cat.nom);
+    return {id:s.id, nom, grupos};
+  }).filter(s=>s.grupos.length);
+}
 function render(){
   document.documentElement.lang=lang;
   document.title=UI.title[lang];
@@ -677,7 +717,8 @@ function render(){
   $('pistaDetalle').textContent=UI.pistaDetalle[lang];
   textoBotonAuto();
   $('buscarLimpiar').setAttribute('aria-label', UI.buscarLimpiar[lang]);
-  $('navcat').innerHTML=CATS.map(c=>`<a href="#${esc(c.cod)}">${esc(c.nom[lang])}</a>`).join('');
+  const secciones=armarSecciones();
+  $('navcat').innerHTML=secciones.map(s=>`<a href="#${esc(s.id)}">${esc(s.nom[lang])}</a>`).join('');
   /* carrusel destacados -- 4 tarjetas, no 7 (ver dirección de
      simplificación editorial): los primeros 4 en el orden actual de
      "destacado" en el Excel, sin reordenar ni inventar cuáles son. El
@@ -706,19 +747,25 @@ function render(){
   });
   initCarrusel();
   /* secciones */
-  $('menu').innerHTML=CATS.map(cat=>{
-    const items=PRODS.filter(p=>p.cat===cat.cod);
-    if(!items.length) return '';
-    const nota=CAT_NOTAS[cat.cod]?`<p class="desc-cat">${esc(CAT_NOTAS[cat.cod][lang])}</p>`:'';
-    /* el primer producto marcado "Destacado" de la categoría se muestra
+  $('menu').innerHTML=secciones.map(sec=>{
+    const todos=sec.grupos.flatMap(x=>x.items);
+    /* el primer producto marcado "Destacado" de la sección se muestra
        como panel grande (foto + descripción); el resto va en la grilla
        compacta de 2 columnas, sin descripción (se ve al abrir la ficha); lleva un "+ Ver más" que invita a abrirla */
-    const destacado=items.find(p=>p.dest);
-    const resto=destacado?items.filter(p=>p!==destacado):items;
-    const panel=destacado?renderDestacadoCategoria(destacado, cat):'';
-    const cards=resto.map((p,i)=>renderCardCompacta(p, cat, i)).join('');
-    return `<section class="cat" id="${esc(cat.cod)}"><header><h2>${esc(cat.nom[lang])}</h2>${nota}</header>
-      ${panel}<div class="lista">${cards}</div><p class="vacio">${UI.vacio[lang]}</p></section>`;
+    /* con subtítulos no hay panel grande: sacaría un producto de su grupo */
+    const destacado=sec.grupos.length>1?null:todos.find(p=>p.dest);
+    const nombreBusqueda=(p)=>{ const c=CATS.find(k=>k.cod===p.cat); return {nom:{[lang]:`${sec.nom[lang]} ${c?c.nom[lang]:''}`}}; };
+    const panel=destacado?renderDestacadoCategoria(destacado, nombreBusqueda(destacado)):'';
+    const varios=sec.grupos.length>1;
+    const grupos=sec.grupos.map(x=>{
+      const nota=x.cat&&CAT_NOTAS[x.cat.cod]?`<p class="desc-cat">${esc(CAT_NOTAS[x.cat.cod][lang])}</p>`:'';
+      const cards=x.items.filter(p=>p!==destacado).map((p,i)=>renderCardCompacta(p, nombreBusqueda(p), i)).join('');
+      const sub=varios?`<h3 class="sub-cat">${esc(x.nom[lang])}</h3>`:'';
+      const ancla=x.ancla&&x.ancla!==sec.id?` id="${esc(x.ancla)}"`:'';
+      return `<div class="grupo"${ancla}>${sub}${nota}<div class="lista">${cards}</div></div>`;
+    }).join('');
+    return `<section class="cat" id="${esc(sec.id)}"><header><h2>${esc(sec.nom[lang])}</h2></header>
+      ${panel}${grupos}<p class="vacio">${UI.vacio[lang]}</p></section>`;
   }).join('');
   document.querySelectorAll('main .prod').forEach(card=>{
     card.addEventListener('click', ()=>abrirDetalle(card.dataset.id));
