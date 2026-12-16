@@ -63,7 +63,7 @@ const UI = {
  anterior:{es:'Anterior',en:'Previous',pt:'Anterior',fr:'Précédent',it:'Precedente'},
  siguiente:{es:'Siguiente',en:'Next',pt:'Próximo',fr:'Suivant',it:'Successivo'},
  irA:{es:'Ir al destacado',en:'Go to highlight',pt:'Ir para o destaque',fr:'Aller à la spécialité',it:'Vai alla specialità'},
- leche:{es:'Disponible con leche sin lactosa o vegetal (almendras u otra, según disponibilidad). Las de almendras y cajú son frutos secos.',en:'Available with lactose-free or plant-based milk (almond or other, subject to availability). Almond and cashew milks contain tree nuts.',pt:'Disponível com leite sem lactose ou vegetal (amêndoas ou outro, conforme disponibilidade). Os de amêndoas e caju são frutos secos.',fr:'Disponible avec du lait sans lactose ou végétal (amande ou autre, selon disponibilité). Les laits d’amande et de cajou sont des fruits à coque.',it:'Disponibile con latte senza lattosio o vegetale (mandorla o altro, secondo disponibilità). Quelli di mandorla e anacardi sono frutta a guscio.'},
+ leche:{es:'Disponible con leche sin lactosa o vegetal (almendras u otra, según disponibilidad). Las de almendras y cajú son frutos secos.',en:'Available with lactose-free or plant-based milk (almond or other, subject to availability). Almond and cashew milks contain tree nuts.',pt:'Disponível com leite sem lactose ou vegetal (amêndoas ou outro, conforme disponibilidade). Os de amêndoas e de caju contêm castanhas.',fr:'Disponible avec du lait sans lactose ou végétal (amande ou autre, selon disponibilité). Les laits d’amande et de cajou sont des fruits à coque.',it:'Disponibile con latte senza lattosio o vegetale (mandorla o altro, secondo disponibilità). Quelli di mandorla e anacardi sono frutta a guscio.'},
  lecheVeg:{es:'Disponible con leche vegetal',en:'Available with plant-based milk',pt:'Disponível com leite vegetal',fr:'Disponible avec du lait végétal',it:'Disponibile con latte vegetale'},
  lecheLac:{es:'Disponible con leche sin lactosa',en:'Available with lactose-free milk',pt:'Disponível com leite sem lactose',fr:'Disponible avec du lait sans lactose',it:'Disponibile con latte senza lattosio'},
  inicio:{es:'Inicio',en:'Home',pt:'Início',fr:'Accueil',it:'Home'},
@@ -117,7 +117,7 @@ const ALERG_TXT = {
  huev:{es:'Huevo',en:'Egg',pt:'Ovo',fr:'Œuf',it:'Uovo'},
  soja:{es:'Soja',en:'Soy',pt:'Soja',fr:'Soja',it:'Soia'},
  mani:{es:'Maní',en:'Peanuts',pt:'Amendoim',fr:'Arachides',it:'Arachidi'},
- fsec:{es:'Frutos secos',en:'Tree nuts',pt:'Frutos secos',fr:'Fruits à coque',it:'Frutta a guscio'},
+ fsec:{es:'Frutos secos',en:'Tree nuts',pt:'Castanhas e nozes',fr:'Fruits à coque',it:'Frutta a guscio'},
  ses:{es:'Sésamo',en:'Sesame',pt:'Gergelim',fr:'Sésame',it:'Sesamo'},
  pesc:{es:'Pescado',en:'Fish',pt:'Peixe',fr:'Poisson',it:'Pesce'},
  mar:{es:'Mariscos',en:'Shellfish',pt:'Frutos do mar',fr:'Fruits de mer',it:'Frutti di mare'},
@@ -685,6 +685,8 @@ function render(){
   $('skipLink').textContent=UI.saltar[lang];
   $('footDatos').innerHTML=UI.datos[lang];
   $('homeLink').textContent=UI.inicio[lang];
+  document.querySelector('.marca-top a').setAttribute('aria-label', {es:'Ir al inicio de Amelí',en:'Go to Amelí home page',pt:'Ir para a página inicial da Amelí',fr:'Aller à l’accueil d’Amelí',it:'Vai alla home di Amelí'}[lang]);
+  $('navcat').setAttribute('aria-label', {es:'Categorías',en:'Categories',pt:'Categorias',fr:'Catégories',it:'Categorie'}[lang]);
   $('a11yBtn').setAttribute('aria-label', UI.a11yBtn[lang]);
   $('a11yTitle').textContent=UI.a11yTitle[lang];
   $('a11yTextoLabel').textContent=UI.a11yTexto[lang];
