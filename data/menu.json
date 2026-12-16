@@ -147,11 +147,11 @@
     "it": "Colazione con avocado"
    },
    "d": {
-    "es": "Huevos revueltos con palta, dos tostadas y queso crema, acompañados de café o té y jugo de naranja.",
-    "en": "Scrambled eggs with avocado, two slices of toast and cream cheese, served with coffee or tea and orange juice.",
-    "pt": "Ovos mexidos com abacate, duas torradas e cream cheese, acompanhados de café ou chá e suco de laranja.",
-    "fr": "Œufs brouillés et avocat, deux tartines et fromage frais, accompagnés de café ou thé et de jus d’orange.",
-    "it": "Uova strapazzate con avocado, due fette di pane tostato e formaggio cremoso, con caffè o tè e succo d’arancia."
+    "es": "Huevos revueltos cremosos con palta, dos tostadas y queso crema, con café o té y jugo de naranja.",
+    "en": "Creamy scrambled eggs with avocado, two slices of toast and cream cheese, with coffee or tea and orange juice.",
+    "pt": "Ovos mexidos cremosos com abacate, duas torradas e cream cheese, com café ou chá e suco de laranja.",
+    "fr": "Œufs brouillés crémeux à l’avocat, deux tartines et fromage frais, avec café ou thé et jus d’orange.",
+    "it": "Uova strapazzate cremose con avocado, due fette di pane tostato e formaggio cremoso, con caffè o tè e succo d’arancia."
    },
    "m": [],
    "b": [
@@ -192,11 +192,11 @@
     "it": "Colazione classica"
    },
    "d": {
-    "es": "Dos tostadas con queso crema y mermelada, acompañadas de café o té y jugo de naranja.",
-    "en": "Two slices of toast with cream cheese and jam, served with coffee or tea and orange juice.",
-    "pt": "Duas torradas com cream cheese e geleia, acompanhadas de café ou chá e suco de laranja.",
-    "fr": "Deux tartines au fromage frais et à la confiture, accompagnées de café ou thé et de jus d’orange.",
-    "it": "Due fette di pane tostato con formaggio cremoso e confettura, con caffè o tè e succo d’arancia."
+    "es": "El de siempre, el que nunca falla: dos tostadas con queso crema y mermelada, café o té y jugo de naranja.",
+    "en": "The one that never fails: two slices of toast with cream cheese and jam, coffee or tea and orange juice.",
+    "pt": "O de sempre, que nunca falha: duas torradas com cream cheese e geleia, café ou chá e suco de laranja.",
+    "fr": "Le classique qui ne déçoit jamais : deux tartines au fromage frais et à la confiture, café ou thé et jus d’orange.",
+    "it": "Quello di sempre, che non delude mai: due fette di pane tostato con formaggio cremoso e confettura, caffè o tè e succo d’arancia."
    },
    "m": [],
    "b": [],
@@ -232,11 +232,11 @@
     "it": "Colazione mendocina"
    },
    "d": {
-    "es": "Dos raspaditas mendocinas, acompañadas de café o té y jugo de naranja.",
-    "en": "Two traditional Mendoza raspaditas, served with coffee or tea and orange juice.",
-    "pt": "Duas raspaditas mendocinas, acompanhadas de café ou chá e suco de laranja.",
-    "fr": "Deux raspaditas traditionnelles de Mendoza, accompagnées de café ou thé et de jus d’orange.",
-    "it": "Due raspaditas tradizionali di Mendoza, con caffè o tè e succo d’arancia."
+    "es": "Sabor bien de acá: dos raspaditas mendocinas crocantes, con café o té y jugo de naranja.",
+    "en": "A true taste of Mendoza: two crisp raspaditas with coffee or tea and orange juice.",
+    "pt": "O sabor de Mendoza: duas raspaditas crocantes, com café ou chá e suco de laranja.",
+    "fr": "Le vrai goût de Mendoza : deux raspaditas croustillantes, avec café ou thé et jus d’orange.",
+    "it": "Il vero sapore di Mendoza: due raspaditas croccanti, con caffè o tè e succo d’arancia."
    },
    "m": [],
    "b": [
@@ -275,11 +275,11 @@
     "it": "Colazione salutare"
    },
    "d": {
-    "es": "Yogur con frutas de estación, granola, frutos secos, miel y coco, acompañado de café o té y jugo de naranja.",
-    "en": "Yoghurt with seasonal fruit, granola, nuts, honey and coconut, served with coffee or tea and orange juice.",
-    "pt": "Iogurte com frutas da estação, granola, castanhas, mel e coco, acompanhado de café ou chá e suco de laranja.",
-    "fr": "Yaourt, fruits de saison, granola, fruits à coque, miel et noix de coco, accompagnés de café ou thé et de jus d’orange.",
-    "it": "Yogurt con frutta di stagione, granola, frutta secca, miele e cocco, con caffè o tè e succo d’arancia."
+    "es": "Yogur con frutas de estación, granola crocante, frutos secos, miel y coco, con café o té y jugo de naranja.",
+    "en": "Yoghurt with seasonal fruit, crunchy granola, nuts, honey and coconut, with coffee or tea and orange juice.",
+    "pt": "Iogurte com frutas da estação, granola crocante, castanhas, mel e coco, com café ou chá e suco de laranja.",
+    "fr": "Yaourt aux fruits de saison, granola croquant, fruits à coque, miel et noix de coco, avec café ou thé et jus d’orange.",
+    "it": "Yogurt con frutta di stagione, granola croccante, frutta secca, miele e cocco, con caffè o tè e succo d’arancia."
    },
    "m": [
     "fresco"
@@ -323,11 +323,11 @@
     "it": "Tè nero"
    },
    "d": {
-    "es": "Té negro en hebras, infusionado al momento.",
-    "en": "Loose-leaf black tea, freshly brewed to order.",
-    "pt": "Chá preto em folhas, preparado na hora.",
-    "fr": "Thé noir en feuilles, infusé à la commande.",
-    "it": "Tè nero in foglia, infuso al momento."
+    "es": "Hebras de té negro infusionadas al momento: aroma profundo y sabor con carácter.",
+    "en": "Loose-leaf black tea brewed to order: deep aroma and full character.",
+    "pt": "Folhas de chá preto preparadas na hora: aroma profundo e sabor marcante.",
+    "fr": "Thé noir en feuilles infusé à la commande : arôme profond et goût affirmé.",
+    "it": "Tè nero in foglia infuso al momento: aroma profondo e gusto deciso."
    },
    "m": [
     "calentito"
@@ -365,11 +365,11 @@
     "it": "Tè rosso"
    },
    "d": {
-    "es": "Té rojo en hebras, infusionado al momento.",
-    "en": "Loose-leaf red tea, freshly brewed to order.",
-    "pt": "Chá vermelho em folhas, preparado na hora.",
-    "fr": "Thé rouge en feuilles, infusé à la commande.",
-    "it": "Tè rosso in foglia, infuso al momento."
+    "es": "Hebras de té rojo infusionadas al momento: color intenso y sabor redondo.",
+    "en": "Loose-leaf red tea brewed to order: rich colour and a rounded flavour.",
+    "pt": "Folhas de chá vermelho preparadas na hora: cor intensa e sabor encorpado.",
+    "fr": "Thé rouge en feuilles infusé à la commande : couleur intense et goût rond.",
+    "it": "Tè rosso in foglia infuso al momento: colore intenso e gusto rotondo."
    },
    "m": [
     "calentito"
@@ -407,11 +407,11 @@
     "it": "Tè verde"
    },
    "d": {
-    "es": "Té verde en hebras, infusionado al momento.",
-    "en": "Loose-leaf green tea, freshly brewed to order.",
-    "pt": "Chá verde em folhas, preparado na hora.",
-    "fr": "Thé vert en feuilles, infusé à la commande.",
-    "it": "Tè verde in foglia, infuso al momento."
+    "es": "Hebras de té verde infusionadas al momento: liviano, fresco y delicado.",
+    "en": "Loose-leaf green tea brewed to order: light, fresh and delicate.",
+    "pt": "Folhas de chá verde preparadas na hora: leve, fresco e delicado.",
+    "fr": "Thé vert en feuilles infusé à la commande : léger, frais et délicat.",
+    "it": "Tè verde in foglia infuso al momento: leggero, fresco e delicato."
    },
    "m": [
     "calentito"
@@ -745,18 +745,18 @@
    "orden": 13,
    "dest": false,
    "n": {
-    "es": "Café filtrado",
-    "en": "Batch Brew Coffee",
-    "pt": "Café filtrado",
-    "fr": "Café filtre",
-    "it": "Caffè filtro"
+    "es": "Café negro",
+    "en": "Black Coffee",
+    "pt": "Café preto",
+    "fr": "Café noir",
+    "it": "Caffè nero"
    },
    "d": {
-    "es": "Café de especialidad preparado por filtrado en tandas, para una taza limpia, suave y aromática.",
-    "en": "Specialty coffee batch-brewed for a clean, smooth and aromatic cup.",
-    "pt": "Café especial preparado em lotes, para uma xícara limpa, suave e aromática.",
-    "fr": "Café de spécialité préparé par filtration en lots, pour une tasse délicate et aromatique.",
-    "it": "Caffè di specialità preparato a filtro in lotti, per una tazza delicata e aromatica."
+    "es": "Nuestro café de especialidad, así de simple: aromático, suave y de final limpio.",
+    "en": "Our specialty coffee, simply as it is: aromatic, smooth and clean.",
+    "pt": "Nosso café especial, puro e simples: aromático, suave e de final limpo.",
+    "fr": "Notre café de spécialité, tout simplement : aromatique, doux et net en bouche.",
+    "it": "Il nostro caffè di specialità, così com’è: aromatico, delicato e pulito."
    },
    "m": [
     "calentito"
@@ -794,11 +794,11 @@
     "it": "Caffellatte"
    },
    "d": {
-    "es": "Café filtrado y leche caliente en partes iguales; suave, equilibrado y cremoso.",
-    "en": "Equal parts batch-brewed coffee and hot milk; smooth, balanced and creamy.",
-    "pt": "Café filtrado e leite quente em partes iguais; suave, equilibrado e cremoso.",
-    "fr": "Café filtre et lait chaud à parts égales ; doux, équilibré et crémeux.",
-    "it": "Caffè filtro e latte caldo in parti uguali; delicato, equilibrato e cremoso."
+    "es": "Mitad café, mitad leche caliente: el clásico cremoso que acompaña cualquier momento.",
+    "en": "Half coffee, half hot milk: the creamy classic for any moment.",
+    "pt": "Metade café, metade leite quente: o clássico cremoso para qualquer momento.",
+    "fr": "Moitié café, moitié lait chaud : le classique crémeux de tous les moments.",
+    "it": "Metà caffè, metà latte caldo: il classico cremoso per ogni momento."
    },
    "m": [
     "calentito"
@@ -840,11 +840,11 @@
     "it": "Cappuccino"
    },
    "d": {
-    "es": "Café filtrado, leche caliente y espuma de leche en partes equilibradas, con una textura ligera y cremosa.",
-    "en": "Batch-brewed coffee, hot milk and milk foam in balanced proportions, with a light, creamy texture.",
-    "pt": "Café filtrado, leite quente e espuma de leite em proporções equilibradas, com textura leve e cremosa.",
-    "fr": "Café filtre, lait chaud et mousse de lait en proportions équilibrées, à la texture légère et crémeuse.",
-    "it": "Caffè filtro, latte caldo e schiuma di latte in proporzioni equilibrate, dalla consistenza leggera e cremosa."
+    "es": "Café, leche caliente y una nube de espuma: liviano, cremoso y tentador.",
+    "en": "Coffee, hot milk and a cloud of foam: light, creamy and tempting.",
+    "pt": "Café, leite quente e uma nuvem de espuma: leve, cremoso e irresistível.",
+    "fr": "Café, lait chaud et un nuage de mousse : léger, crémeux et gourmand.",
+    "it": "Caffè, latte caldo e una nuvola di schiuma: leggero, cremoso e invitante."
    },
    "m": [
     "calentito"
@@ -886,11 +886,11 @@
     "it": "Cortado"
    },
    "d": {
-    "es": "Café filtrado predominante con un toque de leche caliente.",
-    "en": "Batch-brewed coffee with a touch of hot milk.",
-    "pt": "Café filtrado predominante com um toque de leite quente.",
-    "fr": "Café filtre dominant, relevé d’une touche de lait chaud.",
-    "it": "Caffè filtro prevalente con un tocco di latte caldo."
+    "es": "Café con carácter, apenas suavizado con un toque de leche caliente.",
+    "en": "Coffee with character, softened by just a touch of hot milk.",
+    "pt": "Café marcante, suavizado apenas com um toque de leite quente.",
+    "fr": "Un café de caractère, à peine adouci d’une touche de lait chaud.",
+    "it": "Un caffè di carattere, appena addolcito da un tocco di latte caldo."
    },
    "m": [
     "calentito"
@@ -932,11 +932,11 @@
     "it": "Caffè lágrima"
    },
    "d": {
-    "es": "Leche caliente predominante con un toque de café filtrado; delicada y cremosa.",
-    "en": "Mostly hot milk with a touch of batch-brewed coffee; delicate and creamy.",
-    "pt": "Leite quente predominante com um toque de café filtrado; delicado e cremoso.",
-    "fr": "Lait chaud dominant, relevé d’une touche de café filtre ; délicat et crémeux.",
-    "it": "Latte caldo prevalente con un tocco di caffè filtro; delicato e cremoso."
+    "es": "Leche caliente y cremosa con apenas una lágrima de café: suave como un abrazo.",
+    "en": "Warm, creamy milk with just a teardrop of coffee: as gentle as a hug.",
+    "pt": "Leite quente e cremoso com apenas uma lágrima de café: suave como um abraço.",
+    "fr": "Lait chaud et crémeux avec juste une larme de café : doux comme une caresse.",
+    "it": "Latte caldo e cremoso con appena una lacrima di caffè: morbido come un abbraccio."
    },
    "m": [
     "calentito"
@@ -978,11 +978,11 @@
     "it": "Macchiato"
    },
    "d": {
-    "es": "Café filtrado coronado con espuma de leche.",
-    "en": "Batch-brewed coffee topped with milk foam.",
-    "pt": "Café filtrado finalizado com espuma de leite.",
-    "fr": "Café filtre coiffé d’une mousse de lait.",
-    "it": "Caffè filtro completato da schiuma di latte."
+    "es": "Café intenso coronado con espuma de leche: fuerte abajo, suave arriba.",
+    "en": "Bold coffee crowned with milk foam: strong below, soft on top.",
+    "pt": "Café intenso coroado com espuma de leite: forte embaixo, suave em cima.",
+    "fr": "Un café intense coiffé de mousse de lait : corsé dessous, doux dessus.",
+    "it": "Caffè intenso coronato da schiuma di latte: deciso sotto, morbido sopra."
    },
    "m": [
     "calentito"
@@ -1024,11 +1024,11 @@
     "it": "Moka"
    },
    "d": {
-    "es": "Café filtrado con chocolate, leche caliente y espuma de leche.",
-    "en": "Batch-brewed coffee with chocolate, hot milk and milk foam.",
-    "pt": "Café filtrado com chocolate, leite quente e espuma de leite.",
-    "fr": "Café filtre, chocolat, lait chaud et mousse de lait.",
-    "it": "Caffè filtro con cioccolato, latte caldo e schiuma di latte."
+    "es": "Café y chocolate en el mismo abrazo, con leche caliente y espuma cremosa.",
+    "en": "Coffee and chocolate together, with hot milk and creamy foam.",
+    "pt": "Café e chocolate juntos, com leite quente e espuma cremosa.",
+    "fr": "Café et chocolat réunis, avec lait chaud et mousse onctueuse.",
+    "it": "Caffè e cioccolato insieme, con latte caldo e schiuma cremosa."
    },
    "m": [
     "calentito",
@@ -1075,11 +1075,11 @@
     "it": "Golden milk"
    },
    "d": {
-    "es": "Leche caliente infusionada con anís estrellado, canela, clavo, cúrcuma, jengibre y pimienta negra; especiada y reconfortante.",
-    "en": "Hot milk infused with star anise, cinnamon, clove, turmeric, ginger and black pepper; warming and aromatic.",
-    "pt": "Leite quente infusionado com anis-estrelado, canela, cravo, cúrcuma, gengibre e pimenta-do-reino; aromático e reconfortante.",
-    "fr": "Lait chaud infusé à l’anis étoilé, cannelle, clou de girofle, curcuma, gingembre et poivre noir ; épicé et réconfortant.",
-    "it": "Latte caldo infuso con anice stellato, cannella, chiodi di garofano, curcuma, zenzero e pepe nero; speziato e avvolgente."
+    "es": "Leche caliente con cúrcuma, jengibre, canela, clavo, anís estrellado y pimienta negra: especiada y reconfortante.",
+    "en": "Hot milk with turmeric, ginger, cinnamon, clove, star anise and black pepper: warming and aromatic.",
+    "pt": "Leite quente com cúrcuma, gengibre, canela, cravo, anis-estrelado e pimenta-do-reino: aromático e reconfortante.",
+    "fr": "Lait chaud au curcuma, gingembre, cannelle, clou de girofle, anis étoilé et poivre noir : épicé et réconfortant.",
+    "it": "Latte caldo con curcuma, zenzero, cannella, chiodi di garofano, anice stellato e pepe nero: speziato e avvolgente."
    },
    "m": [
     "calentito"
@@ -1124,11 +1124,11 @@
     "it": "Submarino argentino"
    },
    "d": {
-    "es": "Leche caliente con una barra de chocolate para fundir lentamente en la taza.",
-    "en": "Hot milk served with a chocolate bar to melt slowly into the cup.",
-    "pt": "Leite quente servido com uma barra de chocolate para derreter lentamente na xícara.",
-    "fr": "Lait chaud servi avec une barre de chocolat à faire fondre doucement dans la tasse.",
-    "it": "Latte caldo servito con una barretta di cioccolato da sciogliere lentamente nella tazza."
+    "es": "El ritual de siempre: una barra de chocolate que se hunde y se derrite en la leche caliente.",
+    "en": "A beloved ritual: a chocolate bar that sinks and melts into hot milk.",
+    "pt": "O ritual de sempre: uma barra de chocolate que afunda e derrete no leite quente.",
+    "fr": "Le rituel d’enfance : une barre de chocolat qui plonge et fond dans le lait chaud.",
+    "it": "Il rito di sempre: una barretta di cioccolato che affonda e si scioglie nel latte caldo."
    },
    "m": [
     "calentito",
@@ -1175,11 +1175,11 @@
     "it": "Cold brew"
    },
    "d": {
-    "es": "Café de especialidad extraído lentamente en frío, de perfil suave y refrescante.",
-    "en": "Specialty coffee slowly cold-brewed for a smooth, refreshing cup.",
-    "pt": "Café especial extraído lentamente a frio, de perfil suave e refrescante.",
-    "fr": "Café de spécialité extrait lentement à froid, doux et rafraîchissant.",
-    "it": "Caffè di specialità estratto lentamente a freddo, morbido e rinfrescante."
+    "es": "Café de especialidad preparado en frío, sin apuro: suave, refrescante y lleno de sabor.",
+    "en": "Specialty coffee brewed cold and slow: smooth, refreshing and full of flavour.",
+    "pt": "Café especial preparado a frio, sem pressa: suave, refrescante e cheio de sabor.",
+    "fr": "Café de spécialité infusé à froid, sans se presser : doux, rafraîchissant et plein de saveur.",
+    "it": "Caffè di specialità preparato a freddo, senza fretta: morbido, rinfrescante e pieno di gusto."
    },
    "m": [
     "fresco"
@@ -1217,11 +1217,11 @@
     "it": "Frappè al caffè e dulce de leche"
    },
    "d": {
-    "es": "Cold brew, leche, hielo y dulce de leche, licuados hasta lograr una textura cremosa.",
-    "en": "Cold brew, milk, ice and dulce de leche, blended until creamy.",
-    "pt": "Cold brew, leite, gelo e doce de leite, batidos até ficar cremoso.",
-    "fr": "Cold brew, lait, glace et dulce de leche, mixés jusqu’à obtenir une texture crémeuse.",
-    "it": "Cold brew, latte, ghiaccio e dulce de leche, frullati fino a ottenere una consistenza cremosa."
+    "es": "Cold brew, leche, hielo y dulce de leche bien licuados: cremoso, frío e irresistible.",
+    "en": "Cold brew, milk, ice and dulce de leche blended together: creamy, icy and irresistible.",
+    "pt": "Cold brew, leite, gelo e doce de leite batidos: cremoso, gelado e irresistível.",
+    "fr": "Cold brew, lait, glace et dulce de leche mixés : crémeux, glacé et irrésistible.",
+    "it": "Cold brew, latte, ghiaccio e dulce de leche frullati: cremoso, freddo e irresistibile."
    },
    "m": [
     "fresco",
@@ -1262,11 +1262,11 @@
     "it": "Iced latte"
    },
    "d": {
-    "es": "Cold brew, leche fría y hielo; suave y refrescante.",
-    "en": "Cold brew, cold milk and ice; smooth and refreshing.",
-    "pt": "Cold brew, leite gelado e gelo; suave e refrescante.",
-    "fr": "Cold brew, lait froid et glaçons ; doux et rafraîchissant.",
-    "it": "Cold brew, latte freddo e ghiaccio; morbido e rinfrescante."
+    "es": "Cold brew con leche fría y hielo: suave, cremoso y bien refrescante.",
+    "en": "Cold brew with cold milk and ice: smooth, creamy and really refreshing.",
+    "pt": "Cold brew com leite gelado e gelo: suave, cremoso e bem refrescante.",
+    "fr": "Cold brew, lait froid et glaçons : doux, crémeux et très rafraîchissant.",
+    "it": "Cold brew con latte freddo e ghiaccio: morbido, cremoso e molto rinfrescante."
    },
    "m": [
     "fresco"
@@ -1308,11 +1308,11 @@
     "it": "Frullato alla banana"
    },
    "d": {
-    "es": "Banana batida hasta lograr una textura suave y cremosa.",
-    "en": "Banana blended until smooth and creamy.",
-    "pt": "Banana batida até ficar cremosa e aveludada.",
-    "fr": "Banane mixée jusqu’à obtenir une texture douce et onctueuse.",
-    "it": "Banana frullata fino a ottenere una consistenza morbida e cremosa."
+    "es": "Banana licuada con leche: cremoso, suave y naturalmente dulce.",
+    "en": "Banana blended with milk: creamy, smooth and naturally sweet.",
+    "pt": "Banana batida com leite: cremosa, suave e naturalmente doce.",
+    "fr": "Banane mixée avec du lait : onctueux, doux et naturellement sucré.",
+    "it": "Banana frullata con latte: cremoso, morbido e naturalmente dolce."
    },
    "m": [
     "fresco"
@@ -1350,11 +1350,11 @@
     "it": "Frullato ai frutti rossi"
    },
    "d": {
-    "es": "Frutos rojos y jugo de naranja, frescos, frutales y ligeramente ácidos.",
-    "en": "Red berries and orange juice, bright, fruity and gently tart.",
-    "pt": "Frutas vermelhas e suco de laranja, frescos, frutados e levemente ácidos.",
-    "fr": "Fruits rouges et jus d’orange, frais, fruités et légèrement acidulés.",
-    "it": "Frutti rossi e succo d’arancia, freschi, fruttati e leggermente aciduli."
+    "es": "Frutos rojos licuados con jugo de naranja: frutal, fresco y con un toque ácido.",
+    "en": "Red berries blended with orange juice: fruity, fresh and pleasantly tart.",
+    "pt": "Frutas vermelhas batidas com suco de laranja: frutado, fresco e levemente ácido.",
+    "fr": "Fruits rouges mixés au jus d’orange : fruité, frais et légèrement acidulé.",
+    "it": "Frutti rossi frullati con succo d’arancia: fruttato, fresco e leggermente acidulo."
    },
    "m": [
     "fresco",
@@ -1393,11 +1393,11 @@
     "it": "Spremuta d’arancia"
    },
    "d": {
-    "es": "Jugo de naranja recién exprimido, fresco y naturalmente dulce.",
-    "en": "Freshly squeezed orange juice, bright and naturally sweet.",
-    "pt": "Suco de laranja espremido na hora, fresco e naturalmente doce.",
-    "fr": "Jus d’orange fraîchement pressé, vif et naturellement doux.",
-    "it": "Spremuta d’arancia fresca, vivace e naturalmente dolce."
+    "es": "Naranjas recién exprimidas: un vaso fresco, dulce y lleno de sol.",
+    "en": "Freshly squeezed oranges: a bright, sweet glass full of sunshine.",
+    "pt": "Laranjas espremidas na hora: um copo fresco, doce e cheio de sol.",
+    "fr": "Oranges fraîchement pressées : un verre frais, doux et plein de soleil.",
+    "it": "Arance appena spremute: un bicchiere fresco, dolce e pieno di sole."
    },
    "m": [
     "fresco"
@@ -1435,11 +1435,11 @@
     "it": "Limonata detox"
    },
    "d": {
-    "es": "Limón, jengibre, menta y semillas de chía; fresca, cítrica y herbal.",
-    "en": "Lemon, ginger, mint and chia seeds; fresh, citrusy and herbal.",
-    "pt": "Limão, gengibre, hortelã e sementes de chia; fresca, cítrica e herbal.",
-    "fr": "Citron, gingembre, menthe et graines de chia ; fraîche, citronnée et herbacée.",
-    "it": "Limone, zenzero, menta e semi di chia; fresca, agrumata ed erbacea."
+    "es": "Limón, jengibre, menta y chía en una limonada cítrica, herbal y bien fresca.",
+    "en": "Lemon, ginger, mint and chia in a zesty, herbal and very fresh lemonade.",
+    "pt": "Limão, gengibre, hortelã e chia em uma limonada cítrica, herbal e bem fresca.",
+    "fr": "Citron, gingembre, menthe et chia dans une citronnade vive, herbacée et très fraîche.",
+    "it": "Limone, zenzero, menta e chia in una limonata agrumata, erbacea e freschissima."
    },
    "m": [
     "fresco",
@@ -1478,11 +1478,11 @@
     "it": "Limonata all’ibisco"
    },
    "d": {
-    "es": "Arándanos, hibisco y limón; frutal, floral y refrescante.",
-    "en": "Blueberries, hibiscus and lemon; fruity, floral and refreshing.",
-    "pt": "Mirtilos, hibisco e limão; frutada, floral e refrescante.",
-    "fr": "Myrtilles, hibiscus et citron ; fruitée, florale et rafraîchissante.",
-    "it": "Mirtilli, ibisco e limone; fruttata, floreale e rinfrescante."
+    "es": "Arándanos, hibisco y limón: frutal, floral y de un color que enamora.",
+    "en": "Blueberries, hibiscus and lemon: fruity, floral and a gorgeous colour.",
+    "pt": "Mirtilos, hibisco e limão: frutada, floral e com uma cor encantadora.",
+    "fr": "Myrtilles, hibiscus et citron : fruitée, florale et d’une couleur superbe.",
+    "it": "Mirtilli, ibisco e limone: fruttata, floreale e di un colore splendido."
    },
    "m": [
     "fresco",
@@ -1521,11 +1521,11 @@
     "it": "Frullato tropicale"
    },
    "d": {
-    "es": "Mango, maracuyá, ananá y naranja; tropical, fresco y vibrante.",
-    "en": "Mango, passion fruit, pineapple and orange; tropical, fresh and vibrant.",
-    "pt": "Manga, maracujá, abacaxi e laranja; tropical, fresco e vibrante.",
-    "fr": "Mangue, fruit de la passion, ananas et orange ; tropical, frais et vibrant.",
-    "it": "Mango, frutto della passione, ananas e arancia; tropicale, fresco e vivace."
+    "es": "Mango, maracuyá, ananá y naranja: un viaje tropical, fresco y vibrante.",
+    "en": "Mango, passion fruit, pineapple and orange: a fresh, vibrant tropical escape.",
+    "pt": "Manga, maracujá, abacaxi e laranja: uma viagem tropical, fresca e vibrante.",
+    "fr": "Mangue, fruit de la passion, ananas et orange : une évasion tropicale, fraîche et vive.",
+    "it": "Mango, frutto della passione, ananas e arancia: un viaggio tropicale, fresco e vivace."
    },
    "m": [
     "fresco",
@@ -1564,11 +1564,11 @@
     "it": "Bowl di frutta di stagione"
    },
    "d": {
-    "es": "Selección de frutas frescas de estación, cortadas al momento.",
-    "en": "A selection of fresh seasonal fruit, cut to order.",
-    "pt": "Seleção de frutas frescas da estação, cortadas na hora.",
-    "fr": "Sélection de fruits frais de saison, découpés à la commande.",
-    "it": "Selezione di frutta fresca di stagione, tagliata al momento."
+    "es": "Fruta fresca de estación cortada al momento: jugosa, colorida y liviana.",
+    "en": "Fresh seasonal fruit cut to order: juicy, colourful and light.",
+    "pt": "Frutas frescas da estação cortadas na hora: suculentas, coloridas e leves.",
+    "fr": "Fruits frais de saison découpés à la commande : juteux, colorés et légers.",
+    "it": "Frutta fresca di stagione tagliata al momento: succosa, colorata e leggera."
    },
    "m": [
     "fresco"
@@ -1606,11 +1606,11 @@
     "it": "Bowl di uova"
    },
    "d": {
-    "es": "Huevos preparados al momento, servidos con acompañamientos según disponibilidad.",
-    "en": "Eggs cooked to order, served with accompaniments subject to availability.",
-    "pt": "Ovos preparados na hora, servidos com acompanhamentos conforme disponibilidade.",
-    "fr": "Œufs préparés à la commande, servis avec des accompagnements selon disponibilité.",
-    "it": "Uova preparate al momento, servite con accompagnamenti secondo disponibilità."
+    "es": "Huevos hechos al momento, calentitos y sabrosos, con acompañamientos según disponibilidad.",
+    "en": "Eggs cooked to order, warm and tasty, with sides subject to availability.",
+    "pt": "Ovos feitos na hora, quentinhos e saborosos, com acompanhamentos conforme disponibilidade.",
+    "fr": "Œufs préparés à la commande, chauds et savoureux, avec accompagnements selon disponibilité.",
+    "it": "Uova fatte al momento, calde e saporite, con contorni secondo disponibilità."
    },
    "m": [
     "calentito"
@@ -1651,11 +1651,11 @@
     "it": "Panini al formaggio chipá"
    },
    "d": {
-    "es": "Chipá de mandioca y queso; dorado por fuera, suave y elástico por dentro.",
-    "en": "Cassava-and-cheese chipá; golden outside, soft and chewy within.",
-    "pt": "Chipá de mandioca e queijo; dourado por fora, macio e elástico por dentro.",
-    "fr": "Chipá au manioc et au fromage ; doré à l’extérieur, moelleux et élastique à cœur.",
-    "it": "Chipá di manioca e formaggio; dorato fuori, morbido ed elastico dentro."
+    "es": "Bocaditos de mandioca y queso, dorados por fuera y tiernos y elásticos por dentro.",
+    "en": "Cassava-and-cheese bites, golden outside and soft and chewy inside.",
+    "pt": "Bolinhos de mandioca e queijo, dourados por fora e macios e elásticos por dentro.",
+    "fr": "Bouchées de manioc au fromage, dorées dehors, moelleuses et filantes dedans.",
+    "it": "Bocconcini di manioca e formaggio, dorati fuori, morbidi e filanti dentro."
    },
    "m": [
     "calentito",
@@ -1698,11 +1698,11 @@
     "it": "Cornetti argentini"
    },
    "d": {
-    "es": "Medialunas argentinas, suaves, hojaldradas y ligeramente dulces.",
-    "en": "Argentinian medialunas, soft, flaky and lightly sweet.",
-    "pt": "Medialunas argentinas, macias, folhadas e levemente doces.",
-    "fr": "Medialunas argentines, moelleuses, feuilletées et légèrement sucrées.",
-    "it": "Medialunas argentine, soffici, sfogliate e leggermente dolci."
+    "es": "Doradas, hojaldradas y apenas dulces: imposible comer una sola con el café.",
+    "en": "Golden, flaky and lightly sweet: hard to stop at one with your coffee.",
+    "pt": "Douradas, folhadas e levemente doces: difícil comer só uma com o café.",
+    "fr": "Dorées, feuilletées et légèrement sucrées : difficile de n’en prendre qu’une avec le café.",
+    "it": "Dorati, sfogliati e leggermente dolci: difficile fermarsi a uno con il caffè."
    },
    "m": [
     "calentito",
@@ -1768,11 +1768,11 @@
     "it": "Raspaditas mendocine"
    },
    "d": {
-    "es": "Clásicas tortitas saladas mendocinas, firmes, crocantes y perfectas para acompañar una infusión.",
-    "en": "Traditional savoury Mendoza flatbreads, firm and crisp, ideal with tea or coffee.",
-    "pt": "Tradicionais tortitas salgadas de Mendoza, firmes e crocantes, ideais com chá ou café.",
-    "fr": "Petites galettes salées traditionnelles de Mendoza, fermes et croustillantes, idéales avec un thé ou un café.",
-    "it": "Tradizionali tortine salate di Mendoza, compatte e croccanti, ideali con tè o caffè."
+    "es": "La tortita mendocina de siempre: salada, crocante y perfecta con un café o un té.",
+    "en": "The classic Mendoza flatbread: savoury, crisp and perfect with coffee or tea.",
+    "pt": "A tradicional tortita de Mendoza: salgada, crocante e perfeita com café ou chá.",
+    "fr": "La galette traditionnelle de Mendoza : salée, croustillante, parfaite avec un café ou un thé.",
+    "it": "La tradizionale tortina di Mendoza: salata, croccante e perfetta con caffè o tè."
    },
    "m": [
     "llevar"
@@ -1814,11 +1814,11 @@
     "it": "French toast"
    },
    "d": {
-    "es": "Pan dorado en mezcla de huevo y leche, con queso danbo, azúcar impalpable y mermelada de frutos rojos.",
-    "en": "French toast with Danbo cheese, icing sugar and red berry jam.",
-    "pt": "French toast com queijo Danbo, açúcar de confeiteiro e geleia de frutas vermelhas.",
-    "fr": "Pain perdu au fromage Danbo, sucre glace et confiture de fruits rouges.",
-    "it": "French toast con formaggio Danbo, zucchero a velo e confettura ai frutti rossi."
+    "es": "Pan dorado en huevo y leche, queso danbo, azúcar impalpable y mermelada de frutos rojos: dulce y salado a la vez.",
+    "en": "Golden egg-and-milk French toast with Danbo cheese, icing sugar and red berry jam: sweet and savoury at once.",
+    "pt": "Pão dourado em ovo e leite, queijo Danbo, açúcar de confeiteiro e geleia de frutas vermelhas: doce e salgado de uma vez.",
+    "fr": "Pain perdu doré à l’œuf et au lait, fromage Danbo, sucre glace et confiture de fruits rouges : sucré-salé.",
+    "it": "Pane dorato in uovo e latte, formaggio Danbo, zucchero a velo e confettura ai frutti rossi: dolce e salato insieme."
    },
    "m": [],
    "b": [
@@ -1856,11 +1856,11 @@
     "it": "Bagel farcito"
    },
    "d": {
-    "es": "Pan de leche con tomate, panceta, crema de palta, queso danbo y huevo a la sartén.",
-    "en": "Milk bun with tomato, bacon, avocado cream, Danbo cheese and a pan-cooked egg.",
-    "pt": "Pão de leite com tomate, bacon, creme de abacate, queijo Danbo e ovo feito na frigideira.",
-    "fr": "Pain au lait garni de tomate, bacon, crème d’avocat, fromage Danbo et œuf à la poêle.",
-    "it": "Panino al latte con pomodoro, bacon, crema di avocado, formaggio Danbo e uovo in padella."
+    "es": "Pan de leche tierno con panceta, huevo a la sartén, queso danbo, crema de palta y tomate.",
+    "en": "A soft milk bun with bacon, a pan-cooked egg, Danbo cheese, avocado cream and tomato.",
+    "pt": "Pão de leite macio com bacon, ovo na frigideira, queijo Danbo, creme de abacate e tomate.",
+    "fr": "Un pain au lait moelleux avec bacon, œuf à la poêle, fromage Danbo, crème d’avocat et tomate.",
+    "it": "Un soffice panino al latte con bacon, uovo in padella, formaggio Danbo, crema di avocado e pomodoro."
    },
    "m": [
     "calentito"
@@ -1898,11 +1898,11 @@
     "it": "Toast prosciutto e formaggio"
    },
    "d": {
-    "es": "Pan tostado con jamón cocido y queso danbo fundido.",
-    "en": "Toasted house bread with cooked ham and melted Danbo cheese.",
-    "pt": "Pão da casa tostado com presunto cozido e queijo Danbo derretido.",
-    "fr": "Pain maison toasté, jambon blanc et fromage Danbo fondu.",
-    "it": "Pane della casa tostato con prosciutto cotto e formaggio Danbo fuso."
+    "es": "Pan de la casa bien dorado, jamón cocido y queso danbo que se derrite: un clásico que no falla.",
+    "en": "Golden house bread, cooked ham and melting Danbo cheese: a classic that never fails.",
+    "pt": "Pão da casa bem dourado, presunto cozido e queijo Danbo derretendo: um clássico que não falha.",
+    "fr": "Pain maison bien doré, jambon blanc et Danbo fondant : un classique qui ne déçoit jamais.",
+    "it": "Pane della casa ben dorato, prosciutto cotto e Danbo filante: un classico che non delude."
    },
    "m": [
     "calentito"
@@ -1940,11 +1940,11 @@
     "it": "Bruschetta Amelí"
    },
    "d": {
-    "es": "Pan tostado con crema de queso azul, peras caramelizadas, nueces y miel.",
-    "en": "Toasted house bread with blue cheese cream, caramelised pears, walnuts and honey.",
-    "pt": "Pão da casa tostado com creme de queijo azul, peras caramelizadas, nozes e mel.",
-    "fr": "Pain maison toasté, crème de bleu, poires caramélisées, noix et miel.",
-    "it": "Pane della casa tostato con crema di formaggio erborinato, pere caramellate, noci e miele."
+    "es": "Crema de queso azul, peras caramelizadas, nueces y miel sobre pan tostado: dulce y salado en cada bocado.",
+    "en": "Blue cheese cream, caramelised pears, walnuts and honey on toast: sweet and savoury in every bite.",
+    "pt": "Creme de queijo azul, peras caramelizadas, nozes e mel no pão tostado: doce e salgado em cada mordida.",
+    "fr": "Crème de bleu, poires caramélisées, noix et miel sur pain toasté : sucré-salé à chaque bouchée.",
+    "it": "Crema di formaggio erborinato, pere caramellate, noci e miele su pane tostato: dolce e salato a ogni morso."
    },
    "m": [
     "calentito"
@@ -1988,11 +1988,11 @@
     "it": "Bruschetta avocado & uovo"
    },
    "d": {
-    "es": "Pan tostado con queso crema, queso danbo, palta, huevo revuelto y semillas.",
-    "en": "Toasted house bread with cream cheese, Danbo cheese, avocado, scrambled egg and seeds.",
-    "pt": "Pão da casa tostado com cream cheese, queijo Danbo, abacate, ovo mexido e sementes.",
-    "fr": "Pain maison toasté, fromage frais, fromage Danbo, avocat, œufs brouillés et graines.",
-    "it": "Pane della casa tostato con formaggio cremoso, Danbo, avocado, uova strapazzate e semi."
+    "es": "Pan tostado con queso crema, queso danbo, palta, huevo revuelto y semillas: fresco y bien completo.",
+    "en": "Toast with cream cheese, Danbo, avocado, scrambled egg and seeds: fresh and satisfying.",
+    "pt": "Pão tostado com cream cheese, queijo Danbo, abacate, ovo mexido e sementes: fresco e completo.",
+    "fr": "Pain toasté, fromage frais, Danbo, avocat, œuf brouillé et graines : frais et généreux.",
+    "it": "Pane tostato con formaggio cremoso, Danbo, avocado, uovo strapazzato e semi: fresco e completo."
    },
    "m": [
     "calentito"
@@ -2035,11 +2035,11 @@
     "it": "Panino Serrano"
    },
    "d": {
-    "es": "Pan de la casa con queso crema especiado, queso danbo, hojas verdes, jamón crudo y tomate fresco.",
-    "en": "House bread with spiced cream cheese, Danbo cheese, fresh greens, cured ham and fresh tomato.",
-    "pt": "Pão da casa com cream cheese temperado, queijo Danbo, folhas verdes, presunto cru e tomate fresco.",
-    "fr": "Pain maison, fromage frais aux épices, fromage Danbo, salade verte, jambon cru et tomate fraîche.",
-    "it": "Pane della casa con formaggio cremoso speziato, Danbo, insalata, prosciutto crudo e pomodoro fresco."
+    "es": "Jamón crudo, queso danbo, queso crema especiado, hojas verdes y tomate fresco en pan de la casa.",
+    "en": "Cured ham, Danbo, spiced cream cheese, fresh greens and tomato on house bread.",
+    "pt": "Presunto cru, queijo Danbo, cream cheese temperado, folhas verdes e tomate fresco no pão da casa.",
+    "fr": "Jambon cru, Danbo, fromage frais aux épices, salade verte et tomate fraîche dans un pain maison.",
+    "it": "Prosciutto crudo, Danbo, formaggio cremoso speziato, insalata e pomodoro fresco nel pane della casa."
    },
    "m": [],
    "b": [
@@ -2077,11 +2077,11 @@
     "it": "Chipá Flat"
    },
    "d": {
-    "es": "Sandwich de chipá prensado relleno de jamón y queso cheddar.",
-    "en": "Pressed chipá (cheese bread) sandwich filled with ham and cheddar.",
-    "pt": "Sanduíche de chipá prensado recheado com presunto e queijo cheddar.",
-    "fr": "Sandwich de chipá (pain au fromage) pressé, garni de jambon et de cheddar.",
-    "it": "Panino di chipá (pane al formaggio) pressato, farcito con prosciutto e cheddar."
+    "es": "Chipá prensado y doradito, relleno de jamón y queso cheddar fundido.",
+    "en": "Pressed, golden chipá (cheese bread) filled with ham and melted cheddar.",
+    "pt": "Chipá prensado e douradinho, recheado com presunto e cheddar derretido.",
+    "fr": "Chipá (pain au fromage) pressé et doré, garni de jambon et de cheddar fondu.",
+    "it": "Chipá (pane al formaggio) pressato e dorato, farcito con prosciutto e cheddar fuso."
    },
    "m": [
     "calentito"
@@ -2123,11 +2123,11 @@
     "it": "Cheesecake ai frutti rossi"
    },
    "d": {
-    "es": "Cheesecake cremoso de sabor clásico, terminado con salsa de frutos rojos.",
-    "en": "Classic creamy cheesecake finished with red berry sauce.",
-    "pt": "Cheesecake clássico e cremoso, finalizado com calda de frutas vermelhas.",
-    "fr": "Cheesecake classique et crémeux, terminé par un coulis de fruits rouges.",
-    "it": "Cheesecake classica e cremosa, completata con salsa ai frutti rossi."
+    "es": "El clásico cremoso y suave, coronado con una salsa de frutos rojos que le da el toque justo.",
+    "en": "The smooth, creamy classic, topped with a red berry sauce for just the right touch.",
+    "pt": "O clássico cremoso e suave, coberto com calda de frutas vermelhas no ponto certo.",
+    "fr": "Le classique doux et crémeux, couronné d’un coulis de fruits rouges, juste ce qu’il faut.",
+    "it": "Il classico morbido e cremoso, coronato da una salsa ai frutti rossi che dà il tocco giusto."
    },
    "m": [
     "fresco",
@@ -2197,11 +2197,11 @@
     "it": "Key lime pie"
    },
    "d": {
-    "es": "Base crocante con relleno cremoso de lima, fresco y equilibrado.",
-    "en": "A crisp base with a creamy lime filling, fresh and balanced.",
-    "pt": "Base crocante com recheio cremoso de limão-taiti, fresco e equilibrado.",
-    "fr": "Base croustillante et crème au citron vert, fraîche et équilibrée.",
-    "it": "Base croccante con crema al lime, fresca ed equilibrata."
+    "es": "Base crocante y crema de lima suave: fresca, con el punto justo entre dulce y ácido.",
+    "en": "A crisp base and silky lime cream: fresh, perfectly balanced between sweet and tart.",
+    "pt": "Base crocante e creme de limão-taiti suave: fresca, no ponto entre o doce e o ácido.",
+    "fr": "Base croustillante et crème soyeuse au citron vert : fraîche, entre douceur et acidité.",
+    "it": "Base croccante e morbida crema al lime: fresca, in equilibrio tra dolce e aspro."
    },
    "m": [
     "fresco",
@@ -2241,11 +2241,11 @@
     "it": "Torta marquise al cioccolato"
    },
    "d": {
-    "es": "Bizcochuelo de chocolate, dulce de leche, crema chantilly y frutos rojos.",
-    "en": "Chocolate sponge layered with dulce de leche, Chantilly cream and red berries.",
-    "pt": "Pão de ló de chocolate com doce de leite, chantilly e frutas vermelhas.",
-    "fr": "Génoise au chocolat, dulce de leche, crème Chantilly et fruits rouges.",
-    "it": "Pan di Spagna al cioccolato, dulce de leche, panna Chantilly e frutti rossi."
+    "es": "Bizcochuelo de chocolate, dulce de leche y crema chantilly, con frutos rojos que le dan frescura.",
+    "en": "Chocolate sponge, dulce de leche and Chantilly cream, freshened with red berries.",
+    "pt": "Pão de ló de chocolate, doce de leite e chantilly, com o frescor das frutas vermelhas.",
+    "fr": "Génoise au chocolat, dulce de leche et crème Chantilly, relevés par la fraîcheur des fruits rouges.",
+    "it": "Pan di Spagna al cioccolato, dulce de leche e panna Chantilly, con la freschezza dei frutti rossi."
    },
    "m": [
     "fresco",
@@ -2287,11 +2287,11 @@
     "it": "Torta red velvet"
    },
    "d": {
-    "es": "Bizcochuelo de cacao con crema de queso; suave, cremoso y ligeramente ácido.",
-    "en": "Cocoa sponge with cream cheese frosting; soft, creamy and gently tangy.",
-    "pt": "Pão de ló de cacau com creme de queijo; macio, cremoso e levemente ácido.",
-    "fr": "Génoise au cacao et crème au fromage ; moelleuse, crémeuse et légèrement acidulée.",
-    "it": "Pan di Spagna al cacao con crema al formaggio; soffice, cremoso e leggermente acidulo."
+    "es": "Bizcochuelo de cacao aterciopelado con crema de queso: tierno, cremoso y apenas ácido.",
+    "en": "Velvety cocoa sponge with cream cheese frosting: tender, creamy and gently tangy.",
+    "pt": "Pão de ló de cacau aveludado com creme de queijo: macio, cremoso e levemente ácido.",
+    "fr": "Génoise au cacao veloutée et crème au fromage : tendre, crémeuse et légèrement acidulée.",
+    "it": "Vellutato pan di Spagna al cacao con crema al formaggio: tenero, cremoso e leggermente acidulo."
    },
    "m": [
     "fresco",
@@ -2331,11 +2331,11 @@
     "it": "Sablé alle mandorle"
    },
    "d": {
-    "es": "Dos capas crocantes de almendras tostadas con dulce de leche, crema y frutillas.",
-    "en": "Two crisp layers of toasted almonds with dulce de leche, cream and strawberries.",
-    "pt": "Duas camadas crocantes de amêndoas tostadas com doce de leite, creme e morangos.",
-    "fr": "Deux couches croustillantes aux amandes grillées, dulce de leche, crème et fraises.",
-    "it": "Due strati croccanti alle mandorle tostate con dulce de leche, crema e fragole."
+    "es": "Dos capas crocantes de almendras tostadas que abrazan dulce de leche, crema y frutillas.",
+    "en": "Two crisp toasted-almond layers embracing dulce de leche, cream and strawberries.",
+    "pt": "Duas camadas crocantes de amêndoas tostadas que abraçam doce de leite, creme e morangos.",
+    "fr": "Deux couches croustillantes d’amandes grillées autour de dulce de leche, crème et fraises.",
+    "it": "Due strati croccanti di mandorle tostate che abbracciano dulce de leche, crema e fragole."
    },
    "m": [
     "fresco",
@@ -2375,11 +2375,11 @@
     "it": "Torta firma Amelí"
    },
    "d": {
-    "es": "Bizcochuelo de vainilla con ganache de chocolate blanco, limón, nueces y leche condensada; dulce, cítrica y cremosa.",
-    "en": "Vanilla sponge with white chocolate ganache, lemon, walnuts and condensed milk; sweet, citrusy and creamy.",
-    "pt": "Pão de ló de baunilha com ganache de chocolate branco, limão, nozes e leite condensado; doce, cítrico e cremoso.",
-    "fr": "Génoise à la vanille, ganache au chocolat blanc, citron, noix et lait concentré ; douce, citronnée et crémeuse.",
-    "it": "Pan di Spagna alla vaniglia con ganache al cioccolato bianco, limone, noci e latte condensato; dolce, agrumata e cremosa."
+    "es": "La que lleva nuestro nombre: bizcochuelo de vainilla, ganache de chocolate blanco, limón, nueces y leche condensada.",
+    "en": "The one that bears our name: vanilla sponge, white chocolate ganache, lemon, walnuts and condensed milk.",
+    "pt": "A que leva o nosso nome: pão de ló de baunilha, ganache de chocolate branco, limão, nozes e leite condensado.",
+    "fr": "Celui qui porte notre nom : génoise vanille, ganache au chocolat blanc, citron, noix et lait concentré.",
+    "it": "Quella che porta il nostro nome: pan di Spagna alla vaniglia, ganache al cioccolato bianco, limone, noci e latte condensato."
    },
    "m": [
     "fresco",
@@ -2425,11 +2425,11 @@
     "it": "Torta Matilda"
    },
    "d": {
-    "es": "Bizcochuelo de chocolate, relleno con dulce de leche y cobertura de ganache de chocolate semiamargo.",
-    "en": "Chocolate sponge filled with dulce de leche and covered in a bittersweet chocolate ganache.",
-    "pt": "Pão de ló de chocolate recheado com doce de leite e coberto com ganache de chocolate meio amargo.",
-    "fr": "Génoise au chocolat fourrée au dulce de leche et nappée d’une ganache au chocolat mi-amer.",
-    "it": "Pan di Spagna al cioccolato farcito con dulce de leche e ricoperto di ganache al cioccolato fondente."
+    "es": "Para quienes aman el chocolate: bizcochuelo de chocolate, dulce de leche y ganache semiamargo.",
+    "en": "For chocolate lovers: chocolate sponge, dulce de leche and bittersweet ganache.",
+    "pt": "Para quem ama chocolate: pão de ló de chocolate, doce de leite e ganache meio amargo.",
+    "fr": "Pour les amoureux du chocolat : génoise au chocolat, dulce de leche et ganache mi-amère.",
+    "it": "Per chi ama il cioccolato: pan di Spagna al cioccolato, dulce de leche e ganache fondente."
    },
    "m": [
     "compartir"
