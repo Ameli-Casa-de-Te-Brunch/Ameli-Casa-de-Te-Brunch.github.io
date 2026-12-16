@@ -731,7 +731,7 @@ function render(){
      la ficha (abrirDetalle), a un toque de distancia. */
   const MAX_DESTACADOS_CARRUSEL = 6;
   $('carrusel').innerHTML=PRODS.filter(p=>p.dest).slice(0, MAX_DESTACADOS_CARRUSEL).map((p,i)=>{
-    const cat=CATS.find(c=>c.cod===p.cat);
+    const sec=secciones.find(x=>x.grupos.some(g=>g.items.includes(p)));
     const bd=p.b.map(k=>`<span class="badge ${BADGES[k].c}">${BADGES[k].t[lang]}</span>`).join('') + dispBadge(p);
     const precio=PRECIOS[p.id]?`<span class="precio">${textoPrecio(PRECIOS[p.id])}</span>`:'';
     const fotoContenido = p.img
@@ -739,7 +739,7 @@ function render(){
       : `<span class="inicial">${esc(p.n[lang].charAt(0))}</span>`;
     return `<article class="dcard" data-id="${esc(p.id)}" role="button" tabindex="0" aria-label="${esc(UI.verDetalle[lang])} ${esc(p.n[lang])}">
       <div class="foto ${p.img?'':`grad-${i%3}`}">${fotoContenido}<span class="mas" aria-hidden="true"><b>+</b> ${esc(UI.verMas[lang])}</span></div>
-      <div class="cuerpo">${bd}${cat?`<p class="dcard-cat">${esc(cat.nom[lang])}</p>`:''}<h3>${esc(p.n[lang])}</h3>${precio}</div></article>`;
+      <div class="cuerpo">${bd}${sec?`<p class="dcard-cat">${esc(sec.nom[lang])}</p>`:''}<h3>${esc(p.n[lang])}</h3>${precio}</div></article>`;
   }).join('');
   document.querySelectorAll('.dcard').forEach(card=>{
     card.addEventListener('click', ()=>abrirDetalle(card.dataset.id));
