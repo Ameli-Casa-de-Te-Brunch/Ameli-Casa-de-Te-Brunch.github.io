@@ -784,3 +784,12 @@ html[data-afs="1.3"] .lista,html[data-afs="2"] .lista{grid-template-columns:1fr}
   letter-spacing:.14em; text-transform:uppercase; cursor:pointer; text-decoration:underline; text-underline-offset:3px;
 }
 .car-auto:focus-visible{outline:2px solid var(--salvia); outline-offset:2px; border-radius:6px}
+
+/* Buscando: solo quedan los resultados, pegados al cuadro de búsqueda. */
+#contenido-menu.buscando .destacados,
+#contenido-menu.buscando .campana,
+#contenido-menu.buscando .prod.oculto,
+#contenido-menu.buscando section.cat.sin-resultados{display:none}
+.buscador-resultados{margin:8px 20px 0;text-align:center;font-size:calc(12.5px * var(--afs,1));font-weight:700;color:var(--texto-sec)}
+.buscador-resultados:empty{margin:0}
+.nb{white-space:nowrap}

@@ -144,13 +144,11 @@ def load_productos(filas: list, filas_backoffice: list | None = None) -> dict:
         grande = _numero(_celda(filas, r, COL["precio_grande"]))
         estado_alergenos = _celda(filas, r, COL["estado_alergenos"])
 
-        alergenos = None
+        alergenos, trazas = None, []
         if estado_alergenos in ec.ESTADOS_ALERGENOS_VALIDADOS:
             c = COL["alergenos_inicio"]
-            alergenos = {}
-            for clave, _nombre in ec.MAPA_ALERGENOS:
-                alergenos[clave] = _celda(filas, r, c) == "Sí"
-                c += 1
+            alergenos, trazas = ec.leer_alergenos(
+                _celda(filas, r, c + i) for i in range(len(ec.MAPA_ALERGENOS)))
 
         out[idv] = {
             "cat": cat_cod,
@@ -172,6 +170,7 @@ def load_productos(filas: list, filas_backoffice: list | None = None) -> dict:
             "tag": _celda(filas, r, COL["etiqueta_inicial"]) or None,
             "disp": ec.DISPONIBILIDAD_VALORES.get(_celda(filas, r, COL["disponibilidad"])),
             "alerg": alergenos,
+            "trazas": trazas,
             "estado_alergenos": estado_alergenos,
             "leche": opciones_leche.get(idv, []),
             "_fila": r,

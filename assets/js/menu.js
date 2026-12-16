@@ -32,7 +32,7 @@ let a11yPrefs = leerA11y();
 const LANGS = ['es','en','pt','fr','it'];
 const UI = {
  sub:{es:'Casa de Té · Brunch',en:'Tea House · Brunch',pt:'Casa de Chá · Brunch',fr:'Maison de thé · Brunch',it:'Casa del tè · Brunch'},
- lugar:{es:'Malargüe, Mendoza — hecho en casa, todos los días.',en:'Malargüe, Mendoza — homemade, every day.',pt:'Malargüe, Mendoza — feito em casa, todos os dias.',fr:'Malargüe, Mendoza — fait maison, tous les jours.',it:'Malargüe, Mendoza — fatto in casa, tutti i giorni.'},
+ lugar:{es:'Malargüe, Mendoza — donde los momentos encuentran su mesa.',en:'Malargüe, Mendoza — where moments find their table.',pt:'Malargüe, Mendoza — onde os momentos encontram a sua mesa.',fr:'Malargüe, Mendoza — là où les moments trouvent leur table.',it:'Malargüe, Mendoza — dove i momenti trovano la loro tavola.'},
  buenosDias:{es:'Buenos días',en:'Good morning',pt:'Bom dia',fr:'Bonjour',it:'Buongiorno'},
  buenasTardes:{es:'Buenas tardes',en:'Good afternoon',pt:'Boa tarde',fr:'Bon après-midi',it:'Buon pomeriggio'},
  buenasNoches:{es:'Buenas noches',en:'Good evening',pt:'Boa noite',fr:'Bonsoir',it:'Buonasera'},
@@ -55,7 +55,7 @@ const UI = {
  abreALas:{es:'Abre a las',en:'Opens at',pt:'Abre às',fr:'Ouvre à',it:'Apre alle'},
  cerrarSheet:{es:'Cerrar',en:'Close',pt:'Fechar',fr:'Fermer',it:'Chiudi'},
  verMas:{es:'Ver más',en:'See more',pt:'Ver mais',fr:'Voir plus',it:'Scopri'},
- pistaDetalle:{es:'Tocá cada opción para ver ingredientes, alérgenos y pedirla',en:'Tap any item to see ingredients, allergens and to order',pt:'Toque em cada opção para ver ingredientes, alérgenos e pedir',fr:'Touchez une option pour voir les ingrédients, les allergènes et commander',it:'Tocca ogni opzione per vedere ingredienti, allergeni e ordinare'},
+ pistaDetalle:{es:'Tocá cada opción para ver ingredientes y alérgenos',en:'Tap any item to see ingredients and allergens',pt:'Toque em cada opção para ver ingredientes e alérgenos',fr:'Touchez une option pour voir les ingrédients et les allergènes',it:'Tocca ogni opzione per vedere ingredienti e allergeni'},
  carPausar:{es:'Pausar',en:'Pause',pt:'Pausar',fr:'Pause',it:'Pausa'},
  carReanudar:{es:'Reanudar',en:'Play',pt:'Retomar',fr:'Reprendre',it:'Riprendi'},
  carAutoLabel:{es:'Pausar o reanudar el avance automático de los destacados',en:'Pause or resume the automatic movement of the highlights',pt:'Pausar ou retomar o avanço automático dos destaques',fr:'Mettre en pause ou reprendre le défilement automatique des spécialités',it:'Metti in pausa o riprendi lo scorrimento automatico dei preferiti'},
@@ -63,7 +63,7 @@ const UI = {
  anterior:{es:'Anterior',en:'Previous',pt:'Anterior',fr:'Précédent',it:'Precedente'},
  siguiente:{es:'Siguiente',en:'Next',pt:'Próximo',fr:'Suivant',it:'Successivo'},
  irA:{es:'Ir al destacado',en:'Go to highlight',pt:'Ir para o destaque',fr:'Aller à la spécialité',it:'Vai alla specialità'},
- leche:{es:'Disponible con leche vegetal o sin lactosa',en:'Available with plant-based or lactose-free milk',pt:'Disponível com leite vegetal ou sem lactose',fr:'Disponible avec du lait végétal ou sans lactose',it:'Disponibile con latte vegetale o senza lattosio'},
+ leche:{es:'Disponible con leche sin lactosa o vegetal (almendras u otra, según disponibilidad). Las de almendras y cajú son frutos secos.',en:'Available with lactose-free or plant-based milk (almond or other, subject to availability). Almond and cashew milks contain tree nuts.',pt:'Disponível com leite sem lactose ou vegetal (amêndoas ou outro, conforme disponibilidade). Os de amêndoas e caju são frutos secos.',fr:'Disponible avec du lait sans lactose ou végétal (amande ou autre, selon disponibilité). Les laits d’amande et de cajou sont des fruits à coque.',it:'Disponibile con latte senza lattosio o vegetale (mandorla o altro, secondo disponibilità). Quelli di mandorla e anacardi sono frutta a guscio.'},
  lecheVeg:{es:'Disponible con leche vegetal',en:'Available with plant-based milk',pt:'Disponível com leite vegetal',fr:'Disponible avec du lait végétal',it:'Disponibile con latte vegetale'},
  lecheLac:{es:'Disponible con leche sin lactosa',en:'Available with lactose-free milk',pt:'Disponível com leite sem lactose',fr:'Disponible avec du lait sans lactose',it:'Disponibile con latte senza lattosio'},
  inicio:{es:'Inicio',en:'Home',pt:'Início',fr:'Accueil',it:'Home'},
@@ -82,12 +82,13 @@ const UI = {
     arrepentimiento/identidad fiscal) -- Ignacio pidió mantenerla
     disponible por estar directamente ligada al menú real. */
  avisoAlergias:{es:'Si tenés alguna alergia o intolerancia alimentaria, informanos antes de realizar tu pedido. <a href="/informacion-alimentaria.html">Más información</a>.',en:'If you have any food allergy or intolerance, please let us know before ordering. <a href="/informacion-alimentaria.html">More information</a>.',pt:'Se você tem alguma alergia ou intolerância alimentar, avise-nos antes de pedir. <a href="/informacion-alimentaria.html">Mais informações</a>.',fr:'Si vous avez une allergie ou une intolérance alimentaire, informez-nous avant de commander. <a href="/informacion-alimentaria.html">Plus d’informations</a>.',it:'Se hai un’allergia o un’intolleranza alimentare, informaci prima di ordinare. <a href="/informacion-alimentaria.html">Maggiori informazioni</a>.'},
- avisoMoneda:{es:'Precios expresados en pesos argentinos (ARS). Las conversiones a otras monedas son orientativas.',en:'Prices shown in Argentine pesos (ARS). Conversions to other currencies are approximate.',pt:'Preços em pesos argentinos (ARS). As conversões para outras moedas são apenas orientativas.',fr:'Prix indiqués en pesos argentins (ARS). Les conversions dans d’autres devises sont indicatives.',it:'Prezzi in pesos argentini (ARS). Le conversioni in altre valute sono indicative.'},
+ avisoMoneda:{es:'Precios expresados en pesos argentinos (ARS).',en:'Prices shown in Argentine pesos (ARS). Conversions to other currencies are approximate.',pt:'Preços em pesos argentinos (ARS). As conversões para outras moedas são apenas orientativas.',fr:'Prix indiqués en pesos argentins (ARS). Les conversions dans d’autres devises sont indicatives.',it:'Prezzi in pesos argentini (ARS). Le conversioni in altre valute sono indicative.'},
  buscarLabel:{es:'Buscar en el menú',en:'Search the menu',pt:'Buscar no menu',fr:'Rechercher dans le menu',it:'Cerca nel menu'},
  buscarPlaceholder:{es:'¿Qué estás buscando?',en:'What are you looking for?',pt:'O que você está procurando?',fr:'Que recherchez-vous ?',it:'Cosa stai cercando?'},
  buscarLimpiar:{es:'Limpiar búsqueda',en:'Clear search',pt:'Limpar busca',fr:'Effacer la recherche',it:'Cancella ricerca'},
  buscarSinResultados:{es:'Sin resultados para tu búsqueda. Probá con otra palabra.',en:'No results for your search. Try a different word.',pt:'Nenhum resultado para sua busca. Tente outra palavra.',fr:'Aucun résultat pour votre recherche. Essayez un autre mot.',it:'Nessun risultato per la tua ricerca. Prova con un’altra parola.'},
  buscarResultados:{es:'resultados encontrados',en:'results found',pt:'resultados encontrados',fr:'résultats trouvés',it:'risultati trovati'},
+ buscarResultado:{es:'resultado encontrado',en:'result found',pt:'resultado encontrado',fr:'résultat trouvé',it:'risultato trovato'},
  volverCategorias:{es:'Categorías',en:'Categories',pt:'Categorias',fr:'Catégories',it:'Categorie'},
  agotadoHoy:{es:'Agotado por hoy',en:'Sold out today',pt:'Esgotado por hoje',fr:'Épuisé pour aujourd’hui',it:'Esaurito per oggi'},
  noDisponible:{es:'No disponible temporalmente',en:'Temporarily unavailable',pt:'Temporariamente indisponível',fr:'Temporairement indisponible',it:'Temporaneamente non disponibile'},
@@ -124,6 +125,7 @@ const ALERG_TXT = {
  caf:{es:'Cafeína',en:'Caffeine',pt:'Cafeína',fr:'Caféine',it:'Caffeina'},
 };
 const ALERG_CONTIENE = {es:'Contiene',en:'Contains',pt:'Contém',fr:'Contient',it:'Contiene'};
+const ALERG_PUEDE = {es:'Puede contener',en:'May contain',pt:'Pode conter',fr:'Peut contenir',it:'Può contenere'};
 const CAT_NOTAS = {
  BYJ:{es:'Vaso o jarra',en:'By the glass or by the jug',pt:'Copo ou jarra',fr:'Verre ou pichet',it:'Bicchiere o caraffa'},
  STC:{es:'Producto tercerizado',en:'Outsourced product',pt:'Produto terceirizado',fr:'Produit d’un tiers',it:'Prodotto di terzi'},
@@ -162,12 +164,13 @@ let lang='es', sheetProdId=null, terminoBusqueda='';
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
-/* precio en pesos siempre; USD como referencia siempre que este cargado
-   (lo pidio el dueño para cualquier idioma); EUR ademas solo para FR/IT,
-   los idiomas de zona euro. Los dos equivalentes son fijos del ultimo
-   build (tasa manual del Excel), no una cotizacion en vivo -- ver README. */
+/* precio en pesos siempre. En español va solo en pesos (2026-12-16, a
+   pedido de Ignacio); en los demás idiomas se suma USD, más EUR en FR/IT
+   y reales en PT. Son equivalentes fijos del último build (tasa manual del
+   Excel), no una cotización en vivo -- ver README. */
 function extrasPrecio(o){
   let extra = [];
+  if(lang==='es') return extra;
   if(o.usd) extra.push(esc(o.usd));
   if(o.eur && (lang==='fr' || lang==='it')) extra.push(esc(o.eur));
   if(o.brl && lang==='pt') extra.push(esc(o.brl));
@@ -177,17 +180,28 @@ function extrasPrecio(o){
    cargados los dos -- en vez de un único string "Chico $ X · Grande $ Y",
    se muestran como dos líneas separadas (.precio-nivel, ver menu.css),
    a pedido de Ignacio. Sin niveles, sigue el string de siempre. */
+const NIVEL_TXT = {
+ Chico:{es:'Chico',en:'Small',pt:'Pequeno',fr:'Petit',it:'Piccolo'},
+ Grande:{es:'Grande',en:'Large',pt:'Grande',fr:'Grand',it:'Grande'},
+ Vaso:{es:'Vaso',en:'Glass',pt:'Copo',fr:'Verre',it:'Bicchiere'},
+ Jarra:{es:'Jarra',en:'Jug',pt:'Jarra',fr:'Pichet',it:'Caraffa'},
+};
+/* cada conversión va entera en su línea: "(≈ USD 4)" no se corta al medio */
+function textoConversiones(extra){
+  return extra.map((x,i)=>`<span class="nb">${i?'':'('}${x}${i===extra.length-1?')':' ·'}</span>`).join(' ');
+}
 function textoPrecio(entry){
   if(!entry) return '';
   if(entry.niveles){
     return entry.niveles.map(n=>{
       const extra = extrasPrecio(n);
-      const base = `${esc(n.etiqueta)} ${esc(n.ars)}`;
-      return `<span class="precio-nivel">${extra.length ? `${base} <small>(${extra.join(' · ')})</small>` : base}</span>`;
+      const etiqueta = NIVEL_TXT[n.etiqueta] ? NIVEL_TXT[n.etiqueta][lang] : n.etiqueta;
+      const base = `${esc(etiqueta)} ${esc(n.ars)}`;
+      return `<span class="precio-nivel">${extra.length ? `${base} <small>${textoConversiones(extra)}</small>` : base}</span>`;
     }).join('');
   }
   const extra = extrasPrecio(entry);
-  return extra.length ? `${esc(entry.ars)} <small>(${extra.join(' · ')})</small>` : esc(entry.ars);
+  return extra.length ? `${esc(entry.ars)} <small>${textoConversiones(extra)}</small>` : esc(entry.ars);
 }
 
 /* ---------- estado abierto/cerrado (America/Argentina/Mendoza) ---------- */
@@ -257,6 +271,9 @@ function abrirDetalle(id){
     let html = positivos.map(k=>`<span class="alerg-tag positivo">${esc(ALERG_TXT[k][lang])}</span>`).join('');
     if(contiene.length){
       html += `<span class="alerg-tag advertencia">${esc(ALERG_CONTIENE[lang])}: ${contiene.map(k=>esc(ALERG_TXT[k][lang])).join(', ')}</span>`;
+    }
+    if(p.trazas && p.trazas.length){
+      html += `<span class="alerg-tag advertencia">${esc(ALERG_PUEDE[lang])}: ${p.trazas.map(k=>esc(ALERG_TXT[k][lang])).join(', ')}</span>`;
     }
     alergenos.innerHTML = html;
     alergenos.hidden = !html;
@@ -783,6 +800,7 @@ function aplicarFiltro(){
       p.setAttribute('tabindex','-1');
     }
   });
+  $('contenido-menu').classList.toggle('buscando', !!termino);
   document.querySelectorAll('section.cat').forEach(sec=>{
     sec.classList.toggle('sin-resultados', sec.querySelectorAll('.prod:not(.oculto)').length===0);
   });
@@ -792,7 +810,7 @@ function actualizarResultadosBusqueda(){
   const el=$('buscarResultados');
   if(!terminoBusqueda){ el.textContent=''; return; }
   const visibles=document.querySelectorAll('.prod:not(.oculto)').length;
-  el.textContent = visibles===0 ? UI.buscarSinResultados[lang] : `${visibles} ${UI.buscarResultados[lang]}`;
+  el.textContent = visibles===0 ? UI.buscarSinResultados[lang] : `${visibles} ${(visibles===1 ? UI.buscarResultado : UI.buscarResultados)[lang]}`;
 }
 let observer;
 function observarNav(){

@@ -99,7 +99,7 @@ class TestAplicacion(unittest.TestCase):
         self.assertEqual(e["ars"], "Chico $ 5.000 · Grande $ 6.000")
         self.assertEqual([n["ars"] for n in e["niveles"]], ["$ 5.000", "$ 6.000"])
         self.assertIn("usd", e["niveles"][0])
-        self.assertNotIn("usd", e["niveles"][1])  # el equivalente va solo en el primer nivel
+        self.assertIn("usd", e["niveles"][1])  # cada nivel lleva su equivalente
 
     def test_vaso_y_jarra_conservan_sus_etiquetas(self):
         data = _data()
