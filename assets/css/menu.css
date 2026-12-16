@@ -151,6 +151,15 @@ body{font-family:'Karla',sans-serif;background:var(--blanco);color:var(--tinta);
 .grad-1{background:var(--marron)}
 .grad-2{background:var(--verde-osc)}
 .foto img,.sheet-foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+/* Las fotos de producto son ilustraciones en acuarela sobre papel claro: se muestran
+   enteras (sin recortar la jarra o la taza) sobre el mismo tono de papel. */
+.foto:has(img),.sheet-foto:has(img){background:#fdf5ec}
+.foto img,.sheet-foto img{object-fit:contain;padding:6px}
+/* Las tarjetas con ilustración son más altas y dejan libre la franja de "+ Ver más". */
+.prod.compacta .foto:has(img),.dcard .foto:has(img){height:160px}
+.prod.compacta .foto img,.dcard .foto img{padding:4px 4px 34px}
+.sheet-foto:has(img){height:240px}
+.sheet-foto:has(img)::after{display:none}
 .stagger-0{transition-delay:0ms}.stagger-1{transition-delay:40ms}.stagger-2{transition-delay:80ms}
 .stagger-3{transition-delay:120ms}.stagger-4{transition-delay:160ms}.stagger-5{transition-delay:200ms}
 .stagger-6{transition-delay:200ms}.stagger-7{transition-delay:200ms}.stagger-8{transition-delay:200ms}
