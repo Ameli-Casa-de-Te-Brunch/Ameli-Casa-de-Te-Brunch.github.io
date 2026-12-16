@@ -174,7 +174,10 @@
     "mar": false,
     "alc": false,
     "caf": true
-   }
+   },
+   "trazas": [
+    "ses"
+   ]
   },
   {
    "id": "DYM002",
@@ -241,7 +244,7 @@
    ],
    "img": "assets/img/dym003.webp",
    "alerg": {
-    "veg": true,
+    "veg": false,
     "vgn": false,
     "tacc": false,
     "lac": false,
@@ -295,13 +298,17 @@
     "huev": false,
     "soja": false,
     "mani": false,
-    "fsec": false,
+    "fsec": true,
     "ses": false,
     "pesc": false,
     "mar": false,
     "alc": false,
     "caf": true
-   }
+   },
+   "trazas": [
+    "mani",
+    "ses"
+   ]
   },
   {
    "id": "TEH001",
@@ -330,7 +337,7 @@
    "alerg": {
     "veg": true,
     "vgn": true,
-    "tacc": true,
+    "tacc": false,
     "lac": true,
     "glu": false,
     "lech": false,
@@ -372,7 +379,7 @@
    "alerg": {
     "veg": true,
     "vgn": true,
-    "tacc": true,
+    "tacc": false,
     "lac": true,
     "glu": false,
     "lech": false,
@@ -414,7 +421,7 @@
    "alerg": {
     "veg": true,
     "vgn": true,
-    "tacc": true,
+    "tacc": false,
     "lac": true,
     "glu": false,
     "lech": false,
@@ -458,7 +465,7 @@
    "alerg": {
     "veg": true,
     "vgn": true,
-    "tacc": true,
+    "tacc": false,
     "lac": true,
     "glu": false,
     "lech": false,
@@ -472,6 +479,9 @@
     "alc": false,
     "caf": true
    },
+   "trazas": [
+    "fsec"
+   ],
    "tag": "Creación de la casa"
   },
   {
@@ -501,7 +511,7 @@
    "alerg": {
     "veg": true,
     "vgn": true,
-    "tacc": true,
+    "tacc": false,
     "lac": true,
     "glu": false,
     "lech": false,
@@ -544,7 +554,7 @@
    "alerg": {
     "veg": true,
     "vgn": true,
-    "tacc": true,
+    "tacc": false,
     "lac": true,
     "glu": false,
     "lech": false,
@@ -587,7 +597,7 @@
    "alerg": {
     "veg": true,
     "vgn": true,
-    "tacc": true,
+    "tacc": false,
     "lac": true,
     "glu": false,
     "lech": false,
@@ -630,7 +640,7 @@
    "alerg": {
     "veg": true,
     "vgn": true,
-    "tacc": true,
+    "tacc": false,
     "lac": true,
     "glu": false,
     "lech": false,
@@ -672,7 +682,7 @@
    "alerg": {
     "veg": true,
     "vgn": true,
-    "tacc": true,
+    "tacc": false,
     "lac": true,
     "glu": false,
     "lech": false,
@@ -714,7 +724,7 @@
    "alerg": {
     "veg": true,
     "vgn": true,
-    "tacc": true,
+    "tacc": false,
     "lac": true,
     "glu": false,
     "lech": false,
@@ -756,7 +766,7 @@
    "alerg": {
     "veg": true,
     "vgn": true,
-    "tacc": true,
+    "tacc": false,
     "lac": true,
     "glu": false,
     "lech": false,
@@ -798,7 +808,7 @@
    "alerg": {
     "veg": true,
     "vgn": false,
-    "tacc": true,
+    "tacc": false,
     "lac": false,
     "glu": false,
     "lech": true,
@@ -844,7 +854,7 @@
    "alerg": {
     "veg": true,
     "vgn": false,
-    "tacc": true,
+    "tacc": false,
     "lac": false,
     "glu": false,
     "lech": true,
@@ -890,7 +900,7 @@
    "alerg": {
     "veg": true,
     "vgn": false,
-    "tacc": true,
+    "tacc": false,
     "lac": false,
     "glu": false,
     "lech": true,
@@ -936,7 +946,7 @@
    "alerg": {
     "veg": true,
     "vgn": false,
-    "tacc": true,
+    "tacc": false,
     "lac": false,
     "glu": false,
     "lech": true,
@@ -982,7 +992,7 @@
    "alerg": {
     "veg": true,
     "vgn": false,
-    "tacc": true,
+    "tacc": false,
     "lac": false,
     "glu": false,
     "lech": true,
@@ -1029,7 +1039,7 @@
    "alerg": {
     "veg": true,
     "vgn": false,
-    "tacc": true,
+    "tacc": false,
     "lac": false,
     "glu": false,
     "lech": true,
@@ -1043,6 +1053,10 @@
     "alc": false,
     "caf": true
    },
+   "trazas": [
+    "mani",
+    "fsec"
+   ],
    "leche": [
     "veg",
     "lac"
@@ -1077,7 +1091,7 @@
    "alerg": {
     "veg": true,
     "vgn": false,
-    "tacc": true,
+    "tacc": false,
     "lac": false,
     "glu": false,
     "lech": true,
@@ -1125,7 +1139,7 @@
    "alerg": {
     "veg": true,
     "vgn": false,
-    "tacc": true,
+    "tacc": false,
     "lac": false,
     "glu": false,
     "lech": true,
@@ -1139,6 +1153,10 @@
     "alc": false,
     "caf": false
    },
+   "trazas": [
+    "mani",
+    "fsec"
+   ],
    "leche": [
     "veg",
     "lac"
@@ -1170,11 +1188,11 @@
    "img": "assets/img/cfr001.webp",
    "alerg": {
     "veg": true,
-    "vgn": false,
-    "tacc": true,
-    "lac": false,
+    "vgn": true,
+    "tacc": false,
+    "lac": true,
     "glu": false,
-    "lech": true,
+    "lech": false,
     "huev": false,
     "soja": false,
     "mani": false,
@@ -1216,7 +1234,7 @@
    "alerg": {
     "veg": true,
     "vgn": false,
-    "tacc": true,
+    "tacc": false,
     "lac": false,
     "glu": false,
     "lech": true,
@@ -1229,11 +1247,7 @@
     "mar": false,
     "alc": false,
     "caf": true
-   },
-   "leche": [
-    "veg",
-    "lac"
-   ]
+   }
   },
   {
    "id": "CFR002",
@@ -1262,7 +1276,7 @@
    "alerg": {
     "veg": true,
     "vgn": false,
-    "tacc": true,
+    "tacc": false,
     "lac": false,
     "glu": false,
     "lech": true,
@@ -1308,7 +1322,7 @@
    "alerg": {
     "veg": true,
     "vgn": false,
-    "tacc": true,
+    "tacc": false,
     "lac": false,
     "glu": false,
     "lech": true,
@@ -1351,7 +1365,7 @@
    "alerg": {
     "veg": true,
     "vgn": true,
-    "tacc": true,
+    "tacc": false,
     "lac": true,
     "glu": false,
     "lech": false,
@@ -1393,7 +1407,7 @@
    "alerg": {
     "veg": true,
     "vgn": true,
-    "tacc": true,
+    "tacc": false,
     "lac": true,
     "glu": false,
     "lech": false,
@@ -1436,7 +1450,7 @@
    "alerg": {
     "veg": true,
     "vgn": true,
-    "tacc": true,
+    "tacc": false,
     "lac": true,
     "glu": false,
     "lech": false,
@@ -1479,7 +1493,7 @@
    "alerg": {
     "veg": true,
     "vgn": true,
-    "tacc": true,
+    "tacc": false,
     "lac": true,
     "glu": false,
     "lech": false,
@@ -1522,7 +1536,7 @@
    "alerg": {
     "veg": true,
     "vgn": true,
-    "tacc": true,
+    "tacc": false,
     "lac": true,
     "glu": false,
     "lech": false,
@@ -1564,7 +1578,7 @@
    "alerg": {
     "veg": true,
     "vgn": true,
-    "tacc": true,
+    "tacc": false,
     "lac": true,
     "glu": false,
     "lech": false,
@@ -1606,10 +1620,10 @@
    "alerg": {
     "veg": true,
     "vgn": false,
-    "tacc": true,
+    "tacc": false,
     "lac": false,
     "glu": false,
-    "lech": false,
+    "lech": true,
     "huev": true,
     "soja": false,
     "mani": false,
@@ -1619,7 +1633,10 @@
     "mar": false,
     "alc": false,
     "caf": false
-   }
+   },
+   "trazas": [
+    "ses"
+   ]
   },
   {
    "id": "DEL003",
@@ -1651,7 +1668,7 @@
     "vgn": false,
     "tacc": false,
     "lac": false,
-    "glu": true,
+    "glu": false,
     "lech": true,
     "huev": true,
     "soja": false,
@@ -1663,6 +1680,9 @@
     "alc": false,
     "caf": false
    },
+   "trazas": [
+    "glu"
+   ],
    "tag": "Especialidad Amelí"
   },
   {
@@ -1697,7 +1717,7 @@
     "tacc": false,
     "lac": false,
     "glu": true,
-    "lech": false,
+    "lech": true,
     "huev": true,
     "soja": false,
     "mani": false,
@@ -1733,24 +1753,7 @@
     "dulce"
    ],
    "b": [],
-   "img": null,
-   "alerg": {
-    "veg": true,
-    "vgn": false,
-    "tacc": false,
-    "lac": false,
-    "glu": true,
-    "lech": false,
-    "huev": false,
-    "soja": false,
-    "mani": false,
-    "fsec": false,
-    "ses": false,
-    "pesc": false,
-    "mar": false,
-    "alc": false,
-    "caf": false
-   }
+   "img": null
   },
   {
    "id": "DEL006",
@@ -1777,7 +1780,7 @@
    "b": [],
    "img": "assets/img/del006.webp",
    "alerg": {
-    "veg": true,
+    "veg": false,
     "vgn": false,
     "tacc": false,
     "lac": false,
@@ -1793,6 +1796,9 @@
     "alc": false,
     "caf": false
    },
+   "trazas": [
+    "lech"
+   ],
    "tag": "Especialidad regional"
   },
   {
@@ -1818,7 +1824,24 @@
    "b": [
     "fav"
    ],
-   "img": "assets/img/del010.webp"
+   "img": "assets/img/del010.webp",
+   "alerg": {
+    "veg": true,
+    "vgn": false,
+    "tacc": false,
+    "lac": false,
+    "glu": true,
+    "lech": true,
+    "huev": true,
+    "soja": false,
+    "mani": false,
+    "fsec": false,
+    "ses": false,
+    "pesc": false,
+    "mar": false,
+    "alc": false,
+    "caf": false
+   }
   },
   {
    "id": "SAT001",
@@ -1851,7 +1874,7 @@
     "lac": false,
     "glu": true,
     "lech": true,
-    "huev": false,
+    "huev": true,
     "soja": false,
     "mani": false,
     "fsec": false,
@@ -1892,7 +1915,7 @@
     "tacc": false,
     "lac": false,
     "glu": true,
-    "lech": false,
+    "lech": true,
     "huev": false,
     "soja": false,
     "mani": false,
@@ -1936,17 +1959,20 @@
     "tacc": false,
     "lac": false,
     "glu": true,
-    "lech": false,
+    "lech": true,
     "huev": false,
     "soja": false,
     "mani": false,
-    "fsec": false,
+    "fsec": true,
     "ses": false,
     "pesc": false,
     "mar": false,
     "alc": false,
     "caf": false
    },
+   "trazas": [
+    "mani"
+   ],
    "tag": "Firma Amelí"
   },
   {
@@ -1981,7 +2007,7 @@
     "tacc": false,
     "lac": false,
     "glu": true,
-    "lech": false,
+    "lech": true,
     "huev": true,
     "soja": false,
     "mani": false,
@@ -1991,7 +2017,10 @@
     "mar": false,
     "alc": false,
     "caf": false
-   }
+   },
+   "trazas": [
+    "ses"
+   ]
   },
   {
    "id": "SAT006",
@@ -2016,7 +2045,24 @@
    "b": [
     "fav"
    ],
-   "img": "assets/img/sat006.webp"
+   "img": "assets/img/sat006.webp",
+   "alerg": {
+    "veg": false,
+    "vgn": false,
+    "tacc": false,
+    "lac": false,
+    "glu": true,
+    "lech": true,
+    "huev": false,
+    "soja": false,
+    "mani": false,
+    "fsec": false,
+    "ses": false,
+    "pesc": false,
+    "mar": false,
+    "alc": false,
+    "caf": false
+   }
   },
   {
    "id": "SAT010",
@@ -2041,7 +2087,28 @@
     "calentito"
    ],
    "b": [],
-   "img": "assets/img/sat010.webp"
+   "img": "assets/img/sat010.webp",
+   "alerg": {
+    "veg": false,
+    "vgn": false,
+    "tacc": false,
+    "lac": false,
+    "glu": false,
+    "lech": true,
+    "huev": false,
+    "soja": false,
+    "mani": false,
+    "fsec": false,
+    "ses": false,
+    "pesc": false,
+    "mar": false,
+    "alc": false,
+    "caf": false
+   },
+   "trazas": [
+    "glu",
+    "huev"
+   ]
   },
   {
    "id": "TYT003",
@@ -2070,12 +2137,12 @@
    "b": [],
    "img": "assets/img/tyt003.webp",
    "alerg": {
-    "veg": true,
+    "veg": false,
     "vgn": false,
     "tacc": false,
     "lac": false,
     "glu": true,
-    "lech": false,
+    "lech": true,
     "huev": false,
     "soja": false,
     "mani": false,
@@ -2115,23 +2182,6 @@
     "fav"
    ],
    "img": null,
-   "alerg": {
-    "veg": true,
-    "vgn": false,
-    "tacc": false,
-    "lac": false,
-    "glu": true,
-    "lech": false,
-    "huev": false,
-    "soja": false,
-    "mani": false,
-    "fsec": false,
-    "ses": false,
-    "pesc": false,
-    "mar": false,
-    "alc": false,
-    "caf": true
-   },
    "tag": "Creación de la casa"
   },
   {
@@ -2161,12 +2211,12 @@
    "b": [],
    "img": "assets/img/tyt005.webp",
    "alerg": {
-    "veg": true,
+    "veg": false,
     "vgn": false,
     "tacc": false,
     "lac": false,
     "glu": true,
-    "lech": false,
+    "lech": true,
     "huev": false,
     "soja": false,
     "mani": false,
@@ -2212,8 +2262,8 @@
     "tacc": false,
     "lac": false,
     "glu": true,
-    "lech": false,
-    "huev": false,
+    "lech": true,
+    "huev": true,
     "soja": false,
     "mani": false,
     "fsec": false,
@@ -2237,11 +2287,11 @@
     "it": "Torta red velvet"
    },
    "d": {
-    "es": "Bizcochuelo de cacao con crema de queso y frutillas; suave, cremoso y ligeramente ácido.",
-    "en": "Cocoa sponge with cream cheese frosting and strawberries; soft, creamy and gently tangy.",
-    "pt": "Pão de ló de cacau com creme de queijo e morangos; macio, cremoso e levemente ácido.",
-    "fr": "Génoise au cacao, crème au fromage et fraises ; moelleuse, crémeuse et légèrement acidulée.",
-    "it": "Pan di Spagna al cacao con crema al formaggio e fragole; soffice, cremoso e leggermente acidulo."
+    "es": "Bizcochuelo de cacao con crema de queso; suave, cremoso y ligeramente ácido.",
+    "en": "Cocoa sponge with cream cheese frosting; soft, creamy and gently tangy.",
+    "pt": "Pão de ló de cacau com creme de queijo; macio, cremoso e levemente ácido.",
+    "fr": "Génoise au cacao et crème au fromage ; moelleuse, crémeuse et légèrement acidulée.",
+    "it": "Pan di Spagna al cacao con crema al formaggio; soffice, cremoso e leggermente acidulo."
    },
    "m": [
     "fresco",
@@ -2256,8 +2306,8 @@
     "tacc": false,
     "lac": false,
     "glu": true,
-    "lech": false,
-    "huev": false,
+    "lech": true,
+    "huev": true,
     "soja": false,
     "mani": false,
     "fsec": false,
@@ -2300,11 +2350,11 @@
     "tacc": false,
     "lac": false,
     "glu": true,
-    "lech": false,
+    "lech": true,
     "huev": false,
     "soja": false,
     "mani": false,
-    "fsec": false,
+    "fsec": true,
     "ses": false,
     "pesc": false,
     "mar": false,
@@ -2346,17 +2396,20 @@
     "tacc": false,
     "lac": false,
     "glu": true,
-    "lech": false,
-    "huev": false,
+    "lech": true,
+    "huev": true,
     "soja": false,
     "mani": false,
-    "fsec": false,
+    "fsec": true,
     "ses": false,
     "pesc": false,
     "mar": false,
     "alc": false,
     "caf": false
    },
+   "trazas": [
+    "mani"
+   ],
    "tag": "Producto insignia"
   },
   {
@@ -2382,7 +2435,24 @@
     "compartir"
    ],
    "b": [],
-   "img": "assets/img/tyt008.webp"
+   "img": "assets/img/tyt008.webp",
+   "alerg": {
+    "veg": true,
+    "vgn": false,
+    "tacc": false,
+    "lac": false,
+    "glu": true,
+    "lech": true,
+    "huev": true,
+    "soja": false,
+    "mani": false,
+    "fsec": false,
+    "ses": false,
+    "pesc": false,
+    "mar": false,
+    "alc": false,
+    "caf": false
+   }
   },
   {
    "id": "STC004",
@@ -2407,17 +2477,15 @@
     "llevar",
     "dulce"
    ],
-   "b": [
-    "sintacc"
-   ],
+   "b": [],
    "img": null,
    "alerg": {
     "veg": true,
     "vgn": false,
-    "tacc": true,
+    "tacc": false,
     "lac": false,
     "glu": false,
-    "lech": false,
+    "lech": true,
     "huev": false,
     "soja": false,
     "mani": false,
@@ -2453,14 +2521,12 @@
     "llevar",
     "dulce"
    ],
-   "b": [
-    "sintacc"
-   ],
+   "b": [],
    "img": null,
    "alerg": {
     "veg": true,
     "vgn": false,
-    "tacc": true,
+    "tacc": false,
     "lac": false,
     "glu": false,
     "lech": false,
@@ -2499,17 +2565,15 @@
     "llevar",
     "dulce"
    ],
-   "b": [
-    "sintacc"
-   ],
+   "b": [],
    "img": null,
    "alerg": {
-    "veg": true,
+    "veg": false,
     "vgn": false,
-    "tacc": true,
+    "tacc": false,
     "lac": false,
     "glu": false,
-    "lech": false,
+    "lech": true,
     "huev": false,
     "soja": false,
     "mani": false,
@@ -2544,9 +2608,7 @@
     "fresco",
     "llevar"
    ],
-   "b": [
-    "sintacc"
-   ],
+   "b": [],
    "img": null
   },
   {
@@ -2571,9 +2633,7 @@
    "m": [
     "llevar"
    ],
-   "b": [
-    "sintacc"
-   ],
+   "b": [],
    "img": null
   }
  ],
@@ -2599,7 +2659,10 @@
     },
     {
      "etiqueta": "Jarra",
-     "ars": "$ 16.000"
+     "ars": "$ 16.000",
+     "usd": "≈ USD 11",
+     "eur": "≈ EUR 9",
+     "brl": "≈ R$ 55"
     }
    ]
   },
@@ -2624,7 +2687,10 @@
     },
     {
      "etiqueta": "Jarra",
-     "ars": "$ 13.000"
+     "ars": "$ 13.000",
+     "usd": "≈ USD 9",
+     "eur": "≈ EUR 8",
+     "brl": "≈ R$ 45"
     }
    ]
   },
@@ -2643,7 +2709,10 @@
     },
     {
      "etiqueta": "Jarra",
-     "ars": "$ 14.000"
+     "ars": "$ 14.000",
+     "usd": "≈ USD 9",
+     "eur": "≈ EUR 8",
+     "brl": "≈ R$ 48"
     }
    ]
   },
@@ -2662,7 +2731,10 @@
     },
     {
      "etiqueta": "Jarra",
-     "ars": "$ 16.000"
+     "ars": "$ 16.000",
+     "usd": "≈ USD 11",
+     "eur": "≈ EUR 9",
+     "brl": "≈ R$ 55"
     }
    ]
   },
@@ -2681,7 +2753,10 @@
     },
     {
      "etiqueta": "Grande",
-     "ars": "$ 5.600"
+     "ars": "$ 5.600",
+     "usd": "≈ USD 4",
+     "eur": "≈ EUR 3",
+     "brl": "≈ R$ 19"
     }
    ]
   },
@@ -2700,7 +2775,10 @@
     },
     {
      "etiqueta": "Grande",
-     "ars": "$ 5.600"
+     "ars": "$ 5.600",
+     "usd": "≈ USD 4",
+     "eur": "≈ EUR 3",
+     "brl": "≈ R$ 19"
     }
    ]
   },
@@ -2719,7 +2797,10 @@
     },
     {
      "etiqueta": "Grande",
-     "ars": "$ 5.600"
+     "ars": "$ 5.600",
+     "usd": "≈ USD 4",
+     "eur": "≈ EUR 3",
+     "brl": "≈ R$ 19"
     }
    ]
   },
@@ -2738,7 +2819,10 @@
     },
     {
      "etiqueta": "Grande",
-     "ars": "$ 5.600"
+     "ars": "$ 5.600",
+     "usd": "≈ USD 4",
+     "eur": "≈ EUR 3",
+     "brl": "≈ R$ 19"
     }
    ]
   },
@@ -2757,7 +2841,10 @@
     },
     {
      "etiqueta": "Grande",
-     "ars": "$ 5.000"
+     "ars": "$ 5.000",
+     "usd": "≈ USD 3",
+     "eur": "≈ EUR 3",
+     "brl": "≈ R$ 17"
     }
    ]
   },
@@ -2776,7 +2863,10 @@
     },
     {
      "etiqueta": "Grande",
-     "ars": "$ 6.200"
+     "ars": "$ 6.200",
+     "usd": "≈ USD 4",
+     "eur": "≈ EUR 4",
+     "brl": "≈ R$ 21"
     }
    ]
   },
@@ -2801,7 +2891,10 @@
     },
     {
      "etiqueta": "Grande",
-     "ars": "$ 6.000"
+     "ars": "$ 6.000",
+     "usd": "≈ USD 4",
+     "eur": "≈ EUR 3",
+     "brl": "≈ R$ 21"
     }
    ]
   },
@@ -2820,7 +2913,10 @@
     },
     {
      "etiqueta": "Grande",
-     "ars": "$ 5.000"
+     "ars": "$ 5.000",
+     "usd": "≈ USD 3",
+     "eur": "≈ EUR 3",
+     "brl": "≈ R$ 17"
     }
    ]
   },
@@ -2982,7 +3078,10 @@
     },
     {
      "etiqueta": "Grande",
-     "ars": "$ 5.600"
+     "ars": "$ 5.600",
+     "usd": "≈ USD 4",
+     "eur": "≈ EUR 3",
+     "brl": "≈ R$ 19"
     }
    ]
   },
@@ -3001,7 +3100,10 @@
     },
     {
      "etiqueta": "Grande",
-     "ars": "$ 5.800"
+     "ars": "$ 5.800",
+     "usd": "≈ USD 4",
+     "eur": "≈ EUR 3",
+     "brl": "≈ R$ 20"
     }
    ]
   },
@@ -3020,7 +3122,10 @@
     },
     {
      "etiqueta": "Grande",
-     "ars": "$ 5.800"
+     "ars": "$ 5.800",
+     "usd": "≈ USD 4",
+     "eur": "≈ EUR 3",
+     "brl": "≈ R$ 20"
     }
    ]
   },
@@ -3039,15 +3144,18 @@
     },
     {
      "etiqueta": "Grande",
-     "ars": "$ 5.800"
+     "ars": "$ 5.800",
+     "usd": "≈ USD 4",
+     "eur": "≈ EUR 3",
+     "brl": "≈ R$ 20"
     }
    ]
   },
   "TYT003": {
-   "ars": "$ 9.300",
+   "ars": "$ 9.500",
    "usd": "≈ USD 6",
-   "eur": "≈ EUR 5",
-   "brl": "≈ R$ 32"
+   "eur": "≈ EUR 6",
+   "brl": "≈ R$ 33"
   },
   "TYT007": {
    "ars": "$ 12.000",
@@ -3110,10 +3218,10 @@
    "brl": "≈ R$ 17"
   },
   "SAT010": {
-   "ars": "$ 7.000",
-   "usd": "≈ USD 5",
-   "eur": "≈ EUR 4",
-   "brl": "≈ R$ 24"
+   "ars": "$ 4.000",
+   "usd": "≈ USD 3",
+   "eur": "≈ EUR 2",
+   "brl": "≈ R$ 14"
   },
   "STC007": {
    "ars": "$ 9.500",
@@ -3136,7 +3244,10 @@
     },
     {
      "etiqueta": "Grande",
-     "ars": "$ 5.600"
+     "ars": "$ 5.600",
+     "usd": "≈ USD 4",
+     "eur": "≈ EUR 3",
+     "brl": "≈ R$ 19"
     }
    ]
   },
@@ -3155,7 +3266,10 @@
     },
     {
      "etiqueta": "Grande",
-     "ars": "$ 5.600"
+     "ars": "$ 5.600",
+     "usd": "≈ USD 4",
+     "eur": "≈ EUR 3",
+     "brl": "≈ R$ 19"
     }
    ]
   }

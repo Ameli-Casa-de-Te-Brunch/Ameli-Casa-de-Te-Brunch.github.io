@@ -346,6 +346,10 @@ def validate_menu_json(data) -> tuple[list[str], list[str]]:
                     if not isinstance(p["alerg"][clave], bool):
                         errors.append(f"{etiqueta}: 'alerg.{clave}' tiene que ser booleano.")
 
+        if "trazas" in p:
+            _validar_enumeracion(errors, etiqueta, "trazas", p.get("trazas"),
+                                 ALERGENOS_VALIDOS - set(ec.ALERGENOS_POSITIVOS), exigir_sin_duplicados=True)
+
         if "tag" in p and not isinstance(p["tag"], str):
             errors.append(f"{etiqueta}: 'tag' tiene que ser un string.")
 
