@@ -290,17 +290,12 @@ class TestNivelesPrecio(unittest.TestCase):
         self.assertEqual(niveles[0]["etiqueta"], "Vaso")
         self.assertEqual(niveles[1]["etiqueta"], "Jarra")
 
-    def test_equivalentes_solo_en_el_primer_nivel_nunca_en_el_segundo(self):
-        """Mismo criterio que equivalente() ya usaba para 'ars': el
-        equivalente en otras monedas nunca va en el precio grande, para no
-        saturar la tarjeta con cuatro números."""
+    def test_cada_nivel_lleva_sus_propios_equivalentes(self):
         niveles = ec.niveles_precio(4800, 5600, "CCL", 950, 1050, 172)
-        self.assertIn("usd", niveles[0])
-        self.assertIn("eur", niveles[0])
-        self.assertIn("brl", niveles[0])
-        self.assertNotIn("usd", niveles[1])
-        self.assertNotIn("eur", niveles[1])
-        self.assertNotIn("brl", niveles[1])
+        for clave in ("usd", "eur", "brl"):
+            self.assertIn(clave, niveles[0])
+            self.assertIn(clave, niveles[1])
+        self.assertEqual(niveles[1]["usd"], ec.equivalente(5600, 950, "USD"))
 
     def test_un_solo_precio_no_arma_niveles(self):
         self.assertIsNone(ec.niveles_precio(4800, None, "CCL", 950, 1050, 172))

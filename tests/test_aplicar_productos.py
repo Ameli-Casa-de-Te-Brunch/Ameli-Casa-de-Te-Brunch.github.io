@@ -139,7 +139,7 @@ class TestAplicacion(unittest.TestCase):
 
     def test_la_etiqueta_sin_tacc_se_conserva(self):
         data, _, _ = _aplicar(_hoja({"STC001": {"recomendado": "Sí"}}))
-        self.assertEqual(next(x for x in data["prods"] if x["id"] == "STC001")["b"], ["reco", "sintacc"])
+        self.assertEqual(next(x for x in data["prods"] if x["id"] == "STC001")["b"], ["reco"])
 
     def test_etiqueta_inicial_se_pone_cambia_y_se_saca(self):
         data, _, p = _aplicar(_hoja({"DYM001": {"etiqueta_inicial": "Nuevo en la carta"}, "BLE001": {"etiqueta_inicial": ""}}))

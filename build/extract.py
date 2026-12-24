@@ -114,13 +114,11 @@ def load_productos(wb):
         grande = ws.cell(row=r, column=COL["precio_grande"]).value
         estado_alergenos = ws.cell(row=r, column=COL["estado_alergenos"]).value
 
-        alergenos = None
+        alergenos, trazas = None, []
         if estado_alergenos in ESTADOS_ALERGENOS_VALIDADOS:
             c = COL["alergenos_inicio"]
-            alergenos = {}
-            for clave, _nombre in _MAPA_ALERGENOS:
-                alergenos[clave] = ws.cell(row=r, column=c).value == "Sí"
-                c += 1
+            alergenos, trazas = ec.leer_alergenos(
+                ws.cell(row=r, column=c + i).value for i in range(len(_MAPA_ALERGENOS)))
 
         out[idv] = {
             "cat": cat_cod,
@@ -145,6 +143,7 @@ def load_productos(wb):
             "tag": ws.cell(row=r, column=COL["etiqueta_inicial"]).value or None,
             "disp": DISPONIBILIDAD_VALORES.get(ws.cell(row=r, column=COL["disponibilidad"]).value),
             "alerg": alergenos,
+            "trazas": trazas,
             "estado_alergenos": estado_alergenos,
             "leche": opciones_leche.get(idv, []),
             "_fila": r,

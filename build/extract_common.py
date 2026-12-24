@@ -52,6 +52,21 @@ MAPA_ALERGENOS = [
     ("alc", "Contiene alcohol"), ("caf", "Contiene cafeína"),
 ]
 
+# Afirmaciones positivas; el resto del mapa son columnas "Contiene X", que además
+# de "Sí"/"No" admiten "Puede contener" (se publica aparte, en "trazas").
+ALERGENOS_POSITIVOS = ("veg", "vgn", "tacc", "lac")
+VALOR_PUEDE_CONTENER = "Puede contener"
+
+
+def leer_alergenos(valores):
+    """Valores de las 15 columnas, en el orden de MAPA_ALERGENOS -> (alerg, trazas)."""
+    alerg, trazas = {}, []
+    for (clave, _nombre), valor in zip(MAPA_ALERGENOS, valores):
+        alerg[clave] = valor == "Sí"
+        if valor == VALOR_PUEDE_CONTENER and clave not in ALERGENOS_POSITIVOS:
+            trazas.append(clave)
+    return alerg, trazas
+
 # Valores de la columna "Disponibilidad hoy" -> código corto publicado.
 # Ausente o "Disponible" (el default) no se publica -- un producto sin
 # esta columna cargada se sigue mostrando normal, sin badge. "Inactivo"
@@ -100,24 +115,20 @@ def niveles_precio(chico, grande, cat_cod, tasa_usd, tasa_eur, tasa_brl):
     separado"). None si solo hay un precio: ahí 'ars' (formatear_precio())
     ya alcanza, no hay nada que separar.
 
-    El equivalente en otras monedas solo va en el primer nivel -- mismo
-    criterio que equivalente() ya usaba para 'ars' (nunca el grande, para
-    no saturar la tarjeta con cuatro números)."""
+    Cada nivel lleva sus propios equivalentes en otras monedas (2026-12-16,
+    a pedido de Ignacio: en los idiomas extranjeros todos los precios)."""
     if chico in (None, "") or grande in (None, ""):
         return None
     et1, et2 = etiquetas_niveles(cat_cod)
-    nivel1 = {"etiqueta": et1, "ars": _fmt_precio_ars(chico)}
-    usd = equivalente(chico, tasa_usd, "USD")
-    eur = equivalente(chico, tasa_eur, "EUR")
-    brl = equivalente(chico, tasa_brl, "R$")
-    if usd:
-        nivel1["usd"] = usd
-    if eur:
-        nivel1["eur"] = eur
-    if brl:
-        nivel1["brl"] = brl
-    nivel2 = {"etiqueta": et2, "ars": _fmt_precio_ars(grande)}
-    return [nivel1, nivel2]
+    niveles = []
+    for etiqueta, precio in ((et1, chico), (et2, grande)):
+        nivel = {"etiqueta": etiqueta, "ars": _fmt_precio_ars(precio)}
+        for clave, tasa, simbolo in (("usd", tasa_usd, "USD"), ("eur", tasa_eur, "EUR"), ("brl", tasa_brl, "R$")):
+            texto = equivalente(precio, tasa, simbolo)
+            if texto:
+                nivel[clave] = texto
+        niveles.append(nivel)
+    return niveles
 
 
 def equivalente(precio_ars, tasa, simbolo):
@@ -162,8 +173,6 @@ def badges_for(prod):
         b.append("pedido")
     elif prod["nuevo"]:
         b.append("nuevo")
-    if prod["cat"] == "STC":
-        b.append("sintacc")
     return b
 
 
@@ -455,6 +464,8 @@ def ensamblar(productos: dict, cats: list, config: dict, overrides: dict) -> dic
             item["alt"] = prod["alt"]
         if prod["alerg"] is not None:
             item["alerg"] = prod["alerg"]
+            if prod.get("trazas"):
+                item["trazas"] = prod["trazas"]
         if prod["tag"]:
             item["tag"] = prod["tag"]
         if prod["leche"]:
@@ -479,7 +490,7 @@ def ensamblar(productos: dict, cats: list, config: dict, overrides: dict) -> dic
 # si su fila individual está validada — el resto (costos, ingredientes,
 # personalización, notas operativas, fila de origen) se queda afuera de lo
 # que se versiona y se publica.
-CAMPOS_PROD_PUBLICOS = ("id", "cat", "orden", "dest", "n", "d", "m", "b", "img", "alt", "alerg", "tag", "leche", "disp")
+CAMPOS_PROD_PUBLICOS = ("id", "cat", "orden", "dest", "n", "d", "m", "b", "img", "alt", "alerg", "trazas", "tag", "leche", "disp")
 CAMPOS_CONFIG_PUBLICOS = ("moneda", "whatsapp", "instagram", "direccion", "url_base", "tripadvisor", "google_resenas")
 
 

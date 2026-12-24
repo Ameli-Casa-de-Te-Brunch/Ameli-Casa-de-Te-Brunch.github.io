@@ -25,8 +25,8 @@ __CSP_META__
 <link rel="preload" href="assets/fonts/cormorant-garamond.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/cormorant-garamond-italic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/karla.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/menu.css?v=20261014-83">
-<link rel="stylesheet" href="assets/css/temas.css?v=20261008-1">
+<link rel="stylesheet" href="assets/css/menu.css?v=20261216-4">
+<link rel="stylesheet" href="assets/css/temas.css?v=20261031-2">
 <!-- Temas por calendario (2026-10-08): ver build/calendario.py. Bloque JSON de datos
      (la CSP no lo trata como script ejecutable) + script en el head, sin defer, para
      que html[data-tema] exista antes del primer pintado. -->
@@ -85,7 +85,6 @@ __CSP_META__
   <p class="estado" id="estadoChip"><span class="punto"></span><span id="estadoTexto"></span></p>
   <p class="lugar" id="heroLugar"></p>
 </div>
-<div class="cinta" aria-hidden="true"><div class="cinta-pista"><div class="cinta-grupo"><span>amelí ✻ casa de té &amp; brunch ✻</span><span>amelí ✻ casa de té &amp; brunch ✻</span><span>amelí ✻ casa de té &amp; brunch ✻</span><span>amelí ✻ casa de té &amp; brunch ✻</span><span>amelí ✻ casa de té &amp; brunch ✻</span><span>amelí ✻ casa de té &amp; brunch ✻</span></div><div class="cinta-grupo"><span>amelí ✻ casa de té &amp; brunch ✻</span><span>amelí ✻ casa de té &amp; brunch ✻</span><span>amelí ✻ casa de té &amp; brunch ✻</span><span>amelí ✻ casa de té &amp; brunch ✻</span><span>amelí ✻ casa de té &amp; brunch ✻</span><span>amelí ✻ casa de té &amp; brunch ✻</span></div></div></div>
 <main id="contenido-menu" tabindex="-1">
 <div class="hero-texto">
   <p class="saludo" id="heroSaludo"></p>
@@ -93,20 +92,12 @@ __CSP_META__
 </div>
 
 <!-- Campaña vigente (tipo "campana" de la hoja Calendario). Vacía y oculta hasta que
-     assets/js/agenda.js la rellena. El botón abre WhatsApp con el pedido escrito. -->
+     assets/js/agenda.js la rellena. Sin botón de pedido (se sacó el 2026-11-09). -->
 <section class="campana" id="campanaDia" aria-labelledby="campanaTitulo" hidden>
   <p class="campana-etiqueta"></p>
   <h2 class="campana-titulo" id="campanaTitulo"></h2>
   <p class="campana-mensaje" hidden></p>
-  <!--WSP_START--><a class="campana-cta" href="https://wa.me/__WSP_NUMBER__" target="_blank" rel="noopener noreferrer"><span class="campana-cta-texto">Hacer mi pedido</span></a><!--WSP_END-->
 </section>
-
-<div class="momentos" id="momentos">
-  <h2 id="momTitle"></h2>
-  <p class="hint" id="momHint"></p>
-  <div class="chips" id="chips" role="group"></div>
-  <button class="limpiar" id="limpiar"></button>
-</div>
 
 <p class="aviso-alergias" id="avisoAlergias" role="note"></p>
 
@@ -118,7 +109,8 @@ __CSP_META__
     <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
   </button>
 </div>
-<p class="buscador-resultados sr-only" id="buscarResultados" aria-live="polite"></p>
+<p class="buscador-resultados" id="buscarResultados" aria-live="polite"></p>
+<p class="pista-detalle" id="pistaDetalle"></p>
 
 <nav class="navcat" id="navcat" aria-label="Categorías"></nav>
 
@@ -133,6 +125,7 @@ __CSP_META__
   </button>
   <div class="carrusel" id="carrusel"></div>
   <p class="car-indicador" id="carIndicador" aria-hidden="true"></p>
+  <button class="car-auto" id="carAuto" type="button" aria-pressed="false"></button>
 </div>
 
 <p class="aviso-moneda" id="avisoMoneda"></p>
@@ -151,23 +144,6 @@ __CSP_META__
   <!--DIRECCION_START--><p class="datos"><a href="__DIRECCION_MAPS_URL__" id="footDireccion" target="_blank" rel="noopener noreferrer">__DIRECCION__</a></p><!--DIRECCION_END-->
   <p class="datos" id="footDatos"></p>
 </footer>
-
-<!-- Ícono de globo de diálogo genérico dibujado a mano, no el isotipo de
-     WhatsApp -- mismo criterio ya documentado en web/templates para
-     .whatsapp-flotante: es una marca de terceros y no hay autorización
-     para reproducir su símbolo, el destino del enlace alcanza para
-     identificarlo. Antes acá había el logo real de WhatsApp; se
-     corrige para que coincida con la página y para no reproducir esa
-     marca sin autorización. -->
-<!--WSP_START--><a class="barra-pedido" id="barraPedido" href="https://wa.me/__WSP_NUMBER__?text=Hola%20Amel%C3%AD!" target="_blank" rel="noopener noreferrer">Hacé tu pedido por WhatsApp</a><a class="wsp" href="https://wa.me/__WSP_NUMBER__?text=Hola%20Amel%C3%AD!" target="_blank" rel="noopener noreferrer" id="wspBtn">
-  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-    <path d="M4 12a8 8 0 1 1 3.2 6.4L4 20l1.3-3.6A7.96 7.96 0 0 1 4 12Z"/>
-    <circle cx="9" cy="12" r=".6" fill="currentColor" stroke="none"/>
-    <circle cx="12" cy="12" r=".6" fill="currentColor" stroke="none"/>
-    <circle cx="15" cy="12" r=".6" fill="currentColor" stroke="none"/>
-  </svg>
-  <span class="sr-only">WhatsApp</span>
-</a><!--WSP_END-->
 
 <div class="a11y-backdrop" id="a11yBackdrop" hidden></div>
 <div class="a11y-panel" id="a11yPanel" role="dialog" aria-modal="true" aria-labelledby="a11yTitle" hidden tabindex="-1">
@@ -209,19 +185,6 @@ __CSP_META__
     <p id="sheetDesc"></p>
     <div class="sheet-alergenos" id="sheetAlergenos"></div>
     <p class="sheet-leche" id="sheetLeche" hidden></p>
-    <div class="sheet-acciones">
-      <!-- Mismo ícono genérico que .wsp más abajo -- ver esa nota sobre
-           por qué no es el isotipo de WhatsApp. -->
-      <a class="btn-pedir" id="sheetPedir" target="_blank" rel="noopener noreferrer">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M4 12a8 8 0 1 1 3.2 6.4L4 20l1.3-3.6A7.96 7.96 0 0 1 4 12Z"/>
-          <circle cx="9" cy="12" r=".6" fill="currentColor" stroke="none"/>
-          <circle cx="12" cy="12" r=".6" fill="currentColor" stroke="none"/>
-          <circle cx="15" cy="12" r=".6" fill="currentColor" stroke="none"/>
-        </svg>
-        <span id="sheetPedirTxt"></span>
-      </a>
-    </div>
   </div>
 </div>
 
@@ -230,8 +193,7 @@ __CSP_META__
 const CATS = __CATS_JSON__;
 const PRODS = __PRODS_JSON__;
 const PRECIOS = __PRECIOS_JSON__;
-const WSP_NUMBER = '__WSP_NUMBER__';
 </script>
-<script src="assets/js/menu.js"></script>
+<script src="assets/js/menu.js?v=20261216-6"></script>
 </body>
 </html>

@@ -151,6 +151,15 @@ body{font-family:'Karla',sans-serif;background:var(--blanco);color:var(--tinta);
 .grad-1{background:var(--marron)}
 .grad-2{background:var(--verde-osc)}
 .foto img,.sheet-foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+/* Las fotos de producto son ilustraciones en acuarela sobre papel claro: se muestran
+   enteras (sin recortar la jarra o la taza) sobre el mismo tono de papel. */
+.foto:has(img),.sheet-foto:has(img){background:#fdf5ec}
+.foto img,.sheet-foto img{object-fit:contain;padding:6px}
+/* Las tarjetas con ilustración son más altas y dejan libre la franja de "+ Ver más". */
+.prod.compacta .foto:has(img),.dcard .foto:has(img){height:160px}
+.prod.compacta .foto img,.dcard .foto img{padding:4px 4px 34px}
+.sheet-foto:has(img){height:240px}
+.sheet-foto:has(img)::after{display:none}
 .stagger-0{transition-delay:0ms}.stagger-1{transition-delay:40ms}.stagger-2{transition-delay:80ms}
 .stagger-3{transition-delay:120ms}.stagger-4{transition-delay:160ms}.stagger-5{transition-delay:200ms}
 .stagger-6{transition-delay:200ms}.stagger-7{transition-delay:200ms}.stagger-8{transition-delay:200ms}
@@ -526,8 +535,15 @@ html[data-lectura="simple"] .prod p{line-height:1.85}
 .topbar{
   background:var(--verde-osc);
   padding:12px 20px;
-  box-shadow:0 0 0 100vmax var(--verde-osc);
-  clip-path:inset(0 -100vmax);
+  /* El encabezado va por encima de la foto: el desplegable de idiomas se abre hacia abajo y
+     antes quedaba tapado (la foto, que viene después, se pintaba encima). */
+  position:relative; z-index:30; isolation:isolate;
+}
+/* La banda a todo el ancho va en un pseudoelemento: el recorte (clip-path) le toca solo a ella
+   y ya no le corta el desplegable al encabezado. */
+.topbar::before{
+  content:""; position:absolute; inset:0; z-index:-1; pointer-events:none;
+  box-shadow:0 0 0 100vmax var(--verde-osc); clip-path:inset(0 -100vmax);
 }
 .marca-top{color:var(--blanco); font-size:calc(30px * var(--afs,1))}
 .topbar-ctrl .langs-btn,
@@ -639,9 +655,9 @@ footer::after{
    DISEÑO COMBINADO "capítulos" (2026-10-14)
    Todo cuelga de html[data-estilo="capitulos"]; sin el atributo, el menú es el anterior.
    Mismas reglas que la portada: base verde oscura con curvas de nivel y un solo acento
-   (salvia), leyendas con el lugar sobre la foto, cinta y barra de pedido fija abajo.
+   (salvia), leyendas con el lugar sobre la foto, y barra de pedido fija abajo.
    ================================================================== */
-.cinta,.barra-pedido,.sticker{display:none}
+.barra-pedido,.sticker{display:none}
 
 /* Encabezado: Inicio a la izquierda, logotipo al centro, idioma y accesibilidad a la derecha. */
 html[data-estilo="capitulos"]{--alto-barra:46px}
@@ -673,15 +689,6 @@ html[data-estilo="capitulos"] section.cat h2{
   font-weight:500; line-height:.96; letter-spacing:-.022em; font-size:calc(clamp(36px, 10vw, 58px) * var(--afs,1));
   text-wrap:balance;
 }
-
-/* Cinta del acento. */
-html[data-estilo="capitulos"] .cinta{display:block; overflow:hidden; white-space:nowrap; background:var(--salvia); padding:12px 0 14px;
-  -webkit-mask-image:linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
-  mask-image:linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent)}
-.cinta-pista{display:inline-flex; animation:cinta-corre 46s linear infinite; will-change:transform}
-.cinta-grupo{display:inline-flex; flex:none}
-.cinta-grupo span{font-family:'Cormorant Garamond',serif; font-style:italic; font-size:calc(22px * var(--afs,1)); line-height:1; color:var(--verde-osc); padding-right:2.4rem}
-@keyframes cinta-corre{to{transform:translateX(-50%)}}
 
 /* Los destacados son el capítulo oscuro del menú. */
 html[data-estilo="capitulos"] .destacados{
@@ -754,3 +761,42 @@ html[data-afs="1.3"] .lista,html[data-afs="2"] .lista{grid-template-columns:1fr}
   html[data-estilo="capitulos"][data-afs="1.3"] .topbar-ctrl .header-menu,
   html[data-estilo="capitulos"][data-afs="2"] .topbar-ctrl .header-menu{display:none}
 }
+
+
+/* Invitación a abrir la ficha (2026-10-31): la gente no tocaba las tarjetas para leer la descripción.
+   Cada tarjeta compacta lleva una píldora "+ Ver más" sobre la foto; arriba, una pista con texto. */
+.pista-detalle{margin:10px 20px 0; text-align:center; font-size:calc(13px * var(--afs,1)); line-height:1.4; color:var(--texto-sec)}
+.prod.compacta .foto .mas,
+.dcard .foto .mas{
+  position:absolute; right:8px; bottom:8px; z-index:1; padding:5px 10px 5px 8px; border-radius:999px;
+  display:flex; align-items:center; gap:5px;
+  background:rgba(255,253,247,.94); color:var(--verde-osc);
+  font-family:'Karla',sans-serif; font-weight:700; font-size:calc(12px * var(--afs,1)); line-height:1; letter-spacing:.02em;
+  box-shadow:0 1px 4px rgba(0,0,0,.25);
+}
+.prod.compacta .foto .mas b,
+.dcard .foto .mas b{font-size:calc(16px * var(--afs,1)); font-weight:700; line-height:.9}
+
+/* Botón para pausar el avance automático de los destacados (2026-10-31). */
+.car-auto{
+  display:block; margin:2px auto 0; min-height:44px; padding:0 18px; background:none; border:none;
+  color:rgba(255,253,247,.8); font-family:'Karla',sans-serif; font-weight:700; font-size:calc(12px * var(--afs,1));
+  letter-spacing:.14em; text-transform:uppercase; cursor:pointer; text-decoration:underline; text-underline-offset:3px;
+}
+.car-auto:focus-visible{outline:2px solid var(--salvia); outline-offset:2px; border-radius:6px}
+
+/* Buscando: solo quedan los resultados, pegados al cuadro de búsqueda. */
+#contenido-menu.buscando .destacados,
+#contenido-menu.buscando .campana,
+#contenido-menu.buscando .prod.oculto,
+#contenido-menu.buscando section.cat.sin-resultados{display:none}
+.buscador-resultados{margin:8px 20px 0;text-align:center;font-size:calc(12.5px * var(--afs,1));font-weight:700;color:var(--texto-sec)}
+.buscador-resultados:empty{margin:0}
+.nb{white-space:nowrap}
+
+/* Secciones agrupadas: subtítulo por grupo. */
+.grupo{scroll-margin-top:72px}
+.grupo + .grupo{margin-top:22px}
+section.cat h3.sub-cat{font-family:'Cormorant Garamond',serif;font-size:calc(21px * var(--afs,1));font-weight:600;color:var(--verde-osc);margin:0 0 10px;padding-bottom:4px;border-bottom:1px solid rgba(83,96,57,.18)}
+.grupo > p.desc-cat{margin:-4px 0 10px}
+#contenido-menu.buscando .grupo:not(:has(.prod:not(.oculto))){display:none}

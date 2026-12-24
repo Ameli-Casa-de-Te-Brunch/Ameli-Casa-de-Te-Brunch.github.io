@@ -48,11 +48,11 @@
    "cod": "CCL",
    "orden": 5,
    "nom": {
-    "es": "Café filtrado · Batch Brew",
-    "en": "Batch Brew Coffee",
-    "pt": "Café filtrado · Batch Brew",
-    "fr": "Café filtre · Batch Brew",
-    "it": "Caffè filtro · Batch Brew"
+    "es": "Café caliente",
+    "en": "Hot Coffee",
+    "pt": "Café quente",
+    "fr": "Café chaud",
+    "it": "Caffè caldo"
    }
   },
   {
@@ -70,11 +70,11 @@
    "cod": "CFR",
    "orden": 7,
    "nom": {
-    "es": "Café frío · Cold Brew",
-    "en": "Cold Brew Coffee",
-    "pt": "Café gelado · Cold Brew",
-    "fr": "Café froid · Cold Brew",
-    "it": "Caffè freddo · Cold Brew"
+    "es": "Café frío",
+    "en": "Iced Coffee",
+    "pt": "Café gelado",
+    "fr": "Café froid",
+    "it": "Caffè freddo"
    }
   },
   {
@@ -147,17 +147,17 @@
     "it": "Colazione con avocado"
    },
    "d": {
-    "es": "Huevos revueltos con palta, dos tostadas y queso crema, acompañados de café o té y jugo de naranja.",
-    "en": "Scrambled eggs with avocado, two slices of toast and cream cheese, served with coffee or tea and orange juice.",
-    "pt": "Ovos mexidos com abacate, duas torradas e cream cheese, acompanhados de café ou chá e suco de laranja.",
-    "fr": "Œufs brouillés et avocat, deux tartines et fromage frais, accompagnés de café ou thé et de jus d’orange.",
-    "it": "Uova strapazzate con avocado, due fette di pane tostato e formaggio cremoso, con caffè o tè e succo d’arancia."
+    "es": "Huevos revueltos, palta, dos tostadas y queso crema. Con café o té y jugo de naranja.",
+    "en": "Scrambled eggs, avocado, two slices of toast and cream cheese. With coffee or tea and orange juice.",
+    "pt": "Ovos mexidos, abacate, duas torradas e cream cheese. Com café ou chá e suco de laranja.",
+    "fr": "Œufs brouillés, avocat, deux tartines et fromage frais. Avec café ou thé et jus d’orange.",
+    "it": "Uova strapazzate, avocado, due fette di pane tostato e formaggio cremoso. Con caffè o tè e succo d’arancia."
    },
    "m": [],
    "b": [
     "fav"
    ],
-   "img": null,
+   "img": "assets/img/dym001.webp",
    "alerg": {
     "veg": true,
     "vgn": false,
@@ -174,7 +174,10 @@
     "mar": false,
     "alc": false,
     "caf": true
-   }
+   },
+   "trazas": [
+    "ses"
+   ]
   },
   {
    "id": "DYM002",
@@ -189,15 +192,15 @@
     "it": "Colazione classica"
    },
    "d": {
-    "es": "Dos tostadas con queso crema y mermelada, acompañadas de café o té y jugo de naranja.",
-    "en": "Two slices of toast with cream cheese and jam, served with coffee or tea and orange juice.",
-    "pt": "Duas torradas com cream cheese e geleia, acompanhadas de café ou chá e suco de laranja.",
-    "fr": "Deux tartines au fromage frais et à la confiture, accompagnées de café ou thé et de jus d’orange.",
-    "it": "Due fette di pane tostato con formaggio cremoso e confettura, con caffè o tè e succo d’arancia."
+    "es": "Dos tostadas, queso crema y mermelada. Con café o té y jugo de naranja.",
+    "en": "Two slices of toast, cream cheese and jam. With coffee or tea and orange juice.",
+    "pt": "Duas torradas, cream cheese e geleia. Com café ou chá e suco de laranja.",
+    "fr": "Deux tartines, fromage frais et confiture. Avec café ou thé et jus d’orange.",
+    "it": "Due fette di pane tostato, formaggio cremoso e confettura. Con caffè o tè e succo d’arancia."
    },
    "m": [],
    "b": [],
-   "img": null,
+   "img": "assets/img/dym002.webp",
    "alerg": {
     "veg": true,
     "vgn": false,
@@ -229,19 +232,19 @@
     "it": "Colazione mendocina"
    },
    "d": {
-    "es": "Dos raspaditas mendocinas, acompañadas de café o té y jugo de naranja.",
-    "en": "Two traditional Mendoza raspaditas, served with coffee or tea and orange juice.",
-    "pt": "Duas raspaditas mendocinas, acompanhadas de café ou chá e suco de laranja.",
-    "fr": "Deux raspaditas traditionnelles de Mendoza, accompagnées de café ou thé et de jus d’orange.",
-    "it": "Due raspaditas tradizionali di Mendoza, con caffè o tè e succo d’arancia."
+    "es": "Dos raspaditas mendocinas. Con café o té y jugo de naranja.",
+    "en": "Two Mendoza raspaditas. With coffee or tea and orange juice.",
+    "pt": "Duas raspaditas mendocinas. Com café ou chá e suco de laranja.",
+    "fr": "Deux raspaditas de Mendoza. Avec café ou thé et jus d’orange.",
+    "it": "Due raspaditas di Mendoza. Con caffè o tè e succo d’arancia."
    },
    "m": [],
    "b": [
     "reco"
    ],
-   "img": null,
+   "img": "assets/img/dym003.webp",
    "alerg": {
-    "veg": true,
+    "veg": false,
     "vgn": false,
     "tacc": false,
     "lac": false,
@@ -272,11 +275,11 @@
     "it": "Colazione salutare"
    },
    "d": {
-    "es": "Yogur con frutas de estación, granola, frutos secos, miel y coco, acompañado de café o té y jugo de naranja.",
-    "en": "Yoghurt with seasonal fruit, granola, nuts, honey and coconut, served with coffee or tea and orange juice.",
-    "pt": "Iogurte com frutas da estação, granola, castanhas, mel e coco, acompanhado de café ou chá e suco de laranja.",
-    "fr": "Yaourt, fruits de saison, granola, fruits à coque, miel et noix de coco, accompagnés de café ou thé et de jus d’orange.",
-    "it": "Yogurt con frutta di stagione, granola, frutta secca, miele e cocco, con caffè o tè e succo d’arancia."
+    "es": "Yogur, frutas de estación, granola, frutos secos, miel y coco. Con café o té y jugo de naranja.",
+    "en": "Yoghurt, seasonal fruit, granola, nuts, honey and coconut. With coffee or tea and orange juice.",
+    "pt": "Iogurte, frutas da estação, granola, castanhas, mel e coco. Com café ou chá e suco de laranja.",
+    "fr": "Yaourt, fruits de saison, granola, fruits à coque, miel et noix de coco. Avec café ou thé et jus d’orange.",
+    "it": "Yogurt, frutta di stagione, granola, frutta secca, miele e cocco. Con caffè o tè e succo d’arancia."
    },
    "m": [
     "fresco"
@@ -284,7 +287,7 @@
    "b": [
     "reco"
    ],
-   "img": null,
+   "img": "assets/img/dym004.webp",
    "alerg": {
     "veg": true,
     "vgn": false,
@@ -292,6 +295,52 @@
     "lac": false,
     "glu": true,
     "lech": true,
+    "huev": false,
+    "soja": false,
+    "mani": false,
+    "fsec": true,
+    "ses": false,
+    "pesc": false,
+    "mar": false,
+    "alc": false,
+    "caf": true
+   },
+   "trazas": [
+    "mani",
+    "ses"
+   ]
+  },
+  {
+   "id": "TEH001",
+   "cat": "TEH",
+   "orden": 45,
+   "dest": false,
+   "n": {
+    "es": "Té negro",
+    "en": "Black Tea",
+    "pt": "Chá preto",
+    "fr": "Thé noir",
+    "it": "Tè nero"
+   },
+   "d": {
+    "es": "Té negro en hebras.",
+    "en": "Loose-leaf black tea.",
+    "pt": "Chá preto em folhas.",
+    "fr": "Thé noir en feuilles.",
+    "it": "Tè nero in foglia."
+   },
+   "m": [
+    "calentito"
+   ],
+   "b": [],
+   "img": "assets/img/teh001.webp",
+   "alerg": {
+    "veg": true,
+    "vgn": true,
+    "tacc": false,
+    "lac": true,
+    "glu": false,
+    "lech": false,
     "huev": false,
     "soja": false,
     "mani": false,
@@ -304,33 +353,75 @@
    }
   },
   {
-   "id": "TEH001",
+   "id": "TEH002",
    "cat": "TEH",
-   "orden": 45,
+   "orden": 46,
    "dest": false,
    "n": {
-    "es": "Té en hebras",
-    "en": "Loose-Leaf Tea Selection",
-    "pt": "Seleção de chás de folhas soltas",
-    "fr": "Sélection de thés en feuilles",
-    "it": "Selezione di tè in foglia"
+    "es": "Té rojo",
+    "en": "Red Tea",
+    "pt": "Chá vermelho",
+    "fr": "Thé rouge",
+    "it": "Tè rosso"
    },
    "d": {
-    "es": "Selección de té negro, rojo o verde en hebras, infusionado al momento.",
-    "en": "A selection of loose-leaf black, red or green tea, freshly brewed to order.",
-    "pt": "Seleção de chá preto, vermelho ou verde em folhas, preparado na hora.",
-    "fr": "Sélection de thé noir, rouge ou vert en feuilles, infusé à la commande.",
-    "it": "Selezione di tè nero, rosso o verde in foglia, infuso al momento."
+    "es": "Té rojo en hebras.",
+    "en": "Loose-leaf red tea.",
+    "pt": "Chá vermelho em folhas.",
+    "fr": "Thé rouge en feuilles.",
+    "it": "Tè rosso in foglia."
    },
    "m": [
     "calentito"
    ],
    "b": [],
-   "img": null,
+   "img": "assets/img/teh002.webp",
    "alerg": {
     "veg": true,
     "vgn": true,
-    "tacc": true,
+    "tacc": false,
+    "lac": true,
+    "glu": false,
+    "lech": false,
+    "huev": false,
+    "soja": false,
+    "mani": false,
+    "fsec": false,
+    "ses": false,
+    "pesc": false,
+    "mar": false,
+    "alc": false,
+    "caf": true
+   }
+  },
+  {
+   "id": "TEH003",
+   "cat": "TEH",
+   "orden": 47,
+   "dest": false,
+   "n": {
+    "es": "Té verde",
+    "en": "Green Tea",
+    "pt": "Chá verde",
+    "fr": "Thé vert",
+    "it": "Tè verde"
+   },
+   "d": {
+    "es": "Té verde en hebras.",
+    "en": "Loose-leaf green tea.",
+    "pt": "Chá verde em folhas.",
+    "fr": "Thé vert en feuilles.",
+    "it": "Tè verde in foglia."
+   },
+   "m": [
+    "calentito"
+   ],
+   "b": [],
+   "img": "assets/img/teh003.webp",
+   "alerg": {
+    "veg": true,
+    "vgn": true,
+    "tacc": false,
     "lac": true,
     "glu": false,
     "lech": false,
@@ -358,11 +449,11 @@
     "it": "Miscela del bosco"
    },
    "d": {
-    "es": "Té negro con cacao y naranja; profundo, cítrico y envolvente.",
-    "en": "Black tea with cocoa and orange; deep, citrusy and comforting.",
-    "pt": "Chá preto com cacau e laranja; intenso, cítrico e envolvente.",
-    "fr": "Thé noir, cacao et orange ; profond, agrumé et enveloppant.",
-    "it": "Tè nero con cacao e arancia; intenso, agrumato e avvolgente."
+    "es": "Té negro, cacao y naranja.",
+    "en": "Black tea, cocoa and orange.",
+    "pt": "Chá preto, cacau e laranja.",
+    "fr": "Thé noir, cacao et orange.",
+    "it": "Tè nero, cacao e arancia."
    },
    "m": [
     "calentito"
@@ -370,11 +461,11 @@
    "b": [
     "fav"
    ],
-   "img": null,
+   "img": "assets/img/ble001.webp",
    "alerg": {
     "veg": true,
     "vgn": true,
-    "tacc": true,
+    "tacc": false,
     "lac": true,
     "glu": false,
     "lech": false,
@@ -388,6 +479,9 @@
     "alc": false,
     "caf": true
    },
+   "trazas": [
+    "fsec"
+   ],
    "tag": "Creación de la casa"
   },
   {
@@ -403,21 +497,21 @@
     "it": "Miscela detox"
    },
    "d": {
-    "es": "Té verde con jengibre, limón y menta; fresco, herbal y especiado.",
-    "en": "Green tea with ginger, lemon and mint; fresh, herbal and gently spiced.",
-    "pt": "Chá verde com gengibre, limão e hortelã; fresco, herbal e levemente especiado.",
-    "fr": "Thé vert, gingembre, citron et menthe ; frais, herbacé et légèrement épicé.",
-    "it": "Tè verde con zenzero, limone e menta; fresco, erbaceo e delicatamente speziato."
+    "es": "Té verde, jengibre, limón y menta.",
+    "en": "Green tea, ginger, lemon and mint.",
+    "pt": "Chá verde, gengibre, limão e hortelã.",
+    "fr": "Thé vert, gingembre, citron et menthe.",
+    "it": "Tè verde, zenzero, limone e menta."
    },
    "m": [
     "calentito"
    ],
    "b": [],
-   "img": null,
+   "img": "assets/img/ble002.webp",
    "alerg": {
     "veg": true,
     "vgn": true,
-    "tacc": true,
+    "tacc": false,
     "lac": true,
     "glu": false,
     "lech": false,
@@ -446,21 +540,21 @@
     "it": "Miscela dorata"
    },
    "d": {
-    "es": "Té verde con caléndula, durazno y limón; delicado, floral y frutal.",
-    "en": "Green tea with calendula, peach and lemon; delicate, floral and fruity.",
-    "pt": "Chá verde com calêndula, pêssego e limão; delicado, floral e frutado.",
-    "fr": "Thé vert, calendula, pêche et citron ; délicat, floral et fruité.",
-    "it": "Tè verde con calendula, pesca e limone; delicato, floreale e fruttato."
+    "es": "Té verde, caléndula, durazno y limón.",
+    "en": "Green tea, calendula, peach and lemon.",
+    "pt": "Chá verde, calêndula, pêssego e limão.",
+    "fr": "Thé vert, calendula, pêche et citron.",
+    "it": "Tè verde, calendula, pesca e limone."
    },
    "m": [
     "calentito"
    ],
    "b": [],
-   "img": null,
+   "img": "assets/img/ble003.webp",
    "alerg": {
     "veg": true,
     "vgn": true,
-    "tacc": true,
+    "tacc": false,
     "lac": true,
     "glu": false,
     "lech": false,
@@ -489,21 +583,21 @@
     "it": "Miscela love"
    },
    "d": {
-    "es": "Té rojo con hibisco y pomelo; intenso, floral y de final cítrico.",
-    "en": "Red tea with hibiscus and grapefruit; bold, floral and citrus-led.",
-    "pt": "Chá vermelho com hibisco e toranja; intenso, floral e cítrico.",
-    "fr": "Thé rouge, hibiscus et pamplemousse ; intense, floral et agrumé.",
-    "it": "Tè rosso con ibisco e pompelmo; intenso, floreale e agrumato."
+    "es": "Té rojo, hibisco y pomelo.",
+    "en": "Red tea, hibiscus and grapefruit.",
+    "pt": "Chá vermelho, hibisco e toranja.",
+    "fr": "Thé rouge, hibiscus et pamplemousse.",
+    "it": "Tè rosso, ibisco e pompelmo."
    },
    "m": [
     "calentito"
    ],
    "b": [],
-   "img": null,
+   "img": "assets/img/ble004.webp",
    "alerg": {
     "veg": true,
     "vgn": true,
-    "tacc": true,
+    "tacc": false,
     "lac": true,
     "glu": false,
     "lech": false,
@@ -532,21 +626,21 @@
     "it": "Tisana 1 · Verbena odorosa & lavanda"
    },
    "d": {
-    "es": "Cedrón, lavanda, manzanilla y melisa; floral, suave y relajante.",
-    "en": "Lemon verbena, lavender, chamomile and lemon balm; floral, gentle and soothing.",
-    "pt": "Lúcia-lima, lavanda, camomila e melissa; floral, suave e relaxante.",
-    "fr": "Verveine citronnée, lavande, camomille et mélisse ; florale, douce et apaisante.",
-    "it": "Verbena odorosa, lavanda, camomilla e melissa; floreale, delicata e rilassante."
+    "es": "Cedrón, lavanda, manzanilla y melisa.",
+    "en": "Lemon verbena, lavender, chamomile and lemon balm.",
+    "pt": "Erva-luísa, lavanda, camomila e melissa.",
+    "fr": "Verveine citronnée, lavande, camomille et mélisse.",
+    "it": "Verbena odorosa, lavanda, camomilla e melissa."
    },
    "m": [
     "calentito"
    ],
    "b": [],
-   "img": null,
+   "img": "assets/img/tis001.webp",
    "alerg": {
     "veg": true,
     "vgn": true,
-    "tacc": true,
+    "tacc": false,
     "lac": true,
     "glu": false,
     "lech": false,
@@ -574,21 +668,21 @@
     "it": "Tisana 2 · Limone & menta"
    },
    "d": {
-    "es": "Limón, menta y salvia blanca; cítrica, fresca y herbal.",
-    "en": "Lemon, mint and white sage; citrusy, fresh and herbal.",
-    "pt": "Limão, hortelã e sálvia-branca; cítrica, fresca e herbal.",
-    "fr": "Citron, menthe et sauge blanche ; citronnée, fraîche et herbacée.",
-    "it": "Limone, menta e salvia bianca; agrumata, fresca ed erbacea."
+    "es": "Limón, menta y salvia blanca.",
+    "en": "Lemon, mint and white sage.",
+    "pt": "Limão, hortelã e sálvia-branca.",
+    "fr": "Citron, menthe et sauge blanche.",
+    "it": "Limone, menta e salvia bianca."
    },
    "m": [
     "calentito"
    ],
    "b": [],
-   "img": null,
+   "img": "assets/img/tis002.webp",
    "alerg": {
     "veg": true,
     "vgn": true,
-    "tacc": true,
+    "tacc": false,
     "lac": true,
     "glu": false,
     "lech": false,
@@ -616,21 +710,21 @@
     "it": "Tisana 3 · Camomilla & melissa"
    },
    "d": {
-    "es": "Manzanilla, melisa y menta; delicada, herbal y refrescante.",
-    "en": "Chamomile, lemon balm and mint; delicate, herbal and refreshing.",
-    "pt": "Camomila, melissa e hortelã; delicada, herbal e refrescante.",
-    "fr": "Camomille, mélisse et menthe ; délicate, herbacée et rafraîchissante.",
-    "it": "Camomilla, melissa e menta; delicata, erbacea e rinfrescante."
+    "es": "Manzanilla, melisa y menta.",
+    "en": "Chamomile, lemon balm and mint.",
+    "pt": "Camomila, melissa e hortelã.",
+    "fr": "Camomille, mélisse et menthe.",
+    "it": "Camomilla, melissa e menta."
    },
    "m": [
     "calentito"
    ],
    "b": [],
-   "img": null,
+   "img": "assets/img/tis003.webp",
    "alerg": {
     "veg": true,
     "vgn": true,
-    "tacc": true,
+    "tacc": false,
     "lac": true,
     "glu": false,
     "lech": false,
@@ -651,28 +745,28 @@
    "orden": 13,
    "dest": false,
    "n": {
-    "es": "Café filtrado",
-    "en": "Batch Brew Coffee",
-    "pt": "Café filtrado",
-    "fr": "Café filtre",
-    "it": "Caffè filtro"
+    "es": "Café negro",
+    "en": "Black Coffee",
+    "pt": "Café preto",
+    "fr": "Café noir",
+    "it": "Caffè nero"
    },
    "d": {
-    "es": "Café de especialidad preparado por filtrado en tandas, para una taza limpia, suave y aromática.",
-    "en": "Specialty coffee batch-brewed for a clean, smooth and aromatic cup.",
-    "pt": "Café especial preparado em lotes, para uma xícara limpa, suave e aromática.",
-    "fr": "Café de spécialité préparé par filtration en lots, pour une tasse délicate et aromatique.",
-    "it": "Caffè di specialità preparato a filtro in lotti, per una tazza delicata e aromatica."
+    "es": "Café de especialidad.",
+    "en": "Specialty coffee.",
+    "pt": "Café especial.",
+    "fr": "Café de spécialité.",
+    "it": "Caffè di specialità."
    },
    "m": [
     "calentito"
    ],
    "b": [],
-   "img": null,
+   "img": "assets/img/ccl001.webp",
    "alerg": {
     "veg": true,
     "vgn": true,
-    "tacc": true,
+    "tacc": false,
     "lac": true,
     "glu": false,
     "lech": false,
@@ -700,21 +794,21 @@
     "it": "Caffellatte"
    },
    "d": {
-    "es": "Café filtrado y leche caliente en partes iguales; suave, equilibrado y cremoso.",
-    "en": "Equal parts batch-brewed coffee and hot milk; smooth, balanced and creamy.",
-    "pt": "Café filtrado e leite quente em partes iguais; suave, equilibrado e cremoso.",
-    "fr": "Café filtre et lait chaud à parts égales ; doux, équilibré et crémeux.",
-    "it": "Caffè filtro e latte caldo in parti uguali; delicato, equilibrato e cremoso."
+    "es": "Café y leche en partes iguales.",
+    "en": "Coffee and milk in equal parts.",
+    "pt": "Café e leite em partes iguais.",
+    "fr": "Café et lait à parts égales.",
+    "it": "Caffè e latte in parti uguali."
    },
    "m": [
     "calentito"
    ],
    "b": [],
-   "img": null,
+   "img": "assets/img/ccl003.webp",
    "alerg": {
     "veg": true,
     "vgn": false,
-    "tacc": true,
+    "tacc": false,
     "lac": false,
     "glu": false,
     "lech": true,
@@ -746,21 +840,21 @@
     "it": "Cappuccino"
    },
    "d": {
-    "es": "Café filtrado, leche caliente y espuma de leche en partes equilibradas, con una textura ligera y cremosa.",
-    "en": "Batch-brewed coffee, hot milk and milk foam in balanced proportions, with a light, creamy texture.",
-    "pt": "Café filtrado, leite quente e espuma de leite em proporções equilibradas, com textura leve e cremosa.",
-    "fr": "Café filtre, lait chaud et mousse de lait en proportions équilibrées, à la texture légère et crémeuse.",
-    "it": "Caffè filtro, latte caldo e schiuma di latte in proporzioni equilibrate, dalla consistenza leggera e cremosa."
+    "es": "Café, leche y espuma.",
+    "en": "Coffee, milk and foam.",
+    "pt": "Café, leite e espuma.",
+    "fr": "Café, lait et mousse.",
+    "it": "Caffè, latte e schiuma."
    },
    "m": [
     "calentito"
    ],
    "b": [],
-   "img": null,
+   "img": "assets/img/ccl006.webp",
    "alerg": {
     "veg": true,
     "vgn": false,
-    "tacc": true,
+    "tacc": false,
     "lac": false,
     "glu": false,
     "lech": true,
@@ -789,24 +883,24 @@
     "en": "Cortado",
     "pt": "Café cortado",
     "fr": "Cortado",
-    "it": "Caffè macchiato lungo"
+    "it": "Cortado"
    },
    "d": {
-    "es": "Café filtrado predominante con un toque de leche caliente.",
-    "en": "Batch-brewed coffee with a touch of hot milk.",
-    "pt": "Café filtrado predominante com um toque de leite quente.",
-    "fr": "Café filtre dominant, relevé d’une touche de lait chaud.",
-    "it": "Caffè filtro prevalente con un tocco di latte caldo."
+    "es": "Café y un toque de leche.",
+    "en": "Coffee and a touch of milk.",
+    "pt": "Café e um toque de leite.",
+    "fr": "Café et une touche de lait.",
+    "it": "Caffè e un tocco di latte."
    },
    "m": [
     "calentito"
    ],
    "b": [],
-   "img": null,
+   "img": "assets/img/ccl002.webp",
    "alerg": {
     "veg": true,
     "vgn": false,
-    "tacc": true,
+    "tacc": false,
     "lac": false,
     "glu": false,
     "lech": true,
@@ -838,21 +932,21 @@
     "it": "Caffè lágrima"
    },
    "d": {
-    "es": "Leche caliente predominante con un toque de café filtrado; delicada y cremosa.",
-    "en": "Mostly hot milk with a touch of batch-brewed coffee; delicate and creamy.",
-    "pt": "Leite quente predominante com um toque de café filtrado; delicado e cremoso.",
-    "fr": "Lait chaud dominant, relevé d’une touche de café filtre ; délicat et crémeux.",
-    "it": "Latte caldo prevalente con un tocco di caffè filtro; delicato e cremoso."
+    "es": "Leche y un toque de café.",
+    "en": "Milk and a touch of coffee.",
+    "pt": "Leite e um toque de café.",
+    "fr": "Lait et une touche de café.",
+    "it": "Latte e un tocco di caffè."
    },
    "m": [
     "calentito"
    ],
    "b": [],
-   "img": null,
+   "img": "assets/img/ccl004.webp",
    "alerg": {
     "veg": true,
     "vgn": false,
-    "tacc": true,
+    "tacc": false,
     "lac": false,
     "glu": false,
     "lech": true,
@@ -884,21 +978,21 @@
     "it": "Macchiato"
    },
    "d": {
-    "es": "Café filtrado coronado con espuma de leche.",
-    "en": "Batch-brewed coffee topped with milk foam.",
-    "pt": "Café filtrado finalizado com espuma de leite.",
-    "fr": "Café filtre coiffé d’une mousse de lait.",
-    "it": "Caffè filtro completato da schiuma di latte."
+    "es": "Café y espuma de leche.",
+    "en": "Coffee and milk foam.",
+    "pt": "Café e espuma de leite.",
+    "fr": "Café et mousse de lait.",
+    "it": "Caffè e schiuma di latte."
    },
    "m": [
     "calentito"
    ],
    "b": [],
-   "img": null,
+   "img": "assets/img/ccl005.webp",
    "alerg": {
     "veg": true,
     "vgn": false,
-    "tacc": true,
+    "tacc": false,
     "lac": false,
     "glu": false,
     "lech": true,
@@ -930,22 +1024,22 @@
     "it": "Moka"
    },
    "d": {
-    "es": "Café filtrado con chocolate, leche caliente y espuma de leche.",
-    "en": "Batch-brewed coffee with chocolate, hot milk and milk foam.",
-    "pt": "Café filtrado com chocolate, leite quente e espuma de leite.",
-    "fr": "Café filtre, chocolat, lait chaud et mousse de lait.",
-    "it": "Caffè filtro con cioccolato, latte caldo e schiuma di latte."
+    "es": "Café, chocolate, leche y espuma.",
+    "en": "Coffee, chocolate, milk and foam.",
+    "pt": "Café, chocolate, leite e espuma.",
+    "fr": "Café, chocolat, lait et mousse.",
+    "it": "Caffè, cioccolato, latte e schiuma."
    },
    "m": [
     "calentito",
     "dulce"
    ],
    "b": [],
-   "img": null,
+   "img": "assets/img/ccl007.webp",
    "alerg": {
     "veg": true,
     "vgn": false,
-    "tacc": true,
+    "tacc": false,
     "lac": false,
     "glu": false,
     "lech": true,
@@ -959,6 +1053,10 @@
     "alc": false,
     "caf": true
    },
+   "trazas": [
+    "mani",
+    "fsec"
+   ],
    "leche": [
     "veg",
     "lac"
@@ -977,11 +1075,11 @@
     "it": "Golden milk"
    },
    "d": {
-    "es": "Leche caliente infusionada con anís estrellado, canela, clavo, cúrcuma, jengibre y pimienta negra; especiada y reconfortante.",
-    "en": "Hot milk infused with star anise, cinnamon, clove, turmeric, ginger and black pepper; warming and aromatic.",
-    "pt": "Leite quente infusionado com anis-estrelado, canela, cravo, cúrcuma, gengibre e pimenta-do-reino; aromático e reconfortante.",
-    "fr": "Lait chaud infusé à l’anis étoilé, cannelle, clou de girofle, curcuma, gingembre et poivre noir ; épicé et réconfortant.",
-    "it": "Latte caldo infuso con anice stellato, cannella, chiodi di garofano, curcuma, zenzero e pepe nero; speziato e avvolgente."
+    "es": "Leche, cúrcuma, jengibre, canela, clavo, anís estrellado y pimienta negra.",
+    "en": "Milk, turmeric, ginger, cinnamon, clove, star anise and black pepper.",
+    "pt": "Leite, cúrcuma, gengibre, canela, cravo, anis-estrelado e pimenta-do-reino.",
+    "fr": "Lait, curcuma, gingembre, cannelle, clou de girofle, anis étoilé et poivre noir.",
+    "it": "Latte, curcuma, zenzero, cannella, chiodi di garofano, anice stellato e pepe nero."
    },
    "m": [
     "calentito"
@@ -989,11 +1087,11 @@
    "b": [
     "fav"
    ],
-   "img": null,
+   "img": "assets/img/esp002.webp",
    "alerg": {
     "veg": true,
     "vgn": false,
-    "tacc": true,
+    "tacc": false,
     "lac": false,
     "glu": false,
     "lech": true,
@@ -1026,22 +1124,22 @@
     "it": "Submarino argentino"
    },
    "d": {
-    "es": "Leche caliente con una barra de chocolate para fundir lentamente en la taza.",
-    "en": "Hot milk served with a chocolate bar to melt slowly into the cup.",
-    "pt": "Leite quente servido com uma barra de chocolate para derreter lentamente na xícara.",
-    "fr": "Lait chaud servi avec une barre de chocolat à faire fondre doucement dans la tasse.",
-    "it": "Latte caldo servito con una barretta di cioccolato da sciogliere lentamente nella tazza."
+    "es": "Leche caliente y barra de chocolate.",
+    "en": "Hot milk and a chocolate bar.",
+    "pt": "Leite quente e uma barra de chocolate.",
+    "fr": "Lait chaud et barre de chocolat.",
+    "it": "Latte caldo e barretta di cioccolato."
    },
    "m": [
     "calentito",
     "dulce"
    ],
    "b": [],
-   "img": null,
+   "img": "assets/img/esp001.webp",
    "alerg": {
     "veg": true,
     "vgn": false,
-    "tacc": true,
+    "tacc": false,
     "lac": false,
     "glu": false,
     "lech": true,
@@ -1055,6 +1153,10 @@
     "alc": false,
     "caf": false
    },
+   "trazas": [
+    "mani",
+    "fsec"
+   ],
    "leche": [
     "veg",
     "lac"
@@ -1073,24 +1175,24 @@
     "it": "Cold brew"
    },
    "d": {
-    "es": "Café de especialidad extraído lentamente en frío, de perfil suave y refrescante.",
-    "en": "Specialty coffee slowly cold-brewed for a smooth, refreshing cup.",
-    "pt": "Café especial extraído lentamente a frio, de perfil suave e refrescante.",
-    "fr": "Café de spécialité extrait lentement à froid, doux et rafraîchissant.",
-    "it": "Caffè di specialità estratto lentamente a freddo, morbido e rinfrescante."
+    "es": "Café preparado en frío.",
+    "en": "Cold-brewed coffee.",
+    "pt": "Café preparado a frio.",
+    "fr": "Café infusé à froid.",
+    "it": "Caffè preparato a freddo."
    },
    "m": [
     "fresco"
    ],
    "b": [],
-   "img": null,
+   "img": "assets/img/cfr001.webp",
    "alerg": {
     "veg": true,
-    "vgn": false,
-    "tacc": true,
-    "lac": false,
+    "vgn": true,
+    "tacc": false,
+    "lac": true,
     "glu": false,
-    "lech": true,
+    "lech": false,
     "huev": false,
     "soja": false,
     "mani": false,
@@ -1115,11 +1217,11 @@
     "it": "Frappè al caffè e dulce de leche"
    },
    "d": {
-    "es": "Cold brew, leche, hielo y dulce de leche, licuados hasta lograr una textura cremosa.",
-    "en": "Cold brew, milk, ice and dulce de leche, blended until creamy.",
-    "pt": "Cold brew, leite, gelo e doce de leite, batidos até ficar cremoso.",
-    "fr": "Cold brew, lait, glace et dulce de leche, mixés jusqu’à obtenir une texture crémeuse.",
-    "it": "Cold brew, latte, ghiaccio e dulce de leche, frullati fino a ottenere una consistenza cremosa."
+    "es": "Cold brew, leche, hielo y dulce de leche.",
+    "en": "Cold brew, milk, ice and dulce de leche.",
+    "pt": "Cold brew, leite, gelo e doce de leite.",
+    "fr": "Cold brew, lait, glace et dulce de leche.",
+    "it": "Cold brew, latte, ghiaccio e dulce de leche."
    },
    "m": [
     "fresco",
@@ -1128,11 +1230,11 @@
    "b": [
     "fav"
    ],
-   "img": null,
+   "img": "assets/img/cfr003.webp",
    "alerg": {
     "veg": true,
     "vgn": false,
-    "tacc": true,
+    "tacc": false,
     "lac": false,
     "glu": false,
     "lech": true,
@@ -1145,11 +1247,7 @@
     "mar": false,
     "alc": false,
     "caf": true
-   },
-   "leche": [
-    "veg",
-    "lac"
-   ]
+   }
   },
   {
    "id": "CFR002",
@@ -1164,21 +1262,21 @@
     "it": "Iced latte"
    },
    "d": {
-    "es": "Cold brew, leche fría y hielo; suave y refrescante.",
-    "en": "Cold brew, cold milk and ice; smooth and refreshing.",
-    "pt": "Cold brew, leite gelado e gelo; suave e refrescante.",
-    "fr": "Cold brew, lait froid et glaçons ; doux et rafraîchissant.",
-    "it": "Cold brew, latte freddo e ghiaccio; morbido e rinfrescante."
+    "es": "Cold brew, leche y hielo.",
+    "en": "Cold brew, milk and ice.",
+    "pt": "Cold brew, leite e gelo.",
+    "fr": "Cold brew, lait et glaçons.",
+    "it": "Cold brew, latte e ghiaccio."
    },
    "m": [
     "fresco"
    ],
    "b": [],
-   "img": null,
+   "img": "assets/img/cfr002.webp",
    "alerg": {
     "veg": true,
     "vgn": false,
-    "tacc": true,
+    "tacc": false,
     "lac": false,
     "glu": false,
     "lech": true,
@@ -1210,21 +1308,21 @@
     "it": "Frullato alla banana"
    },
    "d": {
-    "es": "Banana batida hasta lograr una textura suave y cremosa.",
-    "en": "Banana blended until smooth and creamy.",
-    "pt": "Banana batida até ficar cremosa e aveludada.",
-    "fr": "Banane mixée jusqu’à obtenir une texture douce et onctueuse.",
-    "it": "Banana frullata fino a ottenere una consistenza morbida e cremosa."
+    "es": "Banana y leche.",
+    "en": "Banana and milk.",
+    "pt": "Banana e leite.",
+    "fr": "Banane et lait.",
+    "it": "Banana e latte."
    },
    "m": [
     "fresco"
    ],
    "b": [],
-   "img": null,
+   "img": "assets/img/byj001.webp",
    "alerg": {
     "veg": true,
     "vgn": false,
-    "tacc": true,
+    "tacc": false,
     "lac": false,
     "glu": false,
     "lech": true,
@@ -1252,22 +1350,22 @@
     "it": "Frullato ai frutti rossi"
    },
    "d": {
-    "es": "Frutos rojos y jugo de naranja, frescos, frutales y ligeramente ácidos.",
-    "en": "Red berries and orange juice, bright, fruity and gently tart.",
-    "pt": "Frutas vermelhas e suco de laranja, frescos, frutados e levemente ácidos.",
-    "fr": "Fruits rouges et jus d’orange, frais, fruités et légèrement acidulés.",
-    "it": "Frutti rossi e succo d’arancia, freschi, fruttati e leggermente aciduli."
+    "es": "Frutos rojos y jugo de naranja.",
+    "en": "Red berries and orange juice.",
+    "pt": "Frutas vermelhas e suco de laranja.",
+    "fr": "Fruits rouges et jus d’orange.",
+    "it": "Frutti rossi e succo d’arancia."
    },
    "m": [
     "fresco",
     "compartir"
    ],
    "b": [],
-   "img": null,
+   "img": "assets/img/byj002.webp",
    "alerg": {
     "veg": true,
     "vgn": true,
-    "tacc": true,
+    "tacc": false,
     "lac": true,
     "glu": false,
     "lech": false,
@@ -1295,21 +1393,21 @@
     "it": "Spremuta d’arancia"
    },
    "d": {
-    "es": "Jugo de naranja recién exprimido, fresco y naturalmente dulce.",
-    "en": "Freshly squeezed orange juice, bright and naturally sweet.",
-    "pt": "Suco de laranja espremido na hora, fresco e naturalmente doce.",
-    "fr": "Jus d’orange fraîchement pressé, vif et naturellement doux.",
-    "it": "Spremuta d’arancia fresca, vivace e naturalmente dolce."
+    "es": "Naranjas exprimidas.",
+    "en": "Freshly squeezed oranges.",
+    "pt": "Laranjas espremidas.",
+    "fr": "Oranges pressées.",
+    "it": "Arance spremute."
    },
    "m": [
     "fresco"
    ],
    "b": [],
-   "img": null,
+   "img": "assets/img/byj005.webp",
    "alerg": {
     "veg": true,
     "vgn": true,
-    "tacc": true,
+    "tacc": false,
     "lac": true,
     "glu": false,
     "lech": false,
@@ -1337,22 +1435,22 @@
     "it": "Limonata detox"
    },
    "d": {
-    "es": "Limón, jengibre, menta y semillas de chía; fresca, cítrica y herbal.",
-    "en": "Lemon, ginger, mint and chia seeds; fresh, citrusy and herbal.",
-    "pt": "Limão, gengibre, hortelã e sementes de chia; fresca, cítrica e herbal.",
-    "fr": "Citron, gingembre, menthe et graines de chia ; fraîche, citronnée et herbacée.",
-    "it": "Limone, zenzero, menta e semi di chia; fresca, agrumata ed erbacea."
+    "es": "Limón, jengibre, menta y chía.",
+    "en": "Lemon, ginger, mint and chia.",
+    "pt": "Limão, gengibre, hortelã e chia.",
+    "fr": "Citron, gingembre, menthe et chia.",
+    "it": "Limone, zenzero, menta e chia."
    },
    "m": [
     "fresco",
     "compartir"
    ],
    "b": [],
-   "img": null,
+   "img": "assets/img/byj003.webp",
    "alerg": {
     "veg": true,
     "vgn": true,
-    "tacc": true,
+    "tacc": false,
     "lac": true,
     "glu": false,
     "lech": false,
@@ -1380,22 +1478,22 @@
     "it": "Limonata all’ibisco"
    },
    "d": {
-    "es": "Arándanos, hibisco y limón; frutal, floral y refrescante.",
-    "en": "Blueberries, hibiscus and lemon; fruity, floral and refreshing.",
-    "pt": "Mirtilos, hibisco e limão; frutada, floral e refrescante.",
-    "fr": "Myrtilles, hibiscus et citron ; fruitée, florale et rafraîchissante.",
-    "it": "Mirtilli, ibisco e limone; fruttata, floreale e rinfrescante."
+    "es": "Arándanos, hibisco y limón.",
+    "en": "Blueberries, hibiscus and lemon.",
+    "pt": "Mirtilos, hibisco e limão.",
+    "fr": "Myrtilles, hibiscus et citron.",
+    "it": "Mirtilli, ibisco e limone."
    },
    "m": [
     "fresco",
     "compartir"
    ],
    "b": [],
-   "img": null,
+   "img": "assets/img/byj004.webp",
    "alerg": {
     "veg": true,
     "vgn": true,
-    "tacc": true,
+    "tacc": false,
     "lac": true,
     "glu": false,
     "lech": false,
@@ -1423,22 +1521,22 @@
     "it": "Frullato tropicale"
    },
    "d": {
-    "es": "Mango, maracuyá, ananá y naranja; tropical, fresco y vibrante.",
-    "en": "Mango, passion fruit, pineapple and orange; tropical, fresh and vibrant.",
-    "pt": "Manga, maracujá, abacaxi e laranja; tropical, fresco e vibrante.",
-    "fr": "Mangue, fruit de la passion, ananas et orange ; tropical, frais et vibrant.",
-    "it": "Mango, frutto della passione, ananas e arancia; tropicale, fresco e vivace."
+    "es": "Mango, maracuyá, ananá y naranja.",
+    "en": "Mango, passion fruit, pineapple and orange.",
+    "pt": "Manga, maracujá, abacaxi e laranja.",
+    "fr": "Mangue, fruit de la passion, ananas et orange.",
+    "it": "Mango, frutto della passione, ananas e arancia."
    },
    "m": [
     "fresco",
     "compartir"
    ],
    "b": [],
-   "img": null,
+   "img": "assets/img/byj006.webp",
    "alerg": {
     "veg": true,
     "vgn": true,
-    "tacc": true,
+    "tacc": false,
     "lac": true,
     "glu": false,
     "lech": false,
@@ -1466,21 +1564,21 @@
     "it": "Bowl di frutta di stagione"
    },
    "d": {
-    "es": "Selección de frutas frescas de estación, cortadas al momento.",
-    "en": "A selection of fresh seasonal fruit, cut to order.",
-    "pt": "Seleção de frutas frescas da estação, cortadas na hora.",
-    "fr": "Sélection de fruits frais de saison, découpés à la commande.",
-    "it": "Selezione di frutta fresca di stagione, tagliata al momento."
+    "es": "Frutas frescas de estación.",
+    "en": "Fresh seasonal fruit.",
+    "pt": "Frutas frescas da estação.",
+    "fr": "Fruits frais de saison.",
+    "it": "Frutta fresca di stagione."
    },
    "m": [
     "fresco"
    ],
    "b": [],
-   "img": null,
+   "img": "assets/img/del002.webp",
    "alerg": {
     "veg": true,
     "vgn": true,
-    "tacc": true,
+    "tacc": false,
     "lac": true,
     "glu": false,
     "lech": false,
@@ -1508,24 +1606,24 @@
     "it": "Bowl di uova"
    },
    "d": {
-    "es": "Huevos preparados al momento, servidos con acompañamientos según disponibilidad.",
-    "en": "Eggs cooked to order, served with accompaniments subject to availability.",
-    "pt": "Ovos preparados na hora, servidos com acompanhamentos conforme disponibilidade.",
-    "fr": "Œufs préparés à la commande, servis avec des accompagnements selon disponibilité.",
-    "it": "Uova preparate al momento, servite con accompagnamenti secondo disponibilità."
+    "es": "Huevos revueltos con semillas.",
+    "en": "Scrambled eggs with seeds.",
+    "pt": "Ovos mexidos com sementes.",
+    "fr": "Œufs brouillés aux graines.",
+    "it": "Uova strapazzate con semi."
    },
    "m": [
     "calentito"
    ],
    "b": [],
-   "img": null,
+   "img": "assets/img/del001.webp",
    "alerg": {
     "veg": true,
     "vgn": false,
-    "tacc": true,
+    "tacc": false,
     "lac": false,
     "glu": false,
-    "lech": false,
+    "lech": true,
     "huev": true,
     "soja": false,
     "mani": false,
@@ -1535,7 +1633,10 @@
     "mar": false,
     "alc": false,
     "caf": false
-   }
+   },
+   "trazas": [
+    "ses"
+   ]
   },
   {
    "id": "DEL003",
@@ -1550,24 +1651,24 @@
     "it": "Panini al formaggio chipá"
    },
    "d": {
-    "es": "Chipá de mandioca y queso; dorado por fuera, suave y elástico por dentro.",
-    "en": "Cassava-and-cheese chipá; golden outside, soft and chewy within.",
-    "pt": "Chipá de mandioca e queijo; dourado por fora, macio e elástico por dentro.",
-    "fr": "Chipá au manioc et au fromage ; doré à l’extérieur, moelleux et élastique à cœur.",
-    "it": "Chipá di manioca e formaggio; dorato fuori, morbido ed elastico dentro."
+    "es": "Mandioca y queso.",
+    "en": "Cassava and cheese.",
+    "pt": "Mandioca e queijo.",
+    "fr": "Manioc et fromage.",
+    "it": "Manioca e formaggio."
    },
    "m": [
     "calentito",
     "llevar"
    ],
    "b": [],
-   "img": null,
+   "img": "assets/img/del003.webp",
    "alerg": {
     "veg": true,
     "vgn": false,
     "tacc": false,
     "lac": false,
-    "glu": true,
+    "glu": false,
     "lech": true,
     "huev": true,
     "soja": false,
@@ -1579,6 +1680,9 @@
     "alc": false,
     "caf": false
    },
+   "trazas": [
+    "glu"
+   ],
    "tag": "Especialidad Amelí"
   },
   {
@@ -1594,11 +1698,11 @@
     "it": "Cornetti argentini"
    },
    "d": {
-    "es": "Medialunas argentinas, suaves, hojaldradas y ligeramente dulces.",
-    "en": "Argentinian medialunas, soft, flaky and lightly sweet.",
-    "pt": "Medialunas argentinas, macias, folhadas e levemente doces.",
-    "fr": "Medialunas argentines, moelleuses, feuilletées et légèrement sucrées.",
-    "it": "Medialunas argentine, soffici, sfogliate e leggermente dolci."
+    "es": "Medialunas dulces de hojaldre.",
+    "en": "Sweet flaky medialunas.",
+    "pt": "Medialunas doces de massa folhada.",
+    "fr": "Medialunas sucrées et feuilletées.",
+    "it": "Medialunas dolci di pasta sfoglia."
    },
    "m": [
     "calentito",
@@ -1606,14 +1710,14 @@
     "dulce"
    ],
    "b": [],
-   "img": null,
+   "img": "assets/img/del004.webp",
    "alerg": {
     "veg": true,
     "vgn": false,
     "tacc": false,
     "lac": false,
     "glu": true,
-    "lech": false,
+    "lech": true,
     "huev": true,
     "soja": false,
     "mani": false,
@@ -1649,24 +1753,7 @@
     "dulce"
    ],
    "b": [],
-   "img": null,
-   "alerg": {
-    "veg": true,
-    "vgn": false,
-    "tacc": false,
-    "lac": false,
-    "glu": true,
-    "lech": false,
-    "huev": false,
-    "soja": false,
-    "mani": false,
-    "fsec": false,
-    "ses": false,
-    "pesc": false,
-    "mar": false,
-    "alc": false,
-    "caf": false
-   }
+   "img": null
   },
   {
    "id": "DEL006",
@@ -1681,19 +1768,19 @@
     "it": "Raspaditas mendocine"
    },
    "d": {
-    "es": "Clásicas tortitas saladas mendocinas, firmes, crocantes y perfectas para acompañar una infusión.",
-    "en": "Traditional savoury Mendoza flatbreads, firm and crisp, ideal with tea or coffee.",
-    "pt": "Tradicionais tortitas salgadas de Mendoza, firmes e crocantes, ideais com chá ou café.",
-    "fr": "Petites galettes salées traditionnelles de Mendoza, fermes et croustillantes, idéales avec un thé ou un café.",
-    "it": "Tradizionali tortine salate di Mendoza, compatte e croccanti, ideali con tè o caffè."
+    "es": "Tortitas saladas mendocinas.",
+    "en": "Savoury Mendoza flatbreads.",
+    "pt": "Tortitas salgadas de Mendoza.",
+    "fr": "Galettes salées de Mendoza.",
+    "it": "Tortine salate di Mendoza."
    },
    "m": [
     "llevar"
    ],
    "b": [],
-   "img": null,
+   "img": "assets/img/del006.webp",
    "alerg": {
-    "veg": true,
+    "veg": false,
     "vgn": false,
     "tacc": false,
     "lac": false,
@@ -1709,6 +1796,9 @@
     "alc": false,
     "caf": false
    },
+   "trazas": [
+    "lech"
+   ],
    "tag": "Especialidad regional"
   },
   {
@@ -1724,17 +1814,34 @@
     "it": "French toast"
    },
    "d": {
-    "es": "Pan dorado en mezcla de huevo y leche, con queso danbo, azúcar impalpable y mermelada de frutos rojos.",
-    "en": "French toast with Danbo cheese, icing sugar and red berry jam.",
-    "pt": "French toast com queijo Danbo, açúcar de confeiteiro e geleia de frutas vermelhas.",
-    "fr": "Pain perdu au fromage Danbo, sucre glace et confiture de fruits rouges.",
-    "it": "French toast con formaggio Danbo, zucchero a velo e confettura ai frutti rossi."
+    "es": "Pan, huevo, leche, queso danbo, azúcar impalpable y mermelada de frutos rojos.",
+    "en": "Bread, egg, milk, Danbo cheese, icing sugar and red berry jam.",
+    "pt": "Pão, ovo, leite, queijo Danbo, açúcar de confeiteiro e geleia de frutas vermelhas.",
+    "fr": "Pain, œuf, lait, fromage Danbo, sucre glace et confiture de fruits rouges.",
+    "it": "Pane, uovo, latte, formaggio Danbo, zucchero a velo e confettura ai frutti rossi."
    },
    "m": [],
    "b": [
     "fav"
    ],
-   "img": null
+   "img": "assets/img/del010.webp",
+   "alerg": {
+    "veg": true,
+    "vgn": false,
+    "tacc": false,
+    "lac": false,
+    "glu": true,
+    "lech": true,
+    "huev": true,
+    "soja": false,
+    "mani": false,
+    "fsec": false,
+    "ses": false,
+    "pesc": false,
+    "mar": false,
+    "alc": false,
+    "caf": false
+   }
   },
   {
    "id": "SAT001",
@@ -1749,17 +1856,17 @@
     "it": "Bagel farcito"
    },
    "d": {
-    "es": "Pan de leche con tomate, panceta, crema de palta, queso danbo y huevo a la sartén.",
-    "en": "Milk bun with tomato, bacon, avocado cream, Danbo cheese and a pan-cooked egg.",
-    "pt": "Pão de leite com tomate, bacon, creme de abacate, queijo Danbo e ovo feito na frigideira.",
-    "fr": "Pain au lait garni de tomate, bacon, crème d’avocat, fromage Danbo et œuf à la poêle.",
-    "it": "Panino al latte con pomodoro, bacon, crema di avocado, formaggio Danbo e uovo in padella."
+    "es": "Panceta, huevo, queso danbo, palta y tomate en pan de leche.",
+    "en": "Bacon, egg, Danbo cheese, avocado and tomato on a milk bun.",
+    "pt": "Bacon, ovo, queijo Danbo, abacate e tomate no pão de leite.",
+    "fr": "Bacon, œuf, fromage Danbo, avocat et tomate dans un pain au lait.",
+    "it": "Bacon, uovo, formaggio Danbo, avocado e pomodoro in un panino al latte."
    },
    "m": [
     "calentito"
    ],
    "b": [],
-   "img": null,
+   "img": "assets/img/sat001.webp",
    "alerg": {
     "veg": false,
     "vgn": false,
@@ -1767,7 +1874,7 @@
     "lac": false,
     "glu": true,
     "lech": true,
-    "huev": false,
+    "huev": true,
     "soja": false,
     "mani": false,
     "fsec": false,
@@ -1791,24 +1898,24 @@
     "it": "Toast prosciutto e formaggio"
    },
    "d": {
-    "es": "Pan tostado con jamón cocido y queso danbo fundido.",
-    "en": "Toasted house bread with cooked ham and melted Danbo cheese.",
-    "pt": "Pão da casa tostado com presunto cozido e queijo Danbo derretido.",
-    "fr": "Pain maison toasté, jambon blanc et fromage Danbo fondu.",
-    "it": "Pane della casa tostato con prosciutto cotto e formaggio Danbo fuso."
+    "es": "Jamón cocido y queso danbo en pan de la casa.",
+    "en": "Cooked ham and Danbo cheese on house bread.",
+    "pt": "Presunto cozido e queijo Danbo no pão da casa.",
+    "fr": "Jambon blanc et fromage Danbo dans un pain maison.",
+    "it": "Prosciutto cotto e formaggio Danbo nel pane della casa."
    },
    "m": [
     "calentito"
    ],
    "b": [],
-   "img": null,
+   "img": "assets/img/sat002.webp",
    "alerg": {
     "veg": false,
     "vgn": false,
     "tacc": false,
     "lac": false,
     "glu": true,
-    "lech": false,
+    "lech": true,
     "huev": false,
     "soja": false,
     "mani": false,
@@ -1833,11 +1940,11 @@
     "it": "Bruschetta Amelí"
    },
    "d": {
-    "es": "Pan tostado con crema de queso azul, peras caramelizadas, nueces y miel.",
-    "en": "Toasted house bread with blue cheese cream, caramelised pears, walnuts and honey.",
-    "pt": "Pão da casa tostado com creme de queijo azul, peras caramelizadas, nozes e mel.",
-    "fr": "Pain maison toasté, crème de bleu, poires caramélisées, noix et miel.",
-    "it": "Pane della casa tostato con crema di formaggio erborinato, pere caramellate, noci e miele."
+    "es": "Queso azul, peras caramelizadas, nueces y miel.",
+    "en": "Blue cheese, caramelised pears, walnuts and honey.",
+    "pt": "Queijo azul, peras caramelizadas, nozes e mel.",
+    "fr": "Bleu, poires caramélisées, noix et miel.",
+    "it": "Formaggio erborinato, pere caramellate, noci e miele."
    },
    "m": [
     "calentito"
@@ -1845,24 +1952,27 @@
    "b": [
     "fav"
    ],
-   "img": null,
+   "img": "assets/img/sat003.webp",
    "alerg": {
     "veg": true,
     "vgn": false,
     "tacc": false,
     "lac": false,
     "glu": true,
-    "lech": false,
+    "lech": true,
     "huev": false,
     "soja": false,
     "mani": false,
-    "fsec": false,
+    "fsec": true,
     "ses": false,
     "pesc": false,
     "mar": false,
     "alc": false,
     "caf": false
    },
+   "trazas": [
+    "mani"
+   ],
    "tag": "Firma Amelí"
   },
   {
@@ -1878,11 +1988,11 @@
     "it": "Bruschetta avocado & uovo"
    },
    "d": {
-    "es": "Pan tostado con queso crema, queso danbo, palta, huevo revuelto y semillas.",
-    "en": "Toasted house bread with cream cheese, Danbo cheese, avocado, scrambled egg and seeds.",
-    "pt": "Pão da casa tostado com cream cheese, queijo Danbo, abacate, ovo mexido e sementes.",
-    "fr": "Pain maison toasté, fromage frais, fromage Danbo, avocat, œufs brouillés et graines.",
-    "it": "Pane della casa tostato con formaggio cremoso, Danbo, avocado, uova strapazzate e semi."
+    "es": "Palta, huevo revuelto, queso crema, queso danbo y semillas.",
+    "en": "Avocado, scrambled egg, cream cheese, Danbo cheese and seeds.",
+    "pt": "Abacate, ovo mexido, cream cheese, queijo Danbo e sementes.",
+    "fr": "Avocat, œuf brouillé, fromage frais, Danbo et graines.",
+    "it": "Avocado, uovo strapazzato, formaggio cremoso, Danbo e semi."
    },
    "m": [
     "calentito"
@@ -1890,14 +2000,14 @@
    "b": [
     "reco"
    ],
-   "img": null,
+   "img": "assets/img/sat004.webp",
    "alerg": {
     "veg": true,
     "vgn": false,
     "tacc": false,
     "lac": false,
     "glu": true,
-    "lech": false,
+    "lech": true,
     "huev": true,
     "soja": false,
     "mani": false,
@@ -1907,7 +2017,10 @@
     "mar": false,
     "alc": false,
     "caf": false
-   }
+   },
+   "trazas": [
+    "ses"
+   ]
   },
   {
    "id": "SAT006",
@@ -1922,17 +2035,80 @@
     "it": "Panino Serrano"
    },
    "d": {
-    "es": "Pan de la casa con queso crema especiado, queso danbo, hojas verdes, jamón crudo y tomate fresco.",
-    "en": "House bread with spiced cream cheese, Danbo cheese, fresh greens, cured ham and fresh tomato.",
-    "pt": "Pão da casa com cream cheese temperado, queijo Danbo, folhas verdes, presunto cru e tomate fresco.",
-    "fr": "Pain maison, fromage frais aux épices, fromage Danbo, salade verte, jambon cru et tomate fraîche.",
-    "it": "Pane della casa con formaggio cremoso speziato, Danbo, insalata, prosciutto crudo e pomodoro fresco."
+    "es": "Jamón crudo, queso danbo, queso crema especiado, hojas verdes y tomate.",
+    "en": "Cured ham, Danbo cheese, spiced cream cheese, greens and tomato.",
+    "pt": "Presunto cru, queijo Danbo, cream cheese temperado, folhas verdes e tomate.",
+    "fr": "Jambon cru, Danbo, fromage frais aux épices, salade verte et tomate.",
+    "it": "Prosciutto crudo, Danbo, formaggio cremoso speziato, insalata e pomodoro."
    },
    "m": [],
    "b": [
     "fav"
    ],
-   "img": null
+   "img": "assets/img/sat006.webp",
+   "alerg": {
+    "veg": false,
+    "vgn": false,
+    "tacc": false,
+    "lac": false,
+    "glu": true,
+    "lech": true,
+    "huev": false,
+    "soja": false,
+    "mani": false,
+    "fsec": false,
+    "ses": false,
+    "pesc": false,
+    "mar": false,
+    "alc": false,
+    "caf": false
+   }
+  },
+  {
+   "id": "SAT010",
+   "cat": "SAT",
+   "orden": 42,
+   "dest": false,
+   "n": {
+    "es": "Chipá flat",
+    "en": "Chipá Flat",
+    "pt": "Chipá Flat",
+    "fr": "Chipá Flat",
+    "it": "Chipá Flat"
+   },
+   "d": {
+    "es": "Chipá, jamón y queso cheddar.",
+    "en": "Chipá, ham and cheddar.",
+    "pt": "Chipá, presunto e queijo cheddar.",
+    "fr": "Chipá, jambon et cheddar.",
+    "it": "Chipá, prosciutto e cheddar."
+   },
+   "m": [
+    "calentito"
+   ],
+   "b": [],
+   "img": "assets/img/sat010.webp",
+   "alerg": {
+    "veg": false,
+    "vgn": false,
+    "tacc": false,
+    "lac": false,
+    "glu": false,
+    "lech": true,
+    "huev": false,
+    "soja": false,
+    "mani": false,
+    "fsec": false,
+    "ses": false,
+    "pesc": false,
+    "mar": false,
+    "alc": false,
+    "caf": false
+   },
+   "trazas": [
+    "glu",
+    "huev"
+   ]
   },
   {
    "id": "TYT003",
@@ -1947,11 +2123,11 @@
     "it": "Cheesecake ai frutti rossi"
    },
    "d": {
-    "es": "Cheesecake cremoso de sabor clásico, terminado con salsa de frutos rojos.",
-    "en": "Classic creamy cheesecake finished with red berry sauce.",
-    "pt": "Cheesecake clássico e cremoso, finalizado com calda de frutas vermelhas.",
-    "fr": "Cheesecake classique et crémeux, terminé par un coulis de fruits rouges.",
-    "it": "Cheesecake classica e cremosa, completata con salsa ai frutti rossi."
+    "es": "Cheesecake con salsa de frutos rojos.",
+    "en": "Cheesecake with red berry sauce.",
+    "pt": "Cheesecake com calda de frutas vermelhas.",
+    "fr": "Cheesecake au coulis de fruits rouges.",
+    "it": "Cheesecake con salsa ai frutti rossi."
    },
    "m": [
     "fresco",
@@ -1959,14 +2135,14 @@
     "dulce"
    ],
    "b": [],
-   "img": null,
+   "img": "assets/img/tyt003.webp",
    "alerg": {
-    "veg": true,
+    "veg": false,
     "vgn": false,
     "tacc": false,
     "lac": false,
     "glu": true,
-    "lech": false,
+    "lech": true,
     "huev": false,
     "soja": false,
     "mani": false,
@@ -2006,23 +2182,6 @@
     "fav"
    ],
    "img": null,
-   "alerg": {
-    "veg": true,
-    "vgn": false,
-    "tacc": false,
-    "lac": false,
-    "glu": true,
-    "lech": false,
-    "huev": false,
-    "soja": false,
-    "mani": false,
-    "fsec": false,
-    "ses": false,
-    "pesc": false,
-    "mar": false,
-    "alc": false,
-    "caf": true
-   },
    "tag": "Creación de la casa"
   },
   {
@@ -2038,11 +2197,11 @@
     "it": "Key lime pie"
    },
    "d": {
-    "es": "Base crocante con relleno cremoso de lima, fresco y equilibrado.",
-    "en": "A crisp base with a creamy lime filling, fresh and balanced.",
-    "pt": "Base crocante com recheio cremoso de limão-taiti, fresco e equilibrado.",
-    "fr": "Base croustillante et crème au citron vert, fraîche et équilibrée.",
-    "it": "Base croccante con crema al lime, fresca ed equilibrata."
+    "es": "Base crocante y crema de lima.",
+    "en": "Crisp base and lime cream.",
+    "pt": "Base crocante e creme de limão-taiti.",
+    "fr": "Base croustillante et crème au citron vert.",
+    "it": "Base croccante e crema al lime."
    },
    "m": [
     "fresco",
@@ -2050,14 +2209,14 @@
     "dulce"
    ],
    "b": [],
-   "img": null,
+   "img": "assets/img/tyt005.webp",
    "alerg": {
-    "veg": true,
+    "veg": false,
     "vgn": false,
     "tacc": false,
     "lac": false,
     "glu": true,
-    "lech": false,
+    "lech": true,
     "huev": false,
     "soja": false,
     "mani": false,
@@ -2082,11 +2241,11 @@
     "it": "Torta marquise al cioccolato"
    },
    "d": {
-    "es": "Bizcochuelo de chocolate, dulce de leche, crema chantilly y frutos rojos.",
-    "en": "Chocolate sponge layered with dulce de leche, Chantilly cream and red berries.",
-    "pt": "Pão de ló de chocolate com doce de leite, chantilly e frutas vermelhas.",
-    "fr": "Génoise au chocolat, dulce de leche, crème Chantilly et fruits rouges.",
-    "it": "Pan di Spagna al cioccolato, dulce de leche, panna Chantilly e frutti rossi."
+    "es": "Chocolate, dulce de leche, chantilly y frutos rojos.",
+    "en": "Chocolate, dulce de leche, Chantilly cream and red berries.",
+    "pt": "Chocolate, doce de leite, chantilly e frutas vermelhas.",
+    "fr": "Chocolat, dulce de leche, chantilly et fruits rouges.",
+    "it": "Cioccolato, dulce de leche, panna Chantilly e frutti rossi."
    },
    "m": [
     "fresco",
@@ -2096,15 +2255,15 @@
    "b": [
     "reco"
    ],
-   "img": null,
+   "img": "assets/img/tyt002.webp",
    "alerg": {
     "veg": true,
     "vgn": false,
     "tacc": false,
     "lac": false,
     "glu": true,
-    "lech": false,
-    "huev": false,
+    "lech": true,
+    "huev": true,
     "soja": false,
     "mani": false,
     "fsec": false,
@@ -2128,11 +2287,11 @@
     "it": "Torta red velvet"
    },
    "d": {
-    "es": "Bizcochuelo de cacao con crema de queso y frutillas; suave, cremoso y ligeramente ácido.",
-    "en": "Cocoa sponge with cream cheese frosting and strawberries; soft, creamy and gently tangy.",
-    "pt": "Pão de ló de cacau com creme de queijo e morangos; macio, cremoso e levemente ácido.",
-    "fr": "Génoise au cacao, crème au fromage et fraises ; moelleuse, crémeuse et légèrement acidulée.",
-    "it": "Pan di Spagna al cacao con crema al formaggio e fragole; soffice, cremoso e leggermente acidulo."
+    "es": "Bizcochuelo de cacao y crema de queso.",
+    "en": "Cocoa sponge and cream cheese frosting.",
+    "pt": "Pão de ló de cacau e creme de queijo.",
+    "fr": "Génoise au cacao et crème au fromage.",
+    "it": "Pan di Spagna al cacao e crema al formaggio."
    },
    "m": [
     "fresco",
@@ -2140,15 +2299,15 @@
     "dulce"
    ],
    "b": [],
-   "img": null,
+   "img": "assets/img/tyt004.webp",
    "alerg": {
     "veg": true,
     "vgn": false,
     "tacc": false,
     "lac": false,
     "glu": true,
-    "lech": false,
-    "huev": false,
+    "lech": true,
+    "huev": true,
     "soja": false,
     "mani": false,
     "fsec": false,
@@ -2172,11 +2331,11 @@
     "it": "Sablé alle mandorle"
    },
    "d": {
-    "es": "Dos capas crocantes de almendras tostadas con dulce de leche, crema y frutillas.",
-    "en": "Two crisp layers of toasted almonds with dulce de leche, cream and strawberries.",
-    "pt": "Duas camadas crocantes de amêndoas tostadas com doce de leite, creme e morangos.",
-    "fr": "Deux couches croustillantes aux amandes grillées, dulce de leche, crème et fraises.",
-    "it": "Due strati croccanti alle mandorle tostate con dulce de leche, crema e fragole."
+    "es": "Almendras, dulce de leche, crema y frutillas.",
+    "en": "Almonds, dulce de leche, cream and strawberries.",
+    "pt": "Amêndoas, doce de leite, creme e morangos.",
+    "fr": "Amandes, dulce de leche, crème et fraises.",
+    "it": "Mandorle, dulce de leche, crema e fragole."
    },
    "m": [
     "fresco",
@@ -2184,18 +2343,18 @@
     "dulce"
    ],
    "b": [],
-   "img": null,
+   "img": "assets/img/tyt006.webp",
    "alerg": {
     "veg": true,
     "vgn": false,
     "tacc": false,
     "lac": false,
     "glu": true,
-    "lech": false,
+    "lech": true,
     "huev": false,
     "soja": false,
     "mani": false,
-    "fsec": false,
+    "fsec": true,
     "ses": false,
     "pesc": false,
     "mar": false,
@@ -2216,11 +2375,11 @@
     "it": "Torta firma Amelí"
    },
    "d": {
-    "es": "Bizcochuelo de vainilla con ganache de chocolate blanco, limón, nueces y leche condensada; dulce, cítrica y cremosa.",
-    "en": "Vanilla sponge with white chocolate ganache, lemon, walnuts and condensed milk; sweet, citrusy and creamy.",
-    "pt": "Pão de ló de baunilha com ganache de chocolate branco, limão, nozes e leite condensado; doce, cítrico e cremoso.",
-    "fr": "Génoise à la vanille, ganache au chocolat blanc, citron, noix et lait concentré ; douce, citronnée et crémeuse.",
-    "it": "Pan di Spagna alla vaniglia con ganache al cioccolato bianco, limone, noci e latte condensato; dolce, agrumata e cremosa."
+    "es": "Vainilla, chocolate blanco, limón, nueces y leche condensada.",
+    "en": "Vanilla, white chocolate, lemon, walnuts and condensed milk.",
+    "pt": "Baunilha, chocolate branco, limão, nozes e leite condensado.",
+    "fr": "Vanille, chocolat blanc, citron, noix et lait concentré.",
+    "it": "Vaniglia, cioccolato bianco, limone, noci e latte condensato."
    },
    "m": [
     "fresco",
@@ -2230,24 +2389,27 @@
    "b": [
     "fav"
    ],
-   "img": null,
+   "img": "assets/img/tyt001.webp",
    "alerg": {
     "veg": true,
     "vgn": false,
     "tacc": false,
     "lac": false,
     "glu": true,
-    "lech": false,
-    "huev": false,
+    "lech": true,
+    "huev": true,
     "soja": false,
     "mani": false,
-    "fsec": false,
+    "fsec": true,
     "ses": false,
     "pesc": false,
     "mar": false,
     "alc": false,
     "caf": false
    },
+   "trazas": [
+    "mani"
+   ],
    "tag": "Producto insignia"
   },
   {
@@ -2263,17 +2425,34 @@
     "it": "Torta Matilda"
    },
    "d": {
-    "es": "Bizcochuelo de chocolate, relleno con dulce de leche y cobertura de ganache de chocolate semiamargo.",
-    "en": "Chocolate sponge filled with dulce de leche and covered in a bittersweet chocolate ganache.",
-    "pt": "Pão de ló de chocolate recheado com doce de leite e coberto com ganache de chocolate meio amargo.",
-    "fr": "Génoise au chocolat fourrée au dulce de leche et nappée d’une ganache au chocolat mi-amer.",
-    "it": "Pan di Spagna al cioccolato farcito con dulce de leche e ricoperto di ganache al cioccolato fondente."
+    "es": "Chocolate, dulce de leche y ganache semiamargo.",
+    "en": "Chocolate, dulce de leche and bittersweet ganache.",
+    "pt": "Chocolate, doce de leite e ganache meio amargo.",
+    "fr": "Chocolat, dulce de leche et ganache mi-amère.",
+    "it": "Cioccolato, dulce de leche e ganache fondente."
    },
    "m": [
     "compartir"
    ],
    "b": [],
-   "img": null
+   "img": "assets/img/tyt008.webp",
+   "alerg": {
+    "veg": true,
+    "vgn": false,
+    "tacc": false,
+    "lac": false,
+    "glu": true,
+    "lech": true,
+    "huev": true,
+    "soja": false,
+    "mani": false,
+    "fsec": false,
+    "ses": false,
+    "pesc": false,
+    "mar": false,
+    "alc": false,
+    "caf": false
+   }
   },
   {
    "id": "STC004",
@@ -2298,17 +2477,15 @@
     "llevar",
     "dulce"
    ],
-   "b": [
-    "sintacc"
-   ],
+   "b": [],
    "img": null,
    "alerg": {
     "veg": true,
     "vgn": false,
-    "tacc": true,
+    "tacc": false,
     "lac": false,
     "glu": false,
-    "lech": false,
+    "lech": true,
     "huev": false,
     "soja": false,
     "mani": false,
@@ -2344,14 +2521,12 @@
     "llevar",
     "dulce"
    ],
-   "b": [
-    "sintacc"
-   ],
+   "b": [],
    "img": null,
    "alerg": {
     "veg": true,
     "vgn": false,
-    "tacc": true,
+    "tacc": false,
     "lac": false,
     "glu": false,
     "lech": false,
@@ -2379,28 +2554,26 @@
     "it": "Dolci senza glutine"
    },
    "d": {
-    "es": "Selección sin TACC según disponibilidad: cheesecake, lemon pie o chocotorta. Producto tercerizado; consultar condiciones de manipulación.",
-    "en": "A rotating gluten-free selection of cheesecake, lemon pie or chocotorta. Sourced from a third party; please ask about handling.",
-    "pt": "Seleção sem glúten conforme disponibilidade: cheesecake, lemon pie ou chocotorta. Produto terceirizado; consulte as condições de manipulação.",
-    "fr": "Sélection sans gluten selon disponibilité : cheesecake, tarte au citron ou chocotorta. Produit fourni par un tiers ; se renseigner sur la manipulation.",
-    "it": "Selezione senza glutine secondo disponibilità: cheesecake, lemon pie o chocotorta. Prodotto di terzi; chiedere informazioni sulla manipolazione."
+    "es": "Selección sin TACC según disponibilidad: tiramisú, chocotorta o patagonia. Producto tercerizado; consultar condiciones de manipulación.",
+    "en": "A rotating gluten-free selection of tiramisu, chocotorta or Patagonia. Sourced from a third party; please ask about handling.",
+    "pt": "Seleção sem glúten conforme disponibilidade: tiramisu, chocotorta ou Patagonia. Produto terceirizado; consulte as condições de manipulação.",
+    "fr": "Sélection sans gluten selon disponibilité : tiramisu, chocotorta ou Patagonia. Produit fourni par un tiers ; se renseigner sur la manipulation.",
+    "it": "Selezione senza glutine secondo disponibilità: tiramisù, chocotorta o Patagonia. Prodotto di terzi; chiedere informazioni sulla manipolazione."
    },
    "m": [
     "fresco",
     "llevar",
     "dulce"
    ],
-   "b": [
-    "sintacc"
-   ],
+   "b": [],
    "img": null,
    "alerg": {
-    "veg": true,
+    "veg": false,
     "vgn": false,
-    "tacc": true,
+    "tacc": false,
     "lac": false,
     "glu": false,
-    "lech": false,
+    "lech": true,
     "huev": false,
     "soja": false,
     "mani": false,
@@ -2413,50 +2586,55 @@
    }
   },
   {
-   "id": "STC003",
+   "id": "STC007",
    "cat": "STC",
    "orden": 44,
    "dest": false,
    "n": {
-    "es": "Tarta de coco y dulce de leche sin TACC",
-    "en": "Gluten-Free Coconut & Dulce de Leche Tart",
-    "pt": "Torta de coco e doce de leite sem glúten",
-    "fr": "Tarte coco et dulce de leche sans gluten",
-    "it": "Torta al cocco e dulce de leche senza glutine"
+    "es": "Mini torta sin TACC",
+    "en": "Gluten-Free Mini Cake",
+    "pt": "Minitorta sem glúten",
+    "fr": "Mini gâteau sans gluten",
+    "it": "Mini torta senza glutine"
    },
    "d": {
-    "es": "Masa dulce sin TACC con dulce de leche y coco. Producto tercerizado; consultar disponibilidad y condiciones de manipulación.",
-    "en": "Gluten-free sweet pastry with dulce de leche and coconut. Sourced from a third party; please ask about availability and handling.",
-    "pt": "Massa doce sem glúten com doce de leite e coco. Produto terceirizado; consulte disponibilidade e condições de manipulação.",
-    "fr": "Pâte sucrée sans gluten, dulce de leche et noix de coco. Produit fourni par un tiers ; se renseigner sur la disponibilité et la manipulation.",
-    "it": "Pasta dolce senza glutine con dulce de leche e cocco. Prodotto di terzi; chiedere disponibilità e condizioni di manipolazione."
+    "es": "Mini torta sin TACC a elección: key lime pie o marquise. Consultar disponibilidad y condiciones de manipulación.",
+    "en": "Gluten-free mini cake of your choice: key lime pie or marquise. Please ask about availability and handling.",
+    "pt": "Minitorta sem glúten à escolha: key lime pie ou marquise. Consulte disponibilidade e condições de manipulação.",
+    "fr": "Mini gâteau sans gluten au choix : key lime pie ou marquise. Se renseigner sur la disponibilité et la manipulation.",
+    "it": "Mini torta senza glutine a scelta: key lime pie o marquise. Chiedere disponibilità e condizioni di manipolazione."
    },
    "m": [
     "fresco",
-    "llevar",
-    "dulce"
+    "llevar"
    ],
-   "b": [
-    "sintacc"
+   "b": [],
+   "img": null
+  },
+  {
+   "id": "STC006",
+   "cat": "STC",
+   "orden": 45,
+   "dest": false,
+   "n": {
+    "es": "Crumb cake sin TACC",
+    "en": "Gluten-Free Crumb Cake",
+    "pt": "Crumb cake sem glúten",
+    "fr": "Crumb cake sans gluten",
+    "it": "Crumb cake senza glutine"
+   },
+   "d": {
+    "es": "Crumb cake sin TACC a elección: frambuesa o cítricos. Consultar disponibilidad y condiciones de manipulación.",
+    "en": "Gluten-free crumb cake, raspberry or citrus. Please ask about availability and handling.",
+    "pt": "Crumb cake sem glúten, de framboesa ou cítricos. Consulte disponibilidade e condições de manipulação.",
+    "fr": "Crumb cake sans gluten, framboise ou agrumes. Se renseigner sur la disponibilité et la manipulation.",
+    "it": "Crumb cake senza glutine, ai lamponi o agli agrumi. Chiedere disponibilità e condizioni di manipolazione."
+   },
+   "m": [
+    "llevar"
    ],
-   "img": null,
-   "alerg": {
-    "veg": true,
-    "vgn": false,
-    "tacc": true,
-    "lac": false,
-    "glu": false,
-    "lech": false,
-    "huev": true,
-    "soja": false,
-    "mani": false,
-    "fsec": false,
-    "ses": false,
-    "pesc": false,
-    "mar": false,
-    "alc": false,
-    "caf": false
-   }
+   "b": [],
+   "img": null
   }
  ],
  "precios": {
@@ -2481,7 +2659,10 @@
     },
     {
      "etiqueta": "Jarra",
-     "ars": "$ 16.000"
+     "ars": "$ 16.000",
+     "usd": "≈ USD 11",
+     "eur": "≈ EUR 9",
+     "brl": "≈ R$ 55"
     }
    ]
   },
@@ -2506,7 +2687,10 @@
     },
     {
      "etiqueta": "Jarra",
-     "ars": "$ 13.000"
+     "ars": "$ 13.000",
+     "usd": "≈ USD 9",
+     "eur": "≈ EUR 8",
+     "brl": "≈ R$ 45"
     }
    ]
   },
@@ -2525,7 +2709,10 @@
     },
     {
      "etiqueta": "Jarra",
-     "ars": "$ 14.000"
+     "ars": "$ 14.000",
+     "usd": "≈ USD 9",
+     "eur": "≈ EUR 8",
+     "brl": "≈ R$ 48"
     }
    ]
   },
@@ -2544,7 +2731,10 @@
     },
     {
      "etiqueta": "Jarra",
-     "ars": "$ 16.000"
+     "ars": "$ 16.000",
+     "usd": "≈ USD 11",
+     "eur": "≈ EUR 9",
+     "brl": "≈ R$ 55"
     }
    ]
   },
@@ -2563,7 +2753,10 @@
     },
     {
      "etiqueta": "Grande",
-     "ars": "$ 5.600"
+     "ars": "$ 5.600",
+     "usd": "≈ USD 4",
+     "eur": "≈ EUR 3",
+     "brl": "≈ R$ 19"
     }
    ]
   },
@@ -2582,7 +2775,10 @@
     },
     {
      "etiqueta": "Grande",
-     "ars": "$ 5.600"
+     "ars": "$ 5.600",
+     "usd": "≈ USD 4",
+     "eur": "≈ EUR 3",
+     "brl": "≈ R$ 19"
     }
    ]
   },
@@ -2601,7 +2797,10 @@
     },
     {
      "etiqueta": "Grande",
-     "ars": "$ 5.600"
+     "ars": "$ 5.600",
+     "usd": "≈ USD 4",
+     "eur": "≈ EUR 3",
+     "brl": "≈ R$ 19"
     }
    ]
   },
@@ -2620,7 +2819,10 @@
     },
     {
      "etiqueta": "Grande",
-     "ars": "$ 5.600"
+     "ars": "$ 5.600",
+     "usd": "≈ USD 4",
+     "eur": "≈ EUR 3",
+     "brl": "≈ R$ 19"
     }
    ]
   },
@@ -2639,7 +2841,10 @@
     },
     {
      "etiqueta": "Grande",
-     "ars": "$ 5.000"
+     "ars": "$ 5.000",
+     "usd": "≈ USD 3",
+     "eur": "≈ EUR 3",
+     "brl": "≈ R$ 17"
     }
    ]
   },
@@ -2658,7 +2863,10 @@
     },
     {
      "etiqueta": "Grande",
-     "ars": "$ 6.200"
+     "ars": "$ 6.200",
+     "usd": "≈ USD 4",
+     "eur": "≈ EUR 4",
+     "brl": "≈ R$ 21"
     }
    ]
   },
@@ -2683,7 +2891,10 @@
     },
     {
      "etiqueta": "Grande",
-     "ars": "$ 6.000"
+     "ars": "$ 6.000",
+     "usd": "≈ USD 4",
+     "eur": "≈ EUR 3",
+     "brl": "≈ R$ 21"
     }
    ]
   },
@@ -2702,7 +2913,10 @@
     },
     {
      "etiqueta": "Grande",
-     "ars": "$ 5.000"
+     "ars": "$ 5.000",
+     "usd": "≈ USD 3",
+     "eur": "≈ EUR 3",
+     "brl": "≈ R$ 17"
     }
    ]
   },
@@ -2849,12 +3063,6 @@
    "eur": "≈ EUR 4",
    "brl": "≈ R$ 22"
   },
-  "STC003": {
-   "ars": "$ 7.000",
-   "usd": "≈ USD 5",
-   "eur": "≈ EUR 4",
-   "brl": "≈ R$ 24"
-  },
   "TEH001": {
    "ars": "Chico $ 4.800 · Grande $ 5.600",
    "usd": "≈ USD 3",
@@ -2870,7 +3078,10 @@
     },
     {
      "etiqueta": "Grande",
-     "ars": "$ 5.600"
+     "ars": "$ 5.600",
+     "usd": "≈ USD 4",
+     "eur": "≈ EUR 3",
+     "brl": "≈ R$ 19"
     }
    ]
   },
@@ -2889,7 +3100,10 @@
     },
     {
      "etiqueta": "Grande",
-     "ars": "$ 5.800"
+     "ars": "$ 5.800",
+     "usd": "≈ USD 4",
+     "eur": "≈ EUR 3",
+     "brl": "≈ R$ 20"
     }
    ]
   },
@@ -2908,7 +3122,10 @@
     },
     {
      "etiqueta": "Grande",
-     "ars": "$ 5.800"
+     "ars": "$ 5.800",
+     "usd": "≈ USD 4",
+     "eur": "≈ EUR 3",
+     "brl": "≈ R$ 20"
     }
    ]
   },
@@ -2927,15 +3144,18 @@
     },
     {
      "etiqueta": "Grande",
-     "ars": "$ 5.800"
+     "ars": "$ 5.800",
+     "usd": "≈ USD 4",
+     "eur": "≈ EUR 3",
+     "brl": "≈ R$ 20"
     }
    ]
   },
   "TYT003": {
-   "ars": "$ 9.300",
+   "ars": "$ 9.500",
    "usd": "≈ USD 6",
-   "eur": "≈ EUR 5",
-   "brl": "≈ R$ 32"
+   "eur": "≈ EUR 6",
+   "brl": "≈ R$ 33"
   },
   "TYT007": {
    "ars": "$ 12.000",
@@ -2990,6 +3210,68 @@
    "usd": "≈ USD 9",
    "eur": "≈ EUR 8",
    "brl": "≈ R$ 47"
+  },
+  "STC006": {
+   "ars": "$ 5.000",
+   "usd": "≈ USD 3",
+   "eur": "≈ EUR 3",
+   "brl": "≈ R$ 17"
+  },
+  "SAT010": {
+   "ars": "$ 4.000",
+   "usd": "≈ USD 3",
+   "eur": "≈ EUR 2",
+   "brl": "≈ R$ 14"
+  },
+  "STC007": {
+   "ars": "$ 9.500",
+   "usd": "≈ USD 6",
+   "eur": "≈ EUR 6",
+   "brl": "≈ R$ 33"
+  },
+  "TEH002": {
+   "ars": "Chico $ 4.800 · Grande $ 5.600",
+   "usd": "≈ USD 3",
+   "eur": "≈ EUR 3",
+   "brl": "≈ R$ 17",
+   "niveles": [
+    {
+     "etiqueta": "Chico",
+     "ars": "$ 4.800",
+     "usd": "≈ USD 3",
+     "eur": "≈ EUR 3",
+     "brl": "≈ R$ 17"
+    },
+    {
+     "etiqueta": "Grande",
+     "ars": "$ 5.600",
+     "usd": "≈ USD 4",
+     "eur": "≈ EUR 3",
+     "brl": "≈ R$ 19"
+    }
+   ]
+  },
+  "TEH003": {
+   "ars": "Chico $ 4.800 · Grande $ 5.600",
+   "usd": "≈ USD 3",
+   "eur": "≈ EUR 3",
+   "brl": "≈ R$ 17",
+   "niveles": [
+    {
+     "etiqueta": "Chico",
+     "ars": "$ 4.800",
+     "usd": "≈ USD 3",
+     "eur": "≈ EUR 3",
+     "brl": "≈ R$ 17"
+    },
+    {
+     "etiqueta": "Grande",
+     "ars": "$ 5.600",
+     "usd": "≈ USD 4",
+     "eur": "≈ EUR 3",
+     "brl": "≈ R$ 19"
+    }
+   ]
   }
  },
  "config": {

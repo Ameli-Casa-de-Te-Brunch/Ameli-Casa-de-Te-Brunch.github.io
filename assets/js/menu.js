@@ -32,14 +32,11 @@ let a11yPrefs = leerA11y();
 const LANGS = ['es','en','pt','fr','it'];
 const UI = {
  sub:{es:'Casa de Té · Brunch',en:'Tea House · Brunch',pt:'Casa de Chá · Brunch',fr:'Maison de thé · Brunch',it:'Casa del tè · Brunch'},
- lugar:{es:'Malargüe, Mendoza — hecho en casa, todos los días.',en:'Malargüe, Mendoza — homemade, every day.',pt:'Malargüe, Mendoza — feito em casa, todos os dias.',fr:'Malargüe, Mendoza — fait maison, tous les jours.',it:'Malargüe, Mendoza — fatto in casa, tutti i giorni.'},
+ lugar:{es:'Malargüe, Mendoza — donde los momentos encuentran su mesa.',en:'Malargüe, Mendoza — where moments find their table.',pt:'Malargüe, Mendoza — onde os momentos encontram a sua mesa.',fr:'Malargüe, Mendoza — là où les moments trouvent leur table.',it:'Malargüe, Mendoza — dove i momenti trovano la loro tavola.'},
  buenosDias:{es:'Buenos días',en:'Good morning',pt:'Bom dia',fr:'Bonjour',it:'Buongiorno'},
  buenasTardes:{es:'Buenas tardes',en:'Good afternoon',pt:'Boa tarde',fr:'Bon après-midi',it:'Buon pomeriggio'},
  buenasNoches:{es:'Buenas noches',en:'Good evening',pt:'Boa noite',fr:'Bonsoir',it:'Buonasera'},
  antojoHoy:{es:'¿Qué se te antoja hoy?',en:'What are you craving today?',pt:'O que você está com vontade hoje?',fr:'Qu’avez-vous envie de déguster aujourd’hui ?',it:'Cosa ti va di gustare oggi?'},
- momTitle:{es:'Elegí tu <em>momento</em> Amelí',en:'Choose your Amelí <em>moment</em>',pt:'Escolha o seu <em>momento</em> Amelí',fr:'Choisissez votre <em>moment</em> Amelí',it:'Scegli il tuo <em>momento</em> Amelí'},
- momHint:{es:'Tocá uno y el menú se acomoda a tu antojo',en:'Tap one and the menu adapts to your craving',pt:'Toque em um e o menu se adapta à sua vontade',fr:'Touchez-en un et le menu s’adapte à votre envie',it:'Tocca uno e il menu si adatta alla tua voglia'},
- limpiar:{es:'✕ Ver todo el menú',en:'✕ See the full menu',pt:'✕ Ver o menu completo',fr:'✕ Voir tout le menu',it:'✕ Vedi tutto il menu'},
  destEyebrow:{es:'Hoy en Amelí',en:'Today at Amelí',pt:'Hoje na Amelí',fr:'Aujourd’hui chez Amelí',it:'Oggi da Amelí'},
  destTitle:{es:'Los destacados de la casa',en:'House highlights',pt:'Os destaques da casa',fr:'Les incontournables de la maison',it:'Le specialità della casa'},
  productoDestacado:{es:'Producto destacado',en:'Featured product',pt:'Produto em destaque',fr:'Produit vedette',it:'Prodotto in evidenza'},
@@ -50,21 +47,23 @@ const UI = {
         pt:'Terça a sábado · 9h–13h e 17h30–21h<br>Domingo · 17h30–21h',
         fr:'Mardi à samedi · 9h–13h et 17h30–21h<br>Dimanche · 17h30–21h',
         it:'Martedì a sabato · 9:00–13:00 e 17:30–21:00<br>Domenica · 17:30–21:00'},
- wsp:{es:'Pedir',en:'Order',pt:'Pedir',fr:'Commander',it:'Ordina'},
  saltar:{es:'Saltar al menú',en:'Skip to menu',pt:'Ir para o cardápio',fr:'Aller au menu',it:'Vai al menu'},
- barraPedido:{es:'Hacé tu pedido por WhatsApp',en:'Order on WhatsApp',pt:'Faça seu pedido pelo WhatsApp',fr:'Commandez sur WhatsApp',it:'Ordina su WhatsApp'},
  title:{es:'Menú | Amelí Casa de Té & Brunch · Malargüe',en:'Menu | Amelí Tea House & Brunch · Malargüe',pt:'Menu | Amelí Casa de Chá & Brunch · Malargüe',fr:'Menu | Amelí Maison de thé & Brunch · Malargüe',it:'Menu | Amelí Casa del tè & Brunch · Malargüe'},
  abierto:{es:'Abierto ahora',en:'Open now',pt:'Aberto agora',fr:'Ouvert maintenant',it:'Aperto ora'},
  cerrado:{es:'Cerrado ahora',en:'Closed now',pt:'Fechado agora',fr:'Fermé maintenant',it:'Chiuso ora'},
  cerradoHoy:{es:'Cerrado hoy',en:'Closed today',pt:'Fechado hoje',fr:'Fermé aujourd’hui',it:'Chiuso oggi'},
  abreALas:{es:'Abre a las',en:'Opens at',pt:'Abre às',fr:'Ouvre à',it:'Apre alle'},
  cerrarSheet:{es:'Cerrar',en:'Close',pt:'Fechar',fr:'Fermer',it:'Chiudi'},
- pedirMensaje:{es:'Hola Amelí! Quiero pedir: ',en:'Hi Amelí! I’d like to order: ',pt:'Olá Amelí! Quero pedir: ',fr:'Bonjour Amelí ! Je voudrais commander : ',it:'Ciao Amelí! Vorrei ordinare: '},
+ verMas:{es:'Ver más',en:'See more',pt:'Ver mais',fr:'Voir plus',it:'Scopri'},
+ pistaDetalle:{es:'Tocá cada opción para ver ingredientes y alérgenos',en:'Tap any item to see ingredients and allergens',pt:'Toque em cada opção para ver ingredientes e alérgenos',fr:'Touchez une option pour voir les ingrédients et les allergènes',it:'Tocca ogni opzione per vedere ingredienti e allergeni'},
+ carPausar:{es:'Pausar',en:'Pause',pt:'Pausar',fr:'Pause',it:'Pausa'},
+ carReanudar:{es:'Reanudar',en:'Play',pt:'Retomar',fr:'Reprendre',it:'Riprendi'},
+ carAutoLabel:{es:'Pausar o reanudar el avance automático de los destacados',en:'Pause or resume the automatic movement of the highlights',pt:'Pausar ou retomar o avanço automático dos destaques',fr:'Mettre en pause ou reprendre le défilement automatique des spécialités',it:'Metti in pausa o riprendi lo scorrimento automatico dei preferiti'},
  verDetalle:{es:'Ver detalle de',en:'View details for',pt:'Ver detalhes de',fr:'Voir le détail de',it:'Vedi dettagli di'},
  anterior:{es:'Anterior',en:'Previous',pt:'Anterior',fr:'Précédent',it:'Precedente'},
  siguiente:{es:'Siguiente',en:'Next',pt:'Próximo',fr:'Suivant',it:'Successivo'},
  irA:{es:'Ir al destacado',en:'Go to highlight',pt:'Ir para o destaque',fr:'Aller à la spécialité',it:'Vai alla specialità'},
- leche:{es:'Disponible con leche vegetal o sin lactosa',en:'Available with plant-based or lactose-free milk',pt:'Disponível com leite vegetal ou sem lactose',fr:'Disponible avec du lait végétal ou sans lactose',it:'Disponibile con latte vegetale o senza lattosio'},
+ leche:{es:'Disponible con leche sin lactosa o vegetal (almendras u otra, según disponibilidad). Las de almendras y cajú son frutos secos.',en:'Available with lactose-free or plant-based milk (almond or other, subject to availability). Almond and cashew milks contain tree nuts.',pt:'Disponível com leite sem lactose ou vegetal (amêndoas ou outro, conforme disponibilidade). Os de amêndoas e de caju contêm castanhas.',fr:'Disponible avec du lait sans lactose ou végétal (amande ou autre, selon disponibilité). Les laits d’amande et de cajou sont des fruits à coque.',it:'Disponibile con latte senza lattosio o vegetale (mandorla o altro, secondo disponibilità). Quelli di mandorla e anacardi sono frutta a guscio.'},
  lecheVeg:{es:'Disponible con leche vegetal',en:'Available with plant-based milk',pt:'Disponível com leite vegetal',fr:'Disponible avec du lait végétal',it:'Disponibile con latte vegetale'},
  lecheLac:{es:'Disponible con leche sin lactosa',en:'Available with lactose-free milk',pt:'Disponível com leite sem lactose',fr:'Disponible avec du lait sans lactose',it:'Disponibile con latte senza lattosio'},
  inicio:{es:'Inicio',en:'Home',pt:'Início',fr:'Accueil',it:'Home'},
@@ -83,25 +82,19 @@ const UI = {
     arrepentimiento/identidad fiscal) -- Ignacio pidió mantenerla
     disponible por estar directamente ligada al menú real. */
  avisoAlergias:{es:'Si tenés alguna alergia o intolerancia alimentaria, informanos antes de realizar tu pedido. <a href="/informacion-alimentaria.html">Más información</a>.',en:'If you have any food allergy or intolerance, please let us know before ordering. <a href="/informacion-alimentaria.html">More information</a>.',pt:'Se você tem alguma alergia ou intolerância alimentar, avise-nos antes de pedir. <a href="/informacion-alimentaria.html">Mais informações</a>.',fr:'Si vous avez une allergie ou une intolérance alimentaire, informez-nous avant de commander. <a href="/informacion-alimentaria.html">Plus d’informations</a>.',it:'Se hai un’allergia o un’intolleranza alimentare, informaci prima di ordinare. <a href="/informacion-alimentaria.html">Maggiori informazioni</a>.'},
- avisoMoneda:{es:'Precios expresados en pesos argentinos (ARS). Las conversiones a otras monedas son orientativas.',en:'Prices shown in Argentine pesos (ARS). Conversions to other currencies are approximate.',pt:'Preços em pesos argentinos (ARS). As conversões para outras moedas são apenas orientativas.',fr:'Prix indiqués en pesos argentins (ARS). Les conversions dans d’autres devises sont indicatives.',it:'Prezzi in pesos argentini (ARS). Le conversioni in altre valute sono indicative.'},
+ avisoMoneda:{es:'Precios expresados en pesos argentinos (ARS).',en:'Prices shown in Argentine pesos (ARS). Conversions to other currencies are approximate.',pt:'Preços em pesos argentinos (ARS). As conversões para outras moedas são apenas orientativas.',fr:'Prix indiqués en pesos argentins (ARS). Les conversions dans d’autres devises sont indicatives.',it:'Prezzi in pesos argentini (ARS). Le conversioni in altre valute sono indicative.'},
  buscarLabel:{es:'Buscar en el menú',en:'Search the menu',pt:'Buscar no menu',fr:'Rechercher dans le menu',it:'Cerca nel menu'},
  buscarPlaceholder:{es:'¿Qué estás buscando?',en:'What are you looking for?',pt:'O que você está procurando?',fr:'Que recherchez-vous ?',it:'Cosa stai cercando?'},
  buscarLimpiar:{es:'Limpiar búsqueda',en:'Clear search',pt:'Limpar busca',fr:'Effacer la recherche',it:'Cancella ricerca'},
  buscarSinResultados:{es:'Sin resultados para tu búsqueda. Probá con otra palabra.',en:'No results for your search. Try a different word.',pt:'Nenhum resultado para sua busca. Tente outra palavra.',fr:'Aucun résultat pour votre recherche. Essayez un autre mot.',it:'Nessun risultato per la tua ricerca. Prova con un’altra parola.'},
  buscarResultados:{es:'resultados encontrados',en:'results found',pt:'resultados encontrados',fr:'résultats trouvés',it:'risultati trovati'},
+ buscarResultado:{es:'resultado encontrado',en:'result found',pt:'resultado encontrado',fr:'résultat trouvé',it:'risultato trovato'},
  volverCategorias:{es:'Categorías',en:'Categories',pt:'Categorias',fr:'Catégories',it:'Categorie'},
  agotadoHoy:{es:'Agotado por hoy',en:'Sold out today',pt:'Esgotado por hoje',fr:'Épuisé pour aujourd’hui',it:'Esaurito per oggi'},
  noDisponible:{es:'No disponible temporalmente',en:'Temporarily unavailable',pt:'Temporariamente indisponível',fr:'Temporairement indisponible',it:'Temporaneamente non disponibile'},
  ultimasPorciones:{es:'Últimas porciones',en:'Last portions',pt:'Últimas porções',fr:'Dernières portions',it:'Ultime porzioni'},
 };
 const IDIOMA_LABEL = {es:'Español',en:'English',pt:'Português',fr:'Français',it:'Italiano'};
-const CHIPS = [
- {m:'dulce', t:{es:'Algo dulce',en:'Something sweet',pt:'Algo doce',fr:'Quelque chose de sucré',it:'Qualcosa di dolce'}},
- {m:'fresco', t:{es:'Algo fresco',en:'Something fresh',pt:'Algo fresco',fr:'Quelque chose de frais',it:'Qualcosa di fresco'}},
- {m:'compartir', t:{es:'Para compartir',en:'To share',pt:'Para compartilhar',fr:'À partager',it:'Da condividere'}},
- {m:'calentito', t:{es:'Algo calentito',en:'Something warm',pt:'Algo quentinho',fr:'Quelque chose de chaud',it:'Qualcosa di caldo'}},
- {m:'llevar', t:{es:'Para llevar',en:'To go',pt:'Para levar',fr:'À emporter',it:'Da asporto'}},
-];
 const BADGES = {
  fav:{c:'fav', t:{es:'Favorito de la casa',en:'House favourite',pt:'Favorito da casa',fr:'Favori de la maison',it:'Preferito della casa'}},
  reco:{c:'reco', t:{es:'Recomendado',en:'Recommended',pt:'Recomendado',fr:'Recommandé',it:'Consigliato'}},
@@ -124,7 +117,7 @@ const ALERG_TXT = {
  huev:{es:'Huevo',en:'Egg',pt:'Ovo',fr:'Œuf',it:'Uovo'},
  soja:{es:'Soja',en:'Soy',pt:'Soja',fr:'Soja',it:'Soia'},
  mani:{es:'Maní',en:'Peanuts',pt:'Amendoim',fr:'Arachides',it:'Arachidi'},
- fsec:{es:'Frutos secos',en:'Tree nuts',pt:'Frutos secos',fr:'Fruits à coque',it:'Frutta a guscio'},
+ fsec:{es:'Frutos secos',en:'Tree nuts',pt:'Castanhas e nozes',fr:'Fruits à coque',it:'Frutta a guscio'},
  ses:{es:'Sésamo',en:'Sesame',pt:'Gergelim',fr:'Sésame',it:'Sesamo'},
  pesc:{es:'Pescado',en:'Fish',pt:'Peixe',fr:'Poisson',it:'Pesce'},
  mar:{es:'Mariscos',en:'Shellfish',pt:'Frutos do mar',fr:'Fruits de mer',it:'Frutti di mare'},
@@ -132,6 +125,7 @@ const ALERG_TXT = {
  caf:{es:'Cafeína',en:'Caffeine',pt:'Cafeína',fr:'Caféine',it:'Caffeina'},
 };
 const ALERG_CONTIENE = {es:'Contiene',en:'Contains',pt:'Contém',fr:'Contient',it:'Contiene'};
+const ALERG_PUEDE = {es:'Puede contener',en:'May contain',pt:'Pode conter',fr:'Peut contenir',it:'Può contenere'};
 const CAT_NOTAS = {
  BYJ:{es:'Vaso o jarra',en:'By the glass or by the jug',pt:'Copo ou jarra',fr:'Verre ou pichet',it:'Bicchiere o caraffa'},
  STC:{es:'Producto tercerizado',en:'Outsourced product',pt:'Produto terceirizado',fr:'Produit d’un tiers',it:'Prodotto di terzi'},
@@ -166,16 +160,17 @@ const BANDERAS = {
  it:`<svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true" focusable="false"><clipPath id="cIT"><circle cx="10" cy="10" r="9.5"/></clipPath><g clip-path="url(#cIT)"><rect width="6.7" height="20" fill="#009246"/><rect x="6.7" width="6.6" height="20" fill="#FFFFFF"/><rect x="13.3" width="6.7" height="20" fill="#CE2B37"/></g><circle cx="10" cy="10" r="9.2" fill="none" stroke="currentColor" stroke-width="1" opacity=".4"/></svg>`,
 };
 
-let lang='es', moodActivo=null, sheetProdId=null, terminoBusqueda='';
+let lang='es', sheetProdId=null, terminoBusqueda='';
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
-/* precio en pesos siempre; USD como referencia siempre que este cargado
-   (lo pidio el dueño para cualquier idioma); EUR ademas solo para FR/IT,
-   los idiomas de zona euro. Los dos equivalentes son fijos del ultimo
-   build (tasa manual del Excel), no una cotizacion en vivo -- ver README. */
+/* precio en pesos siempre. En español va solo en pesos (2026-12-16, a
+   pedido de Ignacio); en los demás idiomas se suma USD, más EUR en FR/IT
+   y reales en PT. Son equivalentes fijos del último build (tasa manual del
+   Excel), no una cotización en vivo -- ver README. */
 function extrasPrecio(o){
   let extra = [];
+  if(lang==='es') return extra;
   if(o.usd) extra.push(esc(o.usd));
   if(o.eur && (lang==='fr' || lang==='it')) extra.push(esc(o.eur));
   if(o.brl && lang==='pt') extra.push(esc(o.brl));
@@ -185,17 +180,28 @@ function extrasPrecio(o){
    cargados los dos -- en vez de un único string "Chico $ X · Grande $ Y",
    se muestran como dos líneas separadas (.precio-nivel, ver menu.css),
    a pedido de Ignacio. Sin niveles, sigue el string de siempre. */
+const NIVEL_TXT = {
+ Chico:{es:'Chico',en:'Small',pt:'Pequeno',fr:'Petit',it:'Piccolo'},
+ Grande:{es:'Grande',en:'Large',pt:'Grande',fr:'Grand',it:'Grande'},
+ Vaso:{es:'Vaso',en:'Glass',pt:'Copo',fr:'Verre',it:'Bicchiere'},
+ Jarra:{es:'Jarra',en:'Jug',pt:'Jarra',fr:'Pichet',it:'Caraffa'},
+};
+/* cada conversión va entera en su línea: "(≈ USD 4)" no se corta al medio */
+function textoConversiones(extra){
+  return extra.map((x,i)=>`<span class="nb">${i?'':'('}${x}${i===extra.length-1?')':' ·'}</span>`).join(' ');
+}
 function textoPrecio(entry){
   if(!entry) return '';
   if(entry.niveles){
     return entry.niveles.map(n=>{
       const extra = extrasPrecio(n);
-      const base = `${esc(n.etiqueta)} ${esc(n.ars)}`;
-      return `<span class="precio-nivel">${extra.length ? `${base} <small>(${extra.join(' · ')})</small>` : base}</span>`;
+      const etiqueta = NIVEL_TXT[n.etiqueta] ? NIVEL_TXT[n.etiqueta][lang] : n.etiqueta;
+      const base = `${esc(etiqueta)} ${esc(n.ars)}`;
+      return `<span class="precio-nivel">${extra.length ? `${base} <small>${textoConversiones(extra)}</small>` : base}</span>`;
     }).join('');
   }
   const extra = extrasPrecio(entry);
-  return extra.length ? `${esc(entry.ars)} <small>(${extra.join(' · ')})</small>` : esc(entry.ars);
+  return extra.length ? `${esc(entry.ars)} <small>${textoConversiones(extra)}</small>` : esc(entry.ars);
 }
 
 /* ---------- estado abierto/cerrado (America/Argentina/Mendoza) ---------- */
@@ -266,6 +272,9 @@ function abrirDetalle(id){
     if(contiene.length){
       html += `<span class="alerg-tag advertencia">${esc(ALERG_CONTIENE[lang])}: ${contiene.map(k=>esc(ALERG_TXT[k][lang])).join(', ')}</span>`;
     }
+    if(p.trazas && p.trazas.length){
+      html += `<span class="alerg-tag advertencia">${esc(ALERG_PUEDE[lang])}: ${p.trazas.map(k=>esc(ALERG_TXT[k][lang])).join(', ')}</span>`;
+    }
     alergenos.innerHTML = html;
     alergenos.hidden = !html;
   } else {
@@ -290,18 +299,6 @@ function abrirDetalle(id){
     foto.classList.add(`grad-${Math.abs(hashId(p.id))%3}`);
     $('sheetInicial').hidden = false;
     $('sheetInicial').textContent=p.n[lang].charAt(0);
-  }
-  /* si está agotado o no disponible, no tiene sentido ofrecer pedirlo por
-     WhatsApp -- el badge ya explica por qué. "Últimas porciones" sigue
-     disponible, así que ahí el botón se mantiene. */
-  const noPedible = p.disp==='agotado' || p.disp==='no_disp';
-  if(WSP_NUMBER && !noPedible){
-    const msg = encodeURIComponent(UI.pedirMensaje[lang]+p.n[lang]);
-    $('sheetPedir').href = `https://wa.me/${WSP_NUMBER}?text=${msg}`;
-    $('sheetPedirTxt').textContent = UI.wsp[lang];
-    $('sheetPedir').hidden = false;
-  } else {
-    $('sheetPedir').hidden = true;
   }
   $('sheetCerrar').setAttribute('aria-label', UI.cerrarSheet[lang]);
 
@@ -567,9 +564,114 @@ function initCarrusel(){
   car.addEventListener('pointerup', terminarArrastre);
   car.addEventListener('pointercancel', terminarArrastre);
   car.addEventListener('pointerleave', terminarArrastre);
+  iniciarAvanceAutomatico(car);
+}
+
+/* ---------- avance automático de los destacados (2026-10-31) ----------
+   Los destacados estaban quietos y nadie veía que había más tarjetas. Ahora avanzan
+   solas cada ~4,5 s (una tarjeta), con estas reglas:
+   - solo mientras el carrusel se ve en pantalla y la pestaña está abierta;
+   - se frena con el dedo/mouse encima, con el foco adentro y unos segundos después
+     de cualquier gesto o clic en las flechas;
+   - no se mueve con "Reducir movimiento" (control de la página o preferencia del sistema);
+   - el botón "Pausar" lo detiene del todo (WCAG 2.2.2) y recuerda la elección. */
+const AUTO_PASO_MS=4500, AUTO_ESPERA_TRAS_GESTO_MS=9000;
+let autoPausadoPorUsuario=false, autoEncima=false, autoVisible=false, autoUltimoGesto=0;
+try{ autoPausadoPorUsuario = localStorage.getItem('ameli_car_pausa')==='1'; }catch(e){}
+function movimientoReducido(){
+  return window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    || document.documentElement.getAttribute('data-movimiento')==='reducido';
+}
+function textoBotonAuto(){
+  const b=$('carAuto'); if(!b) return;
+  b.textContent = autoPausadoPorUsuario ? UI.carReanudar[lang] : UI.carPausar[lang];
+  b.setAttribute('aria-pressed', autoPausadoPorUsuario ? 'true' : 'false');
+  b.setAttribute('aria-label', UI.carAutoLabel[lang]);
+}
+function iniciarAvanceAutomatico(car){
+  if(car.dataset.autoInit) return;
+  car.dataset.autoInit='1';
+  const marcarGesto=()=>{ autoUltimoGesto=Date.now(); };
+  ['touchstart','pointerdown','wheel','keydown'].forEach(ev=>car.addEventListener(ev, marcarGesto, {passive:true}));
+  $('carPrev').addEventListener('click', marcarGesto);
+  $('carNext').addEventListener('click', marcarGesto);
+  /* "encima" solo vale para un mouse real: en el celular el navegador simula mouseenter al tocar
+     y nunca manda mouseleave, y el avance quedaba frenado para siempre. El foco solo cuenta si es
+     de teclado (:focus-visible), por la misma razón. */
+  car.addEventListener('pointerenter', e=>{ if(e.pointerType==='mouse') autoEncima=true; });
+  car.addEventListener('pointerleave', e=>{ if(e.pointerType==='mouse') autoEncima=false; });
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(es=>{ autoVisible=es[0].isIntersecting; }, {threshold:.6}).observe(car);
+  }
+  const boton=$('carAuto');
+  if(boton) boton.addEventListener('click', ()=>{
+    autoPausadoPorUsuario=!autoPausadoPorUsuario;
+    try{ localStorage.setItem('ameli_car_pausa', autoPausadoPorUsuario?'1':'0'); }catch(e){}
+    textoBotonAuto();
+  });
+  textoBotonAuto();
+  setInterval(()=>{
+    let foco=false; try{ foco = car.contains(document.activeElement) && document.activeElement.matches(':focus-visible'); }catch(e){}
+    if(autoPausadoPorUsuario || autoEncima || foco || !autoVisible || document.hidden || movimientoReducido()) return;
+    if(Date.now()-autoUltimoGesto < AUTO_ESPERA_TRAS_GESTO_MS) return;
+    if(car.scrollWidth <= car.clientWidth + 1 || !carruselCards.length) return;
+    const alFinal = car.scrollLeft + car.clientWidth >= car.scrollWidth - 2;
+    if(alFinal){ moverCarrusel(car, 0); return; }
+    const centro=car.scrollLeft+car.clientWidth/2;
+    let idx=0, mejor=Infinity;
+    carruselCards.forEach((c,i)=>{ const d=Math.abs((c.offsetLeft+c.clientWidth/2)-centro); if(d<mejor){mejor=d;idx=i;} });
+    const sig=carruselCards[Math.min(idx+1, carruselCards.length-1)];
+    moverCarrusel(car, Math.max(0, sig.offsetLeft - (carruselCards[0].offsetLeft)));
+  }, AUTO_PASO_MS);
+}
+/* Desplazamiento suave; si el navegador (algunos celulares con scroll-snap) no lo ejecuta, se salta directo. */
+function moverCarrusel(car, izq){
+  const antes=car.scrollLeft;
+  car.scrollTo({left:izq, behavior:'smooth'});
+  setTimeout(()=>{ if(Math.abs(car.scrollLeft-antes)<2 && Math.abs(izq-antes)>=2) car.scrollLeft=izq; }, 900);
 }
 
 /* ---------- render principal ---------- */
+/* Orden en que se MUESTRA el menú (2026-12-16): primero la comida, después las
+   bebidas, juntando categorías chicas. Es solo presentación: los productos siguen
+   con su categoría de la planilla. Cada grupo toma primero sus "ids" y después
+   lo que quede de sus "cats"; una categoría no listada acá se muestra al final. */
+const SALADO = {es:'Salado',en:'Savoury',pt:'Salgado',fr:'Salé',it:'Salato'};
+const DULCE = {es:'Dulce',en:'Sweet',pt:'Doce',fr:'Sucré',it:'Dolce'};
+const SECCIONES = [
+ {id:'DYM', grupos:[{cats:['DYM']}]},
+ {id:'ACOMP', nom:{es:'Para acompañar',en:'On the side',pt:'Para acompanhar',fr:'Pour accompagner',it:'Per accompagnare'},
+  grupos:[{ids:['DEL004','DEL006','DEL003'], cats:['DEL']}]},
+ {id:'BRUNCH', nom:{es:'Brunch',en:'Brunch',pt:'Brunch',fr:'Brunch',it:'Brunch'},
+  grupos:[{ancla:'SAT', nom:SALADO, ids:['DEL001'], cats:['SAT']}, {ancla:'DULCE', nom:DULCE, ids:['DEL010','DEL002']}]},
+ {id:'TYT', grupos:[{cats:['TYT']}]},
+ {id:'TE', nom:{es:'Té',en:'Tea',pt:'Chá',fr:'Thé',it:'Tè'},
+  grupos:[{cats:['BLE']}, {cats:['TEH']}, {cats:['TIS']}]},
+ {id:'CAFE', nom:{es:'Café',en:'Coffee',pt:'Café',fr:'Café',it:'Caffè'},
+  grupos:[{cats:['CCL'], orden:['CCL001','CCL002','CCL004','CCL003','CCL006','CCL005','CCL007']}, {cats:['ESP']}]},
+ {id:'FRIOS', nom:{es:'Bebidas frías',en:'Cold drinks',pt:'Bebidas geladas',fr:'Boissons fraîches',it:'Bibite fresche'},
+  grupos:[{cats:['CFR']}, {cats:['BYJ']}]},
+ {id:'STC', grupos:[{cats:['STC']}]},
+];
+function armarSecciones(){
+  const usados=new Set();
+  const tomar=lista=>{ lista.forEach(p=>usados.add(p.id)); return lista; };
+  /* primero los "ids" de todos los grupos, para que ninguna "cats" se los lleve */
+  const porId=new Map();
+  SECCIONES.forEach(s=>s.grupos.forEach(g=>porId.set(g, tomar((g.ids||[]).map(id=>PRODS.find(p=>p.id===id)).filter(Boolean)))));
+  const extra=CATS.filter(c=>!SECCIONES.some(s=>s.grupos.some(g=>(g.cats||[]).includes(c.cod))))
+    .map(c=>({id:c.cod, grupos:[{cats:[c.cod]}]}));
+  return SECCIONES.concat(extra).map(s=>{
+    const grupos=s.grupos.map(g=>{
+      const items=(porId.get(g)||[]).concat(tomar(PRODS.filter(p=>!usados.has(p.id) && (g.cats||[]).includes(p.cat))));
+      if(g.orden){ const pos=p=>{ const i=g.orden.indexOf(p.id); return i<0?g.orden.length:i; }; items.sort((a,b)=>pos(a)-pos(b)); }
+      const cat=CATS.find(c=>c.cod===(g.cats||[])[0]);
+      return {g, items, cat, ancla:g.ancla||(cat&&cat.cod), nom:g.nom||(cat&&cat.nom)};
+    }).filter(x=>x.items.length);
+    const nom=s.nom||(grupos[0]&&grupos[0].cat&&grupos[0].cat.nom);
+    return {id:s.id, nom, grupos};
+  }).filter(s=>s.grupos.length);
+}
 function render(){
   document.documentElement.lang=lang;
   document.title=UI.title[lang];
@@ -577,16 +679,14 @@ function render(){
   $('heroLugar').textContent=UI.lugar[lang];
   $('heroSaludo').textContent=saludoHorario();
   $('heroPregunta').textContent=UI.antojoHoy[lang];
-  $('momTitle').innerHTML=UI.momTitle[lang];
-  $('momHint').textContent=UI.momHint[lang];
-  $('limpiar').textContent=UI.limpiar[lang];
   $('destEyebrow').textContent=UI.destEyebrow[lang];
   $('destTitle').textContent=UI.destTitle[lang];
   $('footGrx').textContent=UI.grx[lang];
-  if($('barraPedido')) $('barraPedido').textContent=UI.barraPedido[lang];
   $('skipLink').textContent=UI.saltar[lang];
   $('footDatos').innerHTML=UI.datos[lang];
   $('homeLink').textContent=UI.inicio[lang];
+  document.querySelector('.marca-top a').setAttribute('aria-label', {es:'Ir al inicio de Amelí',en:'Go to Amelí home page',pt:'Ir para a página inicial da Amelí',fr:'Aller à l’accueil d’Amelí',it:'Vai alla home di Amelí'}[lang]);
+  $('navcat').setAttribute('aria-label', {es:'Categorías',en:'Categories',pt:'Categorias',fr:'Catégories',it:'Categorie'}[lang]);
   $('a11yBtn').setAttribute('aria-label', UI.a11yBtn[lang]);
   $('a11yTitle').textContent=UI.a11yTitle[lang];
   $('a11yTextoLabel').textContent=UI.a11yTexto[lang];
@@ -616,21 +716,11 @@ function render(){
   $('avisoMoneda').textContent=UI.avisoMoneda[lang];
   $('buscarInput').placeholder=UI.buscarPlaceholder[lang];
   $('buscarLabel').textContent=UI.buscarLabel[lang];
+  $('pistaDetalle').textContent=UI.pistaDetalle[lang];
+  textoBotonAuto();
   $('buscarLimpiar').setAttribute('aria-label', UI.buscarLimpiar[lang]);
-  /* chips */
-  /* aria-pressed sincronizado con .activo en el mismo template string --
-     como los chips se regeneran enteros en cada render() (cambio de
-     idioma, click de chip, limpiar), y esas tres acciones ya llaman a
-     render() después de actualizar moodActivo, el valor siempre queda
-     al día sin lógica aparte que pueda desincronizarse. */
-  $('chips').innerHTML=CHIPS.map(ch=>`<button class="chip ${moodActivo===ch.m?'activo':''}" data-mood="${ch.m}" aria-pressed="${moodActivo===ch.m}">${ch.t[lang]}</button>`).join('');
-  document.querySelectorAll('.chip').forEach(ch=>ch.addEventListener('click',()=>{
-    moodActivo = moodActivo===ch.dataset.mood ? null : ch.dataset.mood;
-    render(); aplicarFiltro();
-    if(moodActivo) $('menu').scrollIntoView({behavior:'smooth',block:'start'});
-  }));
-  $('limpiar').onclick=()=>{moodActivo=null;render();aplicarFiltro();};
-  $('navcat').innerHTML=CATS.map(c=>`<a href="#${esc(c.cod)}">${esc(c.nom[lang])}</a>`).join('');
+  const secciones=armarSecciones();
+  $('navcat').innerHTML=secciones.map(s=>`<a href="#${esc(s.id)}">${esc(s.nom[lang])}</a>`).join('');
   /* carrusel destacados -- 4 tarjetas, no 7 (ver dirección de
      simplificación editorial): los primeros 4 en el orden actual de
      "destacado" en el Excel, sin reordenar ni inventar cuáles son. El
@@ -641,17 +731,17 @@ function render(){
      La tarjeta muestra categoría + nombre + precio, no la descripción
      truncada con puntos suspensivos -- la descripción completa vive en
      la ficha (abrirDetalle), a un toque de distancia. */
-  const MAX_DESTACADOS_CARRUSEL = 4;
+  const MAX_DESTACADOS_CARRUSEL = 6;
   $('carrusel').innerHTML=PRODS.filter(p=>p.dest).slice(0, MAX_DESTACADOS_CARRUSEL).map((p,i)=>{
-    const cat=CATS.find(c=>c.cod===p.cat);
+    const sec=secciones.find(x=>x.grupos.some(g=>g.items.includes(p)));
     const bd=p.b.map(k=>`<span class="badge ${BADGES[k].c}">${BADGES[k].t[lang]}</span>`).join('') + dispBadge(p);
     const precio=PRECIOS[p.id]?`<span class="precio">${textoPrecio(PRECIOS[p.id])}</span>`:'';
     const fotoContenido = p.img
       ? `<img src="${esc(p.img)}" alt="${esc(altProducto(p))}" loading="lazy">`
       : `<span class="inicial">${esc(p.n[lang].charAt(0))}</span>`;
     return `<article class="dcard" data-id="${esc(p.id)}" role="button" tabindex="0" aria-label="${esc(UI.verDetalle[lang])} ${esc(p.n[lang])}">
-      <div class="foto ${p.img?'':`grad-${i%3}`}">${fotoContenido}</div>
-      <div class="cuerpo">${bd}${cat?`<p class="dcard-cat">${esc(cat.nom[lang])}</p>`:''}<h3>${esc(p.n[lang])}</h3>${precio}</div></article>`;
+      <div class="foto ${p.img?'':`grad-${i%3}`}">${fotoContenido}<span class="mas" aria-hidden="true"><b>+</b> ${esc(UI.verMas[lang])}</span></div>
+      <div class="cuerpo">${bd}${sec?`<p class="dcard-cat">${esc(sec.nom[lang])}</p>`:''}<h3>${esc(p.n[lang])}</h3>${precio}</div></article>`;
   }).join('');
   document.querySelectorAll('.dcard').forEach(card=>{
     card.addEventListener('click', ()=>abrirDetalle(card.dataset.id));
@@ -659,19 +749,25 @@ function render(){
   });
   initCarrusel();
   /* secciones */
-  $('menu').innerHTML=CATS.map(cat=>{
-    const items=PRODS.filter(p=>p.cat===cat.cod);
-    if(!items.length) return '';
-    const nota=CAT_NOTAS[cat.cod]?`<p class="desc-cat">${esc(CAT_NOTAS[cat.cod][lang])}</p>`:'';
-    /* el primer producto marcado "Destacado" de la categoría se muestra
+  $('menu').innerHTML=secciones.map(sec=>{
+    const todos=sec.grupos.flatMap(x=>x.items);
+    /* el primer producto marcado "Destacado" de la sección se muestra
        como panel grande (foto + descripción); el resto va en la grilla
-       compacta de 2 columnas, sin descripción (se ve al abrir la ficha) */
-    const destacado=items.find(p=>p.dest);
-    const resto=destacado?items.filter(p=>p!==destacado):items;
-    const panel=destacado?renderDestacadoCategoria(destacado, cat):'';
-    const cards=resto.map((p,i)=>renderCardCompacta(p, cat, i)).join('');
-    return `<section class="cat" id="${esc(cat.cod)}"><header><h2>${esc(cat.nom[lang])}</h2>${nota}</header>
-      ${panel}<div class="lista">${cards}</div><p class="vacio">${UI.vacio[lang]}</p></section>`;
+       compacta de 2 columnas, sin descripción (se ve al abrir la ficha); lleva un "+ Ver más" que invita a abrirla */
+    /* con subtítulos no hay panel grande: sacaría un producto de su grupo */
+    const destacado=sec.grupos.length>1?null:todos.find(p=>p.dest);
+    const nombreBusqueda=(p)=>{ const c=CATS.find(k=>k.cod===p.cat); return {nom:{[lang]:`${sec.nom[lang]} ${c?c.nom[lang]:''}`}}; };
+    const panel=destacado?renderDestacadoCategoria(destacado, nombreBusqueda(destacado)):'';
+    const varios=sec.grupos.length>1;
+    const grupos=sec.grupos.map(x=>{
+      const nota=x.cat&&CAT_NOTAS[x.cat.cod]?`<p class="desc-cat">${esc(CAT_NOTAS[x.cat.cod][lang])}</p>`:'';
+      const cards=x.items.filter(p=>p!==destacado).map((p,i)=>renderCardCompacta(p, nombreBusqueda(p), i)).join('');
+      const sub=varios?`<h3 class="sub-cat">${esc(x.nom[lang])}</h3>`:'';
+      const ancla=x.ancla&&x.ancla!==sec.id?` id="${esc(x.ancla)}"`:'';
+      return `<div class="grupo"${ancla}>${sub}${nota}<div class="lista">${cards}</div></div>`;
+    }).join('');
+    return `<section class="cat" id="${esc(sec.id)}"><header><h2>${esc(sec.nom[lang])}</h2></header>
+      ${panel}${grupos}<p class="vacio">${UI.vacio[lang]}</p></section>`;
   }).join('');
   document.querySelectorAll('main .prod').forEach(card=>{
     card.addEventListener('click', ()=>abrirDetalle(card.dataset.id));
@@ -694,7 +790,7 @@ function fotoOInicial(p){
 function renderDestacadoCategoria(p, cat){
   const bd=p.b.map(k=>`<span class="badge ${BADGES[k].c}">${BADGES[k].t[lang]}</span>`).join('') + dispBadge(p);
   const precio=PRECIOS[p.id]?`<span class="precio">${textoPrecio(PRECIOS[p.id])}</span>`:'';
-  return `<article class="prod destacado-cat" data-moods="${esc(p.m.join(','))}" data-haystack="${esc(haystackProducto(p, cat))}" data-id="${esc(p.id)}" role="button" tabindex="0" aria-label="${esc(UI.verDetalle[lang])} ${esc(p.n[lang])}${p.disp?', '+esc(dispTexto(p)):''}">
+  return `<article class="prod destacado-cat" data-haystack="${esc(haystackProducto(p, cat))}" data-id="${esc(p.id)}" role="button" tabindex="0" aria-label="${esc(UI.verDetalle[lang])} ${esc(p.n[lang])}${p.disp?', '+esc(dispTexto(p)):''}">
     <div class="prod-inner">
       <div class="foto ${p.img?'':`grad-${Math.abs(hashId(p.id))%3}`}">${fotoOInicial(p)}</div>
       <div class="cont"><p class="eyebrow-cat">${esc(UI.productoDestacado[lang])}</p><h3>${esc(p.n[lang])}</h3><p class="desc">${esc(p.d[lang])}</p><div class="fila">${precio}${bd}</div></div>
@@ -703,9 +799,9 @@ function renderDestacadoCategoria(p, cat){
 function renderCardCompacta(p, cat, i){
   const bd=p.b.map(k=>`<span class="badge ${BADGES[k].c}">${BADGES[k].t[lang]}</span>`).join('') + dispBadge(p);
   const precio=PRECIOS[p.id]?`<span class="precio">${textoPrecio(PRECIOS[p.id])}</span>`:'';
-  return `<article class="prod compacta stagger-${Math.min(i,9)}" data-moods="${esc(p.m.join(','))}" data-haystack="${esc(haystackProducto(p, cat))}" data-id="${esc(p.id)}" role="button" tabindex="0" aria-label="${esc(UI.verDetalle[lang])} ${esc(p.n[lang])}${p.disp?', '+esc(dispTexto(p)):''}">
+  return `<article class="prod compacta stagger-${Math.min(i,9)}" data-haystack="${esc(haystackProducto(p, cat))}" data-id="${esc(p.id)}" role="button" tabindex="0" aria-label="${esc(UI.verDetalle[lang])} ${esc(p.n[lang])}${p.disp?', '+esc(dispTexto(p)):''}">
     <div class="prod-inner">
-      <div class="foto ${p.img?'':`grad-${i%3}`}">${fotoOInicial(p)}</div>
+      <div class="foto ${p.img?'':`grad-${i%3}`}">${fotoOInicial(p)}<span class="mas" aria-hidden="true"><b>+</b> ${esc(UI.verMas[lang])}</span></div>
       <div class="cont"><h3>${esc(p.n[lang])}</h3>${precio}${bd?`<div class="etiquetas">${bd}</div>`:''}</div>
     </div></article>`;
 }
@@ -741,10 +837,7 @@ function haystackProducto(p, cat){
 function aplicarFiltro(){
   const termino=normalizar(terminoBusqueda);
   document.querySelectorAll('.prod').forEach(p=>{
-    const moods=(p.dataset.moods||'').split(',');
-    const moodOk=!moodActivo || moods.includes(moodActivo);
-    const textoOk=!termino || (p.dataset.haystack||'').includes(termino);
-    const visible=moodOk && textoOk;
+    const visible=!termino || (p.dataset.haystack||'').includes(termino);
     p.classList.toggle('oculto', !visible);
     if(visible){
       p.removeAttribute('inert');
@@ -756,17 +849,17 @@ function aplicarFiltro(){
       p.setAttribute('tabindex','-1');
     }
   });
+  $('contenido-menu').classList.toggle('buscando', !!termino);
   document.querySelectorAll('section.cat').forEach(sec=>{
     sec.classList.toggle('sin-resultados', sec.querySelectorAll('.prod:not(.oculto)').length===0);
   });
-  $('limpiar').classList.toggle('visible', !!moodActivo);
   actualizarResultadosBusqueda();
 }
 function actualizarResultadosBusqueda(){
   const el=$('buscarResultados');
   if(!terminoBusqueda){ el.textContent=''; return; }
   const visibles=document.querySelectorAll('.prod:not(.oculto)').length;
-  el.textContent = visibles===0 ? UI.buscarSinResultados[lang] : `${visibles} ${UI.buscarResultados[lang]}`;
+  el.textContent = visibles===0 ? UI.buscarSinResultados[lang] : `${visibles} ${(visibles===1 ? UI.buscarResultado : UI.buscarResultados)[lang]}`;
 }
 let observer;
 function observarNav(){
