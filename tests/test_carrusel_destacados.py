@@ -186,16 +186,35 @@ class TestFichaDeDetalleFoco(unittest.TestCase):
         self.assertIn("cerrarDetalle()", match.group(1))
 
     def test_cerrar_devuelve_el_foco_al_elemento_previo(self):
-        match = re.search(r"function cerrarDetalle\(\)\{(.*?)\n\}", self.js, re.S)
+        match = re.search(r"function ocultarDetalle\(\)\{(.*?)\n\}", self.js, re.S)
         self.assertIsNotNone(match)
         cuerpo = match.group(1)
         self.assertIn("focoPrevio && focoPrevio.focus", cuerpo)
 
     def test_abrir_guarda_el_elemento_activo_como_foco_previo(self):
-        match = re.search(r"function abrirDetalle\(id\)\{(.*?)\n\}", self.js, re.S)
+        match = re.search(r"function abrirDetalle\(id, desdeHistorial\)\{(.*?)\n\}", self.js, re.S)
         self.assertIsNotNone(match)
         self.assertIn("focoPrevio = document.activeElement", match.group(1))
 
+
+class TestFichaConDireccionPropia(unittest.TestCase):
+    """El botón "atrás" del teléfono cierra la ficha en vez de sacar del menú (2026-12-28)."""
+
+    def setUp(self):
+        self.js = MENU_JS.read_text(encoding="utf-8")
+
+    def test_abrir_suma_una_entrada_al_historial(self):
+        self.assertIn("history.pushState({ficha:p.id}", self.js)
+
+    def test_atras_cierra_la_ficha_y_cerrar_no_deja_entradas_sueltas(self):
+        self.assertIn("window.addEventListener('popstate'", self.js)
+        self.assertIn("history.state && history.state.ficha){ history.back(); return; }", self.js)
+
+    def test_un_enlace_a_un_producto_abre_su_ficha(self):
+        self.assertIn("const fichaEnlazada=fichaEnDireccion();", self.js)
+
+    def test_cambiar_de_idioma_no_suma_entradas(self):
+        self.assertIn("abrirDetalle(sheetProdId, true)", self.js)
 
 if __name__ == "__main__":
     unittest.main()

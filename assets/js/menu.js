@@ -250,7 +250,12 @@ function pintarEstado(){
 
 /* ---------- bottom sheet de detalle ---------- */
 let focoPrevio=null;
-function abrirDetalle(id){
+/* Cada ficha tiene dirección propia (#producto=ID): el botón "atrás" del teléfono cierra la ficha
+   en vez de sacar del menú, y el enlace se puede compartir. */
+const PREFIJO_FICHA='#producto=';
+function fichaEnDireccion(){ return location.hash.startsWith(PREFIJO_FICHA) ? location.hash.slice(PREFIJO_FICHA.length) : null; }
+const direccionSinFicha=()=>location.pathname+location.search;
+function abrirDetalle(id, desdeHistorial){
   const p = PRODS.find(x=>x.id===id);
   if(!p) return;
   sheetProdId=id;
@@ -307,14 +312,25 @@ function abrirDetalle(id){
   document.body.classList.add('sheet-abierto');
   $('sheet').focus();
   document.addEventListener('keydown', onSheetKeydown);
+  if(!desdeHistorial) history.pushState({ficha:p.id}, '', PREFIJO_FICHA+p.id);
 }
 function hashId(id){ let h=0; for(const c of id) h=(h*31+c.charCodeAt(0))|0; return h; }
 function cerrarDetalle(){
+  if(history.state && history.state.ficha){ history.back(); return; }
+  if(fichaEnDireccion()) history.replaceState(null, '', direccionSinFicha());
+  ocultarDetalle();
+}
+window.addEventListener('popstate', ()=>{
+  const id=fichaEnDireccion();
+  if(id) abrirDetalle(id, true);
+  else if(!$('sheet').hidden) ocultarDetalle();
+});
+function ocultarDetalle(){
   $('sheetBackdrop').classList.remove('abierto');
   $('sheet').classList.remove('abierto');
   document.body.classList.remove('sheet-abierto');
   document.removeEventListener('keydown', onSheetKeydown);
-  setTimeout(()=>{ $('sheetBackdrop').hidden=true; $('sheet').hidden=true; },320);
+  setTimeout(()=>{ if(sheetProdId===null){ $('sheetBackdrop').hidden=true; $('sheet').hidden=true; } },320);
   if(focoPrevio && focoPrevio.focus) focoPrevio.focus();
   sheetProdId=null;
 }
@@ -706,7 +722,7 @@ function render(){
   $('langsMenu').innerHTML=LANGS.map(l=>`<li><button type="button" data-l="${l}" aria-current="${l===lang}">${esc(IDIOMA_LABEL[l])}</button></li>`).join('');
   $('langsMenu').querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{
     lang=b.dataset.l; cerrarLangs(); render(); aplicarFiltro();
-    if(sheetProdId) abrirDetalle(sheetProdId);  /* si hay un panel de detalle abierto, refrescarlo tambien */
+    if(sheetProdId) abrirDetalle(sheetProdId, true);  /* si hay un panel de detalle abierto, refrescarlo tambien */
   }));
   /* aviso de alergias, moneda y buscador */
   /* innerHTML, no textContent: la traducción trae un <a> real hacia
@@ -889,3 +905,6 @@ function observarCategorias(){
 window.addEventListener('scroll', ()=>{ $('navcat').classList.toggle('scrolled', window.scrollY>4); }, {passive:true});
 
 render(); aplicarFiltro();
+/* Enlace directo a un producto: se abre la ficha y "atrás" vuelve al menú. */
+const fichaEnlazada=fichaEnDireccion();
+if(fichaEnlazada){ history.replaceState(null, '', direccionSinFicha()); abrirDetalle(fichaEnlazada); }
