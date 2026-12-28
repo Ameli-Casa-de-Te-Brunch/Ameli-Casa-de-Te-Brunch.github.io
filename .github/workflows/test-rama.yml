@@ -82,8 +82,9 @@ jobs:
       # Cubre disponibilidad estricta con datos controlados (CSVs fijos
       # en el propio código de test, sin red, sin URL real) -- ver
       # tests/test_aplicar_disponibilidad.py.
+      # -b: la salida de una prueba se ve solo si falla (ver deploy.yml).
       - name: Ejecutar pruebas automáticas
-        run: python -m unittest discover -s tests -v
+        run: python -m unittest discover -s tests -v -b
       # PROPUESTO -- ver informe de unificación: la web institucional
       # (web/) tiene su propia suite, independiente de la del menú de
       # arriba. Sin este paso, un cambio que rompa web/build_site.py
