@@ -1,0 +1,25 @@
+/* Colores, formas y movimiento que comparten la web y el menú. Se cambian acá y en ningún otro lado. */
+:root{
+  --verde:#536039;
+  --verde-osc:#3E4736;
+  --crema:#F2EAE1;
+  --blanco:#FFFDF7;
+  --salvia:#C7D6A6;
+  --verde-linea:#6B7A57;
+  --tinta:#000000;
+  --texto-sec:#5e5849;
+  --linea:rgba(83,96,57,.22);
+  --linea-suave:rgba(83,96,57,.12);
+  --radius-sm:14px;
+  --radius-md:20px;
+  --radius-pill:999px;
+  --ease-out:cubic-bezier(.23,1,.32,1);
+  --afs:1;
+}
+
+/* Identidad 2026. En alto contraste se conservan los colores base. */
+html[data-estilo="capitulos"]:not([data-contraste="alto"]){
+  --crema:#F1E6D0;
+  --verde-osc:#1E2A1B;
+  --texto-sec:#4d4a3a;
+}

@@ -223,11 +223,14 @@ build/   extract.py       xlsx -> data/menu.json (filtrado) + datos completos en
          render.py        menu.json + template -> dist/index.html (copia assets/ también)
          config_local.py  resuelve dónde está el Excel en esta máquina
 templates/menu.template.html              ← el HTML, separado de los datos
-assets/fonts/                             ← Cormorant Garamond + Karla, self-hosteadas
+comun/                                    ← lo que comparten la web y el menú: colores (css/tokens.css),
+                                             fuentes, sellos, papel, agenda.js y tema.js
+herramientas/revisar_pantallas.py         ← abre dist/ en Chrome o Edge y avisa si algo se rompe
+comun/fonts/                              ← Cormorant Garamond + Karla, self-hosteadas
 assets/css/menu.css                       ← todo el CSS, external (no inline)
 assets/js/menu.js                         ← toda la lógica de la página, external (no inline)
-assets/img/                               ← favicon, apple-touch-icon, imagen de vista previa
-                                             (og:image) — generados del logo, no son fotos de
+assets/img/                               ← fotos del menú e imagen de vista previa
+                                             (og:image); los favicon están en comun/img/. No son fotos de
                                              producto. Se regeneran a mano si el logo cambia
                                              (no forman parte del build automático).
 dist/                                     ← generado, NO versionado en git
@@ -285,7 +288,7 @@ cosmético.)
   ahora"). Obligaba a un endpoint público sin autenticación y a mantener
   claves — y como el voto es manipulable desde el navegador, tampoco iba a
   servir como dato real para decidir la carta.
-- **Fuentes self-hosteadas, no Google Fonts.** `assets/fonts/` tiene los
+- **Fuentes self-hosteadas, no Google Fonts.** `comun/fonts/` tiene los
   tres tipos de letra (`Cormorant Garamond`, `Karla`, `Montserrat`) en
   `.woff2`, subset `latin` (cubre todos los acentos de ES/EN/PT/FR/IT).
   Antes, cada visitante le mandaba su IP a Google solo por cargar la

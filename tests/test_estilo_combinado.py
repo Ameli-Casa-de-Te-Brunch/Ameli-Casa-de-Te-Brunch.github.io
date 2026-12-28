@@ -31,11 +31,19 @@ class TestAtributoYPiezasDecorativas(unittest.TestCase):
             self.assertNotIn('class="cinta"', tpl, nombre)  # la cinta se sacó (2026-10-31)
             for m in re.findall(r'<p class="sticker[^"]*"([^>]*)>', tpl):
                 self.assertIn('aria-hidden="true"', m, nombre)
-            self.assertGreaterEqual(tpl.count('class="sticker '), 1, nombre)
+        self.assertGreaterEqual(TPL_MENU.count('class="sticker '), 1)
+
+    def test_los_sellos_son_decorativos(self):
+        """Identidad 2026: los sellos repiten lo que ya dice el texto, van con alt vacío."""
+        for nombre, tpl in (("web", TPL_WEB), ("menú", TPL_MENU)):
+            sellos = [i for i in re.findall(r"<img\b[^>]*>", tpl) if "sello-id" in i]
+            self.assertTrue(sellos, nombre)
+            for img in sellos:
+                self.assertIn('alt=""', img, nombre)
 
     def test_sin_el_atributo_las_piezas_nuevas_estan_ocultas(self):
-        for nombre, bloque in BLOQUES.items():
-            self.assertIn(".barra-pedido,.sticker{display:none}", bloque, nombre)
+        self.assertIn(".barra-pedido{display:none}", BLOQUES["web"])  # la portada ya no lleva leyenda
+        self.assertIn(".sticker{display:none}", BLOQUES["menú"])  # el menú ya no lleva barra de pedido
 
     def test_la_portada_tiene_barra_de_pedido_de_whatsapp_y_el_menu_no(self):
         self.assertRegex(TPL_WEB, r'<a class="barra-pedido" href="https://wa\.me/__WHATSAPP_E164__"')
@@ -62,10 +70,9 @@ class TestCssDelDisenoCombinado(unittest.TestCase):
             self.assertNotIn("transition:all", bloque.replace(" ", ""), nombre)
 
     def test_la_leyenda_sobre_la_foto_tiene_fondo_suficiente_para_el_contraste(self):
-        for nombre, bloque in BLOQUES.items():
-            m = re.search(r"\.sticker\{[^}]*background:rgba\(20,27,17,(\.\d+)\)", bloque, re.S)
-            self.assertIsNotNone(m, nombre)
-            self.assertGreaterEqual(float(m.group(1)), 0.62, f"{nombre}: fondo de la leyenda demasiado transparente")
+        m = re.search(r"\.sticker\{[^}]*background:rgba\(20,27,17,(\.\d+)\)", BLOQUES["menú"], re.S)
+        self.assertIsNotNone(m)
+        self.assertGreaterEqual(float(m.group(1)), 0.62, "fondo de la leyenda demasiado transparente")
 
     def test_se_detiene_todo_con_reducir_movimiento(self):
         for nombre, css in (("web", CSS_WEB), ("menú", CSS_MENU)):
@@ -75,9 +82,7 @@ class TestCssDelDisenoCombinado(unittest.TestCase):
 
     def test_las_alturas_fijas_salen_de_variables_no_de_numeros_sueltos(self):
         self.assertNotIn("118px", BLOQUES["web"])
-        self.assertIn("var(--alto-encabezado)", BLOQUES["web"])
         self.assertIn("var(--alto-barra)", BLOQUES["web"])
-        self.assertIn("var(--alto-barra)", BLOQUES["menú"])
 
     def test_en_320_px_el_logotipo_no_pisa_los_controles(self):
         """Medido en el navegador a 320 px: centrado, el logotipo pisaba Aa (portada) y el idioma (menú)."""

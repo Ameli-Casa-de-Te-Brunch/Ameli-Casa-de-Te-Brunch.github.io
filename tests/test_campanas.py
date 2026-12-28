@@ -15,7 +15,7 @@ sys.path.insert(0, str(ROOT / "build"))
 import aplicar_calendario as ac  # noqa: E402
 import calendario  # noqa: E402
 
-AGENDA = (ROOT / "assets" / "js" / "agenda.js").read_text(encoding="utf-8")
+AGENDA = (ROOT / "comun" / "js" / "agenda.js").read_text(encoding="utf-8")
 TPL_WEB = (ROOT / "web" / "templates" / "index.template.html").read_text(encoding="utf-8")
 TPL_MENU = (ROOT / "templates" / "menu.template.html").read_text(encoding="utf-8")
 CSS_WEB = (ROOT / "web" / "assets" / "css" / "site.css").read_text(encoding="utf-8")
@@ -94,9 +94,6 @@ class TestHoja(unittest.TestCase):
 
 
 class TestJsYPlantillas(unittest.TestCase):
-    def test_agenda_identica_en_los_dos_sitios(self):
-        self.assertEqual(AGENDA, (ROOT / "web" / "assets" / "js" / "agenda.js").read_text(encoding="utf-8"))
-
     def test_rellena_con_textcontent_y_solo_arma_enlaces_de_whatsapp(self):
         self.assertIn("nodo.textContent = texto", AGENDA)
         self.assertIn("indexOf('https://wa.me/') === 0", AGENDA)

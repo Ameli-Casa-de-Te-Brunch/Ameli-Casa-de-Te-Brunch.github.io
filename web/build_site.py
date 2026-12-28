@@ -67,6 +67,7 @@ TEMPLATE_TERMINOS_PATH = HERE / "templates" / "terminos.template.html"
 TEMPLATE_INFO_ALIMENTARIA_PATH = HERE / "templates" / "informacion-alimentaria.template.html"
 TEMPLATE_ARREPENTIMIENTO_PATH = HERE / "templates" / "arrepentimiento.template.html"
 ASSETS_SRC = HERE / "assets"
+COMUN_SRC = HERE.parent / "comun"  # lo que comparte con el menú
 DIST_PATH = HERE / "dist"
 # Datos públicos del menú (los mismos que publica /menu/): de ahí sale la
 # colección de tés de la portada, así los nombres y descripciones tienen una
@@ -509,8 +510,44 @@ def _escanear_placeholders_restantes(html_generado: str) -> list:
     return sorted(set(re.findall(r"__[A-Z_]+__", html_generado)))
 
 
+# Fotos que todavía pueden faltar (2026-12-28). Cada <!--FOTO:clave--> de la portada se reemplaza
+# por la foto si existe assets/img/foto-<clave>.webp. Si falta: en la vista previa queda un
+# recuadro que dice qué va ahí, y en producción no queda nada (nunca se publica un hueco).
+FOTOS_PORTADA = {
+    "equipo": ("vertical", "El equipo", "El equipo de Amelí detrás del mostrador."),
+    "te": ("apaisada", "Un té servido", "Un té servido en una mesa de Amelí."),
+    "manos": ("apaisada", "Manos en la mesa", "Una mano toma un licuado, junto a un jugo y una porción de torta de chocolate."),
+    "torta": ("vertical", "Una torta cortada", "Porciones de torta servidas sobre una mesa de madera."),
+    "vitrina": ("vertical", "La vitrina", "La vitrina de Amelí con tortas y tartas."),
+    "cordillera": ("panorama", "La cordillera desde Malargüe", "La cordillera vista desde Malargüe."),
+    "fachada": ("vertical", "La fachada", "La entrada de Amelí, con su cartel y una mesa en la vereda."),
+}
+MEDIDAS_FOTO = {"vertical": (960, 1200), "apaisada": (960, 720), "panorama": (1800, 900)}
+# las que van de a dos ocupan media pantalla
+TAMANOS_FOTO = {"torta": "(min-width: 800px) 370px, 45vw", "vitrina": "(min-width: 800px) 370px, 45vw"}
+
+
+def _bloque_foto(clave: str, produccion: bool, carpeta: Path) -> str:
+    forma, rotulo, alt = FOTOS_PORTADA[clave]
+    ancho, alto = MEDIDAS_FOTO[forma]
+    archivo = f"foto-{clave}.webp"
+    clases = f"foto-lugar foto-{forma} foto-{clave}"
+    if (carpeta / archivo).is_file():
+        chica = f"foto-{clave}-640.webp"
+        srcset = ""
+        if (carpeta / chica).is_file():
+            tamanos = TAMANOS_FOTO.get(clave, "(min-width: 800px) 760px, 90vw")
+            srcset = f' srcset="assets/img/{chica} 640w, assets/img/{archivo} {ancho}w" sizes="{tamanos}"'
+        return (f'<figure class="{clases}"><img src="assets/img/{archivo}"{srcset} alt="{html.escape(alt)}" '
+                f'width="{ancho}" height="{alto}" loading="lazy" decoding="async"></figure>')
+    if produccion:
+        return ""
+    return f'<div class="{clases} foto-hueco"><p>Foto: {html.escape(rotulo)}</p></div>'
+
+
 def renderizar_index(config: dict, produccion: bool) -> str:
     plantilla = TEMPLATE_INDEX_PATH.read_text(encoding="utf-8")
+    plantilla = re.sub(r"<!--FOTO:(\w+)-->", lambda m: _bloque_foto(m.group(1), produccion, ASSETS_SRC / "img"), plantilla)
 
     tiene_paginas_legales = _identidad_legal_completa(config)
     plantilla = _bloque(plantilla, "PAGINAS_LEGALES", tiene_paginas_legales)
@@ -1073,8 +1110,8 @@ def renderizar_sitemap_xml(config: dict) -> str:
 
 
 def _copiar_assets(staging: Path) -> None:
-    for subcarpeta in ("css", "js", "fonts", "img"):
-        origen = ASSETS_SRC / subcarpeta
+    for raiz, subcarpeta in [(r, s) for r in (COMUN_SRC, ASSETS_SRC) for s in ("css", "js", "fonts", "img")]:
+        origen = raiz / subcarpeta
         if not origen.is_dir():
             continue
         destino = staging / "assets" / subcarpeta

@@ -8,26 +8,12 @@
 @font-face{font-family:'Montserrat';font-style:normal;font-weight:300;font-display:swap;src:url('../fonts/montserrat-light.woff2') format('woff2')}
 
 :root{
-  --verde:#536039;
-  --verde-osc:#3E4736;
-  --crema:#F2EAE1;
   --calafate:#8B2F2F;
-  --blanco:#FFFDF7;
-  --salvia:#C7D6A6;
-  --verde-linea:#6B7A57;
-  --tinta:#000000;
-  --texto-sec:#5e5849;
-  --linea:rgba(83,96,57,.22);
-  --linea-suave:rgba(83,96,57,.12);
-  --radius-sm:14px; --radius-md:20px; --radius-pill:999px;
   --max-w:1160px;
-
   /* Curvas de animación -- ease-out fuerte para elementos que entran o
      salen de pantalla (los ease nativos de CSS son demasiado débiles),
      ease estándar para hover/color. Un solo lugar para no repetir el
      valor cada vez que algo necesita moverse. */
-  --ease-out:cubic-bezier(.23,1,.32,1);
-
   /* ---- Tipografía en 3 niveles (jerarquía deliberada, no accidental) ----
      Nivel 1, DISPLAY: títulos de marca y de sección. Serif editorial
        (Cormorant Garamond), la voz más grande y la única con esa serif.
@@ -39,12 +25,10 @@
   --font-display:'Cormorant Garamond',serif;
   --font-subhead:'Karla',system-ui,sans-serif;
   --font-body:'Karla',system-ui,sans-serif;
-
   /* Multiplicador de tamaño de texto del panel de accesibilidad.
-     assets/js/site.js lo escribe en <html style="--afs:N">; 1 = normal.
+     assets/js/site.js lo escribe en <html style="1 = normal.
      Al vivir en la raíz y todo lo demás en rem, un solo cambio acá
      escala proporcionalmente toda la tipografía del sitio. */
-  --afs:1;
 }
 
 *{box-sizing:border-box}
@@ -108,27 +92,16 @@ a:focus-visible, button:focus-visible{
    traducida a la paleta propia (verde de marca, no la de la
    referencia). Uso puntual, no reemplaza .eyebrow en el resto del
    sitio (los números de índice siguen con el tratamiento de texto). */
-.eyebrow-tag{
-  display:inline-flex; align-items:center;
-  font-family:var(--font-subhead); font-weight:700;
-  font-size:.72rem; letter-spacing:.1em; text-transform:uppercase;
-  color:var(--blanco); background:var(--verde);
-  padding:8px 16px; border-radius:var(--radius-pill);
-  margin:0 0 20px;
-}
+
 /* Numeración estilo índice editorial: un prefijo discreto ("00", "01"...)
    antes de cada eyebrow de sección -- retoma el índice numerado de
    "Amelí Editorial" pero sin nav flotante ni scroll-spy, para no volver
    a la sensación de "parece una revista" que se rechazó en ese concepto. */
-.indice-num{
-  font-family:var(--font-display); font-style:italic; font-weight:600;
-  font-size:.95rem; letter-spacing:0; text-transform:none;
-  color:var(--calafate);
-}
+
 .titulo-seccion{
   font-family:var(--font-display); font-weight:600;
-  font-size:clamp(2rem, 5vw, 3rem);
-  color:var(--tinta); margin:0 0 18px; line-height:1.05;
+
+  color:var(--tinta); margin:0 0 18px;
 }
 .texto-editorial{
   max-width:46ch; color:var(--texto-sec); font-size:1rem; margin:0 0 24px;
@@ -164,31 +137,13 @@ a:focus-visible, button:focus-visible{
   }
 }
 .btn:active{transform:scale(.97); transition:transform 120ms var(--ease-out)}
-.link-secundario{
-  display:inline-flex; align-items:center; min-height:48px;
-  font-family:var(--font-subhead); font-weight:700; font-size:.9rem;
-  color:var(--tinta); text-decoration:none;
-  border-bottom:1.5px solid var(--linea);
-  transition:border-color .2s ease;
-}
-.link-secundario:hover, .link-secundario:focus-visible{border-color:var(--calafate)}
-.link-secundario span{margin-left:6px; transition:transform .2s var(--ease-out)}
-@media (hover:hover) and (pointer:fine){
-  .link-secundario:hover span{transform:translateX(3px)}
-}
 
 /* ---------- header ---------- */
-.site-header{
-  max-width:var(--max-w); margin:0 auto;
-  padding:22px 24px 0;
-}
+
 .site-header-fila{
   display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px 16px;
 }
-.wordmark-chico{
-  font-family:var(--font-display); font-weight:600;
-  font-size:1.3rem; color:var(--verde); margin:0;
-}
+
 /* Isotipo real de Amelí (SVG vectorial, sin fondo) en el header --
    el footer conserva el wordmark tipográfico de arriba: a la tinta
    oscura del isotipo (pensada para fondos claros) le falta contraste
@@ -221,14 +176,13 @@ a:focus-visible, button:focus-visible{
 .header-menu{
   min-height:48px; display:inline-flex; align-items:center;
   padding:0 17px; border-radius:var(--radius-pill);
-  background:var(--verde); color:var(--blanco);
+
   font-family:var(--font-subhead); font-weight:700; font-size:.85rem;
   text-decoration:none;
   transition:background .2s ease;
   touch-action:manipulation; user-select:none; -webkit-user-select:none; -webkit-touch-callout:none;
 }
-.header-menu:focus-visible{background:var(--verde-osc)}
-@media (hover:hover) and (pointer:fine){ .header-menu:hover{background:var(--verde-osc)} }
+
 .header-menu:active{transform:scale(.97); transition:transform 120ms var(--ease-out)}
 
 /* ---------- botón y panel de accesibilidad ---------- */
@@ -237,7 +191,7 @@ a:focus-visible, button:focus-visible{
   width:48px; height:48px;
   border-radius:50%;
   border:1.5px solid var(--linea);
-  background:var(--blanco); color:var(--verde-osc);
+
   font-family:var(--font-subhead); font-weight:700; font-size:.85rem;
   cursor:pointer;
   transition:border-color .2s ease, background .2s ease;
@@ -265,7 +219,7 @@ a:focus-visible, button:focus-visible{
   width:48px; height:48px;
   border-radius:50%;
   border:1.5px solid var(--linea);
-  background:var(--blanco); color:var(--verde-osc);
+
   display:flex; align-items:center; justify-content:center;
   cursor:pointer;
   transition:border-color .2s ease, background .2s ease;
@@ -397,27 +351,7 @@ a:focus-visible, button:focus-visible{
   display:flex; flex-direction:column;
   padding:20px 24px 0;
 }
-.portada-texto{
-  padding:28px 0 36px;
-  border-bottom:1px solid var(--linea-suave);
-}
-.portada-texto .eyebrow{margin-bottom:16px}
-.titulo-marca{
-  font-family:var(--font-display); font-weight:600;
-  font-size:clamp(3.25rem, 14vw, 6rem);
-  line-height:.88; color:var(--tinta); margin:0;
-  font-variant-caps:small-caps; letter-spacing:.02em;
-}
-.titulo-marca em{
-  display:block; color:var(--calafate); font-weight:500;
-  font-variant-caps:normal; letter-spacing:.14em;
-  font-style:normal; text-transform:uppercase;
-}
-.tagline-editorial{
-  max-width:46ch; font-family:var(--font-body); font-style:normal; font-weight:400;
-  font-size:1rem; line-height:1.6;
-  color:var(--texto-sec); margin:22px 0 28px;
-}
+
 .cta-fila{display:flex; flex-wrap:wrap; align-items:center; gap:22px}
 
 /* Lista corta de "rituales" (Café/Té/Brunch/Pastelería) -- separada
@@ -426,39 +360,15 @@ a:focus-visible, button:focus-visible{
    de una columna. El punto usa --calafate: único uso del color de
    acento en toda la portada, coherente con la regla de la dirección
    visual de reservarlo para detalles, no para bloques grandes. */
-.rituales{
-  list-style:none; margin:24px 0 0; padding-top:20px;
-  border-top:1px solid var(--linea-suave);
-  display:flex; flex-wrap:wrap; gap:10px 22px;
-}
-.rituales li{
-  display:flex; align-items:center; gap:8px;
-  font-family:var(--font-subhead); font-weight:700; font-size:.85rem;
-  color:var(--verde-osc);
-}
-.rituales li::before{
-  content:""; width:6px; height:6px; border-radius:50%;
-  background:var(--calafate); flex:none;
-}
 
 /* Marco fotográfico en arco -- dirección visual acordada: la portada
    queda clara (fondo --crema del marco, no la foto a sangre completa
    de punta a punta) y la foto en sí no lleva ningún texto encima. */
-.portada-visual{
-  align-self:center; width:min(100%, 540px);
-  padding:12px 12px 40px;
-  background:var(--crema);
-  border-radius:220px 220px 28px 28px;
-}
-.portada-visual img{
-  width:100%; height:auto; aspect-ratio:3/4; object-fit:cover; display:block;
-  border-radius:200px 200px 18px 18px;
-}
 
 /* ---------- Sobre Amelí (solo se genera con texto real) ---------- */
 .sobre-ameli{
-  max-width:var(--max-w); margin:0 auto;
-  padding:56px 24px; border-bottom:1px solid var(--linea-suave);
+   margin:0 auto;
+
 }
 
 /* ================= SABORES DE LA CASA =================
@@ -466,31 +376,6 @@ a:focus-visible, button:focus-visible{
    la página, que vive sobre --blanco) con una grilla de fotografía de
    producto en tarjetas propias -- el principio de "fotografía como
    protagonista + color con energía" traducido a la paleta de Amelí. */
-.sabores{
-  background:var(--crema);
-}
-.sabores-inner{
-  max-width:var(--max-w); margin:0 auto;
-  padding:56px 24px 60px;
-}
-.sabores-grid{
-  display:grid; grid-template-columns:1fr; gap:24px;
-}
-.sabor-card{
-  margin:0;
-  background:var(--blanco);
-  border-radius:var(--radius-md);
-  overflow:hidden;
-  box-shadow:0 16px 32px -16px rgba(30,28,20,.28);
-}
-.sabor-card img{
-  width:100%; aspect-ratio:3/4; object-fit:cover; display:block;
-}
-.sabor-card figcaption{
-  padding:16px 18px;
-  font-family:var(--font-display); font-weight:600; font-size:1.15rem;
-  color:var(--tinta);
-}
 
 /* ================= BLOQUE MENÚ =================
    Composición dividida texto + fotografía real, como segundo ritmo
@@ -501,26 +386,7 @@ a:focus-visible, button:focus-visible{
    --max-w mediante padding calculado en vez de un wrapper interno
    nuevo, porque acá no hace falta: .bloque-menu ya es el propio
    contenedor flex de los dos hijos (texto + marco). */
-.bloque-menu{
-  margin:0;
-  display:flex; flex-direction:column; gap:32px;
-  padding:56px 24px;
-  padding:56px max(24px, calc((100vw - var(--max-w)) / 2));
-  background:var(--verde-osc); color:var(--blanco);
-}
-.bloque-menu .eyebrow, .bloque-menu .texto-editorial{color:rgba(255,253,247,.82)}
-.bloque-menu .titulo-seccion{color:var(--blanco)}
-.bloque-menu .indice-num{color:var(--salvia)}
-.bloque-menu .btn{background:var(--blanco); color:var(--verde-osc); box-shadow:none}
-.bloque-menu-marco{
-  overflow:hidden;
-  height:34vh; min-height:220px; max-height:340px;
-  border-radius:var(--radius-md);
-  background:var(--crema);
-}
-.bloque-menu-marco img{
-  width:100%; height:100%; object-fit:cover; display:block;
-}
+
 /* Dos datos inclusivos (idiomas / alérgenos) bajo el botón "Ver el
    menú completo" -- misma pareja etiqueta+detalle que .lista-etiqueta/
    .lista-detalle más abajo, acá adaptada al fondo oscuro de
@@ -528,20 +394,6 @@ a:focus-visible, button:focus-visible{
    ya usa .indice-num sobre este mismo fondo) y --blanco para el
    detalle, en vez de los tonos pensados para fondo claro que se
    usaban antes de este cambio de dirección visual. */
-.menu-inclusion{
-  margin-top:28px; padding-top:24px;
-  border-top:1px solid rgba(255,253,247,.24);
-  display:flex; flex-direction:column; gap:16px;
-}
-.menu-dato-titulo{
-  font-family:var(--font-subhead); font-weight:700; font-size:.8rem;
-  letter-spacing:.04em; text-transform:uppercase; color:var(--salvia);
-  margin:0 0 4px;
-}
-.menu-dato-detalle{
-  font-family:var(--font-body); font-size:.9rem; color:var(--blanco);
-  margin:0; line-height:1.5;
-}
 
 /* ================= SERVICIOS =================
    Cuarto bloque de color sólido de punta a punta -- usa --salvia, que
@@ -550,91 +402,31 @@ a:focus-visible, button:focus-visible{
    --crema (Sabores) y verde oscuro (El menú), sin agregar ningún color
    nuevo a la paleta. Contenido en borrador, ver
    templates/index.template.html. */
-.servicios{
-  background:var(--salvia);
-}
+
 /* Etiqueta visible de estado -- explícita a propósito: esta sección no
    se presenta como una lista de servicios publicados o vigentes,
    nombres/alcance/textos siguen sin confirmar con Nacho. */
-.servicios-estado{
-  display:inline-flex; align-items:center;
-  font-family:var(--font-subhead); font-weight:700; font-size:.72rem;
-  letter-spacing:.06em; text-transform:uppercase;
-  color:var(--calafate); border:1px solid var(--calafate);
-  border-radius:var(--radius-pill); padding:4px 12px;
-  margin:0 0 18px;
-}
+
 .servicios-inner{
   max-width:var(--max-w); margin:0 auto;
-  padding:56px 24px 60px;
+
 }
-.servicios-grid{
-  display:grid; grid-template-columns:1fr; gap:20px;
-  margin-top:8px;
-}
-.servicio-card{
-  margin:0;
-  background:var(--blanco);
-  border-radius:var(--radius-md);
-  padding:24px 22px;
-  box-shadow:0 16px 32px -16px rgba(30,28,20,.22);
-  border-top:4px solid var(--verde);
-}
-.servicio-num{
-  display:block; margin-bottom:16px;
-  font-family:var(--font-display); font-style:italic; font-size:1rem;
-  color:var(--calafate);
-}
-.servicio-card h3{
-  font-family:var(--font-display); font-weight:600; font-size:1.25rem;
-  color:var(--tinta); margin:0 0 8px;
-}
-.servicio-card p{
-  font-family:var(--font-body); font-size:.92rem; color:var(--texto-sec);
-  margin:0; line-height:1.5;
-}
+
 .servicios-cta{
-  margin-top:40px;
-  padding-top:32px;
-  border-top:1px solid rgba(0,0,0,.12);
+
   display:flex; flex-direction:column; gap:18px;
-  align-items:flex-start;
+
 }
 .servicios-cta .texto-editorial{margin:0; max-width:none; font-weight:600; color:var(--tinta)}
 
 /* ================= PEDIDOS, EXPERIENCIA Y ORIGEN ================= */
-.pasteleria-pedidos{
-  max-width:var(--max-w); margin:0 auto;
-  padding:64px 24px;
-  display:flex; flex-direction:column; align-items:flex-start; gap:24px;
-  border-bottom:1px solid var(--linea-suave);
-}
-.pasteleria-pedidos .texto-editorial{margin-bottom:0}
-
-.la-experiencia{
-  padding:72px max(24px, calc((100vw - var(--max-w)) / 2));
-  background:var(--calafate); color:var(--blanco);
-}
-.la-experiencia .eyebrow{color:rgba(255,253,247,.8)}
-.la-experiencia .indice-num{color:var(--salvia)}
-.la-experiencia blockquote{
-  max-width:18ch; margin:0;
-  font-family:var(--font-display); font-style:italic; font-weight:500;
-  font-size:clamp(2.2rem, 8vw, 4.6rem); line-height:1;
-}
 
 .sustentabilidad{
-  max-width:var(--max-w); margin:0 auto;
-  padding:72px 24px;
-  display:grid; grid-template-columns:96px 1fr; gap:28px; align-items:start;
+   margin:0 auto;
+
+  display:grid;
 }
-.sustentabilidad-sello{
-  width:96px; height:96px; border-radius:50%;
-  display:grid; place-items:center;
-  background:var(--verde-osc); color:var(--salvia);
-  font-family:var(--font-display); font-size:3.5rem; font-style:italic;
-  box-shadow:inset 0 0 0 8px var(--salvia);
-}
+
 .sustentabilidad .texto-editorial{margin-bottom:0}
 
 /* ================= PREGUNTAS FRECUENTES ================= */
@@ -643,9 +435,9 @@ a:focus-visible, button:focus-visible{
   background:var(--crema);
 }
 .faq-intro{margin-bottom:28px}
-.faq-lista{border-top:1px solid var(--linea)}
+
 .faq-lista details{
-  border-bottom:1px solid var(--linea);
+
   display:grid; grid-template-rows:auto 0fr;
   transition:grid-template-rows 250ms var(--ease-out);
 }
@@ -705,12 +497,7 @@ a:focus-visible, button:focus-visible{
 .taza-404 .taza-te{fill:var(--salvia); stroke:var(--verde-osc); stroke-width:3}
 
 /* ================= INFORMACIÓN PRÁCTICA ================= */
-.informacion-practica{
-  max-width:var(--max-w); margin:0 auto;
-  padding:56px 24px 60px;
-}
-.practica-intro{margin-bottom:34px}
-.practica-intro .eyebrow{margin-bottom:14px}
+
 /* Horario de atención -- misma pareja etiqueta+detalle que
    .menu-dato-titulo/.menu-dato-detalle, pero con los colores pensados
    para fondo claro (--verde/--texto-sec): .informacion-practica vive
@@ -720,11 +507,7 @@ a:focus-visible, button:focus-visible{
    config.json (uno por franja horaria) sin necesitar tres <p>
    separados para un dato tan corto. */
 .horario-info{margin-bottom:28px}
-.horario-etiqueta{
-  font-family:var(--font-subhead); font-weight:700; font-size:.8rem;
-  letter-spacing:.04em; text-transform:uppercase; color:var(--verde);
-  margin:0 0 4px;
-}
+
 .horario-detalle{
   font-family:var(--font-body); font-size:.9rem; color:var(--texto-sec);
   margin:0; line-height:1.6; white-space:pre-line;
@@ -733,73 +516,24 @@ a:focus-visible, button:focus-visible{
    se resetea acá porque el resto de la tipografía editorial del sitio
    reserva la cursiva para el tagline y los números de índice, no para
    bloques de contenido completos. */
-.informacion-practica address{font-style:normal}
-.lista-editorial{list-style:none; margin:0; padding:0}
-.lista-editorial li{border-top:1px solid var(--linea-suave)}
-.lista-editorial li:last-child{border-bottom:1px solid var(--linea-suave)}
-.lista-editorial a{
-  display:flex; flex-wrap:wrap; align-items:baseline; gap:4px 16px;
-  padding:18px 4px; min-height:48px;
-  text-decoration:none; color:var(--tinta);
-}
-.lista-editorial a:hover .lista-etiqueta, .lista-editorial a:focus-visible .lista-etiqueta{color:var(--verde)}
-.lista-etiqueta{
-  font-family:var(--font-display); font-weight:600; font-size:1.3rem;
-  transition:color .2s ease;
-}
-.lista-detalle{font-family:var(--font-body); font-size:.85rem; color:var(--texto-sec)}
 
-.contacto-grid{display:grid; grid-template-columns:1fr; gap:28px}
-.contacto-canales{
-  display:flex; flex-direction:column; font-style:normal;
-  border-top:1px solid var(--linea-suave);
-}
-.contacto-item{
-  display:flex; flex-wrap:wrap; align-items:baseline; gap:4px 16px;
-  min-height:72px; padding:18px 4px;
-  border-bottom:1px solid var(--linea-suave);
-  color:var(--tinta); text-decoration:none;
-}
-.contacto-item:hover .lista-etiqueta,
-.contacto-item:focus-visible .lista-etiqueta{color:var(--calafate)}
-.ubicacion-card{
-  min-height:320px; padding:30px;
-  display:flex; flex-direction:column; justify-content:flex-end; align-items:flex-start;
-  border-radius:var(--radius-md); overflow:hidden;
-  color:var(--blanco); background:
-    radial-gradient(circle at 78% 18%, rgba(199,214,166,.28) 0 8%, transparent 8.4%),
-    radial-gradient(circle at 88% 28%, rgba(199,214,166,.18) 0 12%, transparent 12.4%),
-    linear-gradient(145deg, var(--verde), var(--verde-osc));
-}
-.ubicacion-kicker{
-  margin:0 0 8px; font-size:.76rem; font-weight:700;
-  letter-spacing:.14em; text-transform:uppercase; color:var(--salvia);
-}
 .ubicacion-direccion{
-  max-width:13ch; margin:0 0 18px;
-  font-family:var(--font-display); font-size:clamp(2rem, 8vw, 3rem); line-height:1;
+  max-width:13ch;
+    line-height:1;
 }
-.ubicacion-card .horario-detalle{color:rgba(255,253,247,.82); margin-bottom:24px}
+
 .btn-claro{background:var(--blanco); color:var(--verde-osc); box-shadow:none}
 
 .sumate{
-  margin-top:48px; padding:32px 0;
-  display:flex; flex-direction:column; gap:24px;
-  border-top:1px solid var(--linea); border-bottom:1px solid var(--linea);
+  margin-top:48px;
+   flex-direction:column; gap:24px;
+
 }
 .sumate .eyebrow{margin-bottom:8px; color:var(--calafate)}
 .sumate h3{
   max-width:28ch; margin:0;
   font-family:var(--font-display); font-size:1.7rem; line-height:1.08;
 }
-.sumate-acciones{display:flex; flex-direction:column; align-items:flex-start; gap:10px}
-.resenas{display:flex; flex-wrap:wrap; gap:10px; padding-top:24px}
-.resenas a{
-  min-height:48px; padding:10px 16px; display:inline-flex; align-items:center;
-  border:1px solid var(--linea); border-radius:var(--radius-pill);
-  color:var(--texto-sec); text-decoration:none; font-size:.85rem; font-weight:700;
-}
-.resenas a:hover,.resenas a:focus-visible{border-color:var(--verde); color:var(--verde)}
 
 /* ---------- Información del servicio (reglas de la casa) ----------
    Ausente hasta que haya texto real y aprobado -- ver
@@ -808,11 +542,6 @@ a:focus-visible, button:focus-visible{
    en vez de abajo porque esta sección, cuando existe, queda última
    antes del footer -- no hace falta una línea que la separe de nada
    que venga después. */
-.informacion-servicio{
-  max-width:var(--max-w); margin:0 auto;
-  padding:56px 24px 60px;
-  border-top:1px solid var(--linea-suave);
-}
 
 /* ================= FOOTER =================
    Composición con dos bloques (marca / acciones) en vez de todo
@@ -842,27 +571,25 @@ footer::before{
 .footer-interior{
   position:relative; z-index:1;
   max-width:var(--max-w); margin:0 auto;
-  display:flex; flex-direction:column; align-items:center; gap:32px;
-  padding-bottom:36px; margin-bottom:28px;
+  display:flex;
+   margin-bottom:28px;
   border-bottom:1px solid rgba(255,253,247,.18);
-  text-align:center;
+
 }
-.footer-marca{display:flex; align-items:center; gap:14px}
-.logo-footer-chico{height:48px; width:auto; filter:brightness(0) invert(1)}
+.footer-marca{ align-items:center; gap:14px}
+
 .footer-wordmark{
   font-family:var(--font-display); font-weight:600;
-  font-size:1.9rem; color:var(--blanco); margin:0;
+   color:var(--blanco); margin:0;
 }
-.footer-acciones{
-  display:flex; flex-direction:column; align-items:center; gap:20px;
-}
+
 footer .btn{background:var(--blanco); color:var(--verde-osc)}
 .enlaces-footer{
-  display:flex; flex-wrap:wrap; justify-content:center; gap:10px;
+  display:flex; flex-wrap:wrap;  gap:10px;
 }
 .enlaces-footer a{
   color:var(--blanco); text-decoration:none;
-  border:1px solid rgba(255,253,247,.35);
+
   border-radius:var(--radius-pill);
   padding:9px 16px; font-size:.85rem; font-weight:600;
   min-height:48px; display:inline-flex; align-items:center;
@@ -917,30 +644,12 @@ footer p.legal{
     flex-direction:row; align-items:center; gap:56px;
     padding-top:32px;
   }
-  .portada-texto{
-    flex:0 0 45%;
-    border-bottom:none; border-right:1px solid var(--linea-suave);
-    padding:40px 40px 40px 0;
-    display:flex; flex-direction:column; justify-content:center;
-  }
-  .portada-visual{
-    flex:0 1 560px; width:100%; max-width:560px;
-  }
-  .bloque-menu{
-    flex-direction:row; align-items:center; gap:56px;
-  }
-  .bloque-menu-texto{flex:0 0 45%}
-  .bloque-menu-marco{flex:1; height:auto; min-height:280px; max-height:360px}
 
   /* Grilla asimétrica: una foto protagonista (2/3 del ancho, alta) más
      dos secundarias apiladas -- en vez de las 3 columnas iguales de
      mobile. Solo cambia el desktop; en mobile sigue siendo la grilla
      lineal de 1 columna definida arriba. */
-  .sabores-grid{
-    grid-template-columns:repeat(3, 1fr); grid-template-rows:repeat(2, minmax(0,1fr));
-    gap:28px;
-  }
-  .sabor-card-destacada{grid-column:1 / 3; grid-row:1 / 3}
+
   /* Alturas fijas a propósito en las tres fotos de este grid, no
      aspect-ratio ni height:100% -- .sabores-grid es un grid de altura
      indefinida (filas fr sin alto de contenedor explícito) y se
@@ -951,26 +660,15 @@ footer p.legal{
      interacción por completo: 650px la protagonista, 311px cada
      secundaria (311*2 + 28px de gap = 650, misma altura total que la
      protagonista, para que la grilla quede prolija). */
-  .sabor-card-destacada img{height:650px; aspect-ratio:auto}
-  .sabor-card:not(.sabor-card-destacada) img{height:311px; aspect-ratio:auto}
-  .sabor-card:not(.sabor-card-destacada):nth-child(2){grid-column:3; grid-row:1}
-  .sabor-card:not(.sabor-card-destacada):nth-child(3){grid-column:3; grid-row:2}
 
-  .servicios-grid{grid-template-columns:repeat(3, 1fr); gap:24px}
   .servicios-cta{
     flex-direction:row; align-items:center; justify-content:space-between;
   }
   .servicios-cta .texto-editorial{max-width:38ch}
 
-  .pasteleria-pedidos{
-    flex-direction:row; align-items:center; justify-content:space-between;
-  }
-  .pasteleria-pedidos > div{max-width:680px}
-
   .sustentabilidad{
     grid-template-columns:180px minmax(0, 640px); gap:64px; align-items:center;
   }
-  .sustentabilidad-sello{width:180px; height:180px; font-size:6rem}
 
   .preguntas-frecuentes{
     display:grid; grid-template-columns:minmax(260px, .8fr) minmax(420px, 1.2fr);
@@ -978,15 +676,13 @@ footer p.legal{
   }
   .faq-intro{position:sticky; top:24px; margin:0}
 
-  .contacto-grid{grid-template-columns:.85fr 1.15fr; gap:48px; align-items:stretch}
   .sumate{flex-direction:row; align-items:center; justify-content:space-between}
-  .sumate-acciones{align-items:flex-end}
 
   .footer-interior{
     flex-direction:row; justify-content:space-between; align-items:center;
     text-align:left;
   }
-  .footer-acciones{flex-direction:row; align-items:center; gap:28px}
+
 }
 
 /* ================= ACCESIBILIDAD: preferencias del panel =================
@@ -1011,9 +707,8 @@ html[data-movimiento="reducido"]{scroll-behavior:auto}
 
 html[data-lectura="simple"] body{line-height:1.85}
 html[data-lectura="simple"] .texto-editorial{max-width:60ch}
-html[data-lectura="simple"] .tagline-editorial{font-style:normal}
+
 html[data-lectura="simple"] .eyebrow{letter-spacing:.04em}
-html[data-lectura="simple"] .indice-num{font-style:normal}
 
 @media (prefers-reduced-motion: reduce){
   *{animation:none!important; transition:opacity 150ms ease, color 150ms ease, background-color 150ms ease, border-color 150ms ease!important}
@@ -1051,7 +746,7 @@ html[data-lectura="simple"] .indice-num{font-style:normal}
    .espacio-mapa (Visitarnos) salió de este grupo el 2026-09-29: nunca
    iba a tener foto -- ahí no había mapa, ahora es .marco-ubicacion,
    ver esa clase más abajo. */
-.espacio-imagen,.espacio-foto,.espacio-menu,.espacio-sustentabilidad{
+.espacio-sustentabilidad{
   display:grid; place-items:center; overflow:hidden;
   color:rgba(62,71,54,.58); background:
     linear-gradient(135deg, transparent 49.7%, rgba(83,96,57,.17) 50%, transparent 50.3%),
@@ -1067,11 +762,7 @@ html[data-lectura="simple"] .indice-num{font-style:normal}
 img.espacio-tienda,img.espacio-sustentabilidad{
   width:100%; height:100%; object-fit:cover; display:block;
 }
-.portada-hero{
-  position:relative; isolation:isolate; max-width:none; min-height:640px;
-  display:flex; align-items:center; justify-content:center;
-  margin:0; padding:0; overflow:hidden;
-}
+
 img.portada-hero-fondo{
   /* width/height:100% son necesarios acá pese al inset:0 -- un <img>
      absolutely positioned es un elemento reemplazado: varios motores
@@ -1093,39 +784,13 @@ div.portada-hero-fondo{
     linear-gradient(135deg, transparent 49.7%, rgba(83,96,57,.17) 50%, transparent 50.3%),
     var(--blanco);
 }
-.portada-hero-velo{
-  position:absolute; inset:0; z-index:1;
-  background:linear-gradient(rgba(26,32,19,.4), rgba(26,32,19,.74));
-}
-.portada-hero-overlay{
-  position:relative; z-index:2;
-  width:min(640px, calc(100% - 48px)); margin:0 auto;
-  padding:72px 8px; text-align:center; color:var(--blanco);
-}
-.portada-emblema{
-  display:inline-flex; align-items:center; justify-content:center;
-  width:58px; height:58px; margin-bottom:22px;
-  border:1px solid rgba(255,253,247,.55); border-radius:50%;
-  font-size:1.3rem; color:var(--salvia);
-}
-.portada-hero-overlay .eyebrow-tag{
-  background:transparent; border:1px solid rgba(255,253,247,.55); color:var(--blanco);
-  margin-inline:auto;
-}
-.portada-hero-overlay .titulo-marca{color:var(--blanco); font-size:clamp(3rem,10vw,5.6rem)}
-.portada-hero-overlay .titulo-marca em{color:var(--salvia)}
-.portada-hero-overlay .cta-fila{justify-content:center}
+
 /* .btn-secundario de base es un relleno blanco sólido (pensado para
    fondo claro) -- sobre la foto oscura del hero eso hace que
    "Pedir por WhatsApp" llame más la atención que "Ver el menú"
    (el CTA que realmente se quiere priorizar). Mismo tratamiento
    "outline sobre oscuro" que ya usa .tienda-online .btn-secundario. */
-.portada-hero-overlay .btn-secundario{
-  background:transparent; color:var(--blanco); border-color:rgba(255,253,247,.65);
-}
-.portada-hero-overlay .btn-secundario:hover, .portada-hero-overlay .btn-secundario:focus-visible{
-  background:rgba(255,253,247,.12);
-}
+
 /* Franja secundaria del hero (punto 6, unificación 2026-09-29): coordenada
    real + localidad + horario, todo lo que antes se acumulaba dentro del
    primer bloque del hero (ver template, sección "Primer bloque del
@@ -1155,145 +820,55 @@ div.portada-hero-fondo{
 }
 
 .sobre-ameli{
-  min-height:400px; display:flex; flex-direction:column; justify-content:center;
-  border-bottom:3px solid var(--tinta); text-align:center;
+   display:flex; flex-direction:column; justify-content:center;
+
 }
-.sobre-ameli .eyebrow{justify-content:center}
-.sobre-ameli p:not(.eyebrow){max-width:62ch; margin-left:auto; margin-right:auto; text-align:left}
 
-.sabores{border-bottom:3px solid var(--tinta)}
-.sabor-card{border:2px solid var(--verde-osc); box-shadow:none}
-.espacio-foto{min-height:280px; border:0; border-bottom:2px solid var(--verde-osc); border-radius:0}
-.sabor-card figcaption{text-align:center}
-
-.bloque-menu{border-bottom:3px solid var(--tinta)}
-.bloque-menu-marco{min-height:360px; height:auto}
-.espacio-menu{color:rgba(255,255,255,.72); background:
-  linear-gradient(135deg, transparent 49.7%, rgba(255,255,255,.2) 50%, transparent 50.3%),
-  rgba(255,255,255,.06); border-color:rgba(255,255,255,.8)}
-
-.servicios{background:var(--blanco); border-bottom:3px solid var(--tinta)}
-.servicio-card{border:2px solid var(--verde-osc); border-radius:var(--radius-md); box-shadow:none}
-.pasteleria-pedidos{min-height:300px; border-bottom:3px solid var(--tinta)}
+.sobre-ameli p:not(.eyebrow){max-width:62ch;  margin-right:auto; text-align:left}
 
 .sustentabilidad{
   max-width:none; padding:0; gap:0; align-items:stretch;
   grid-template-columns:minmax(260px, .8fr) minmax(320px, 1.2fr);
-  border-bottom:3px solid var(--tinta);
+
 }
 .espacio-sustentabilidad{min-height:380px; border-width:0 3px 0 0}
 .sustentabilidad > div:last-child{padding:72px max(24px, calc((100vw - var(--max-w)) / 2)) 72px 56px}
 
-.preguntas-frecuentes{border-bottom:3px solid var(--tinta)}
-.faq-lista{border-top:2px solid var(--tinta)}
-.faq-lista details{border-bottom:2px solid var(--tinta)}
-
-.informacion-practica{max-width:none; padding:0}
-.practica-intro{max-width:var(--max-w); margin:0 auto; padding:64px 24px 28px}
-.contacto-grid{max-width:var(--max-w); margin:0 auto; padding:0 24px 56px}
-.ubicacion-card{
-  min-height:480px; border:2px solid var(--verde-osc); border-radius:0;
-  background:var(--blanco); color:var(--tinta); padding:24px;
-}
-.espacio-mapa{width:100%; flex:1; min-height:210px; margin-bottom:24px}
-.ubicacion-card .ubicacion-kicker{color:var(--verde)}
-.ubicacion-card .horario-detalle{color:var(--texto-sec)}
-.ubicacion-card .btn{border-radius:0}
 .sumate{
-  max-width:none; margin:0; padding:56px max(24px, calc((100vw - var(--max-w)) / 2));
-  background:var(--crema); border-top:3px solid var(--tinta); border-bottom:3px solid var(--tinta);
+
+   border-top:3px solid var(--tinta); border-bottom:3px solid var(--tinta);
 }
 footer::before{display:none}
 
 @media(max-width:859px){
-  .portada-hero{min-height:560px}
-  .portada-hero-overlay{padding:56px 8px}
+
   .sustentabilidad{grid-template-columns:1fr}
   .espacio-sustentabilidad{min-height:260px; border-width:0 0 3px}
   .sustentabilidad > div:last-child{padding:56px 24px}
 }
 
-@media(min-width:860px){
-  .portada-hero{min-height:760px}
-  .espacio-foto{height:360px; min-height:0}
-  .sabor-card-destacada .espacio-foto{height:748px}
-}
-
 /* Arquitectura comercial indicada para esta iteracion. */
-.titulo-arquitectura{font-size:clamp(2.7rem,6vw,5rem); line-height:.92}
-.titulo-arquitectura em{font-size:.62em; line-height:1.02; margin-top:12px}
+
 .btn-secundario{
   background:var(--blanco); color:var(--verde-osc);
   border:2px solid var(--verde-osc); box-shadow:none;
 }
 .btn-secundario:hover,.btn-secundario:focus-visible{box-shadow:none; background:var(--crema)}
-.portada-frase{
-  max-width:34ch; margin:14px auto 0;
-  font-family:var(--font-display); font-size:1.15rem; font-style:italic;
-  color:var(--calafate);
-}
-.btn-inactivo{
-  background:var(--crema); color:var(--texto-sec); border:2px dashed var(--verde-osc);
-  box-shadow:none; cursor:not-allowed;
-}
 
-.arquitectura-bloque{border-bottom:3px solid var(--tinta)}
-.servicios-grid-tres{grid-template-columns:1fr}
-.servicios-grid-cuatro{grid-template-columns:1fr}
-.servicio-card p em{font-family:var(--font-display); font-size:1.08em}
-
-.unidades-negocio,
-.eventos-catering{
-  padding:64px max(24px, calc((100vw - var(--max-w)) / 2));
-  background:var(--blanco);
-}
-.unidades-cabecera,.eventos-cabecera{max-width:760px; margin-bottom:30px}
-.unidades-grid,.lineas-grid{
-  display:grid; grid-template-columns:1fr; border:2px solid var(--verde-osc);
-}
-.unidades-grid article,.lineas-grid article{padding:28px; min-height:240px}
-.unidades-grid article + article,.lineas-grid article + article{border-top:2px solid var(--verde-osc)}
-.unidades-grid h3,.lineas-grid h3,.empresas h3{
+.empresas h3{
   margin:8px 0 16px; font-family:var(--font-display); font-size:1.7rem; line-height:1.05;
 }
-.unidades-grid ul{margin:0; padding-left:20px; color:var(--texto-sec)}
-.unidad-num,.linea-etiqueta{
+
+.linea-etiqueta{
   margin:0; color:var(--calafate); font-weight:700; font-size:.75rem;
   letter-spacing:.12em; text-transform:uppercase;
 }
-.eventos-catering{background:var(--crema)}
-.lineas-grid{margin-bottom:28px; background:var(--blanco)}
-.lineas-grid p:last-child{color:var(--texto-sec)}
+
 .empresas{
   display:grid; grid-template-columns:1fr; padding:0; background:var(--blanco);
 }
-.espacio-empresas{
-  min-height:300px; display:grid; place-items:center;
-  color:rgba(62,71,54,.58); background:
-    linear-gradient(135deg, transparent 49.7%, rgba(83,96,57,.17) 50%, transparent 50.3%),
-    var(--blanco);
-  border-bottom:3px solid var(--verde-osc);
-  font-size:.7rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase;
-}
-.empresas-contenido{padding:56px 24px}
 
-.tienda-online{
-  padding:64px max(24px, calc((100vw - var(--max-w)) / 2));
-  background:var(--crema);
-}
-.tienda-intro{max-width:720px}
-.tienda-grid{display:grid; grid-template-columns:1fr; gap:0; border:2px solid var(--verde-osc)}
-.tienda-grid article{min-height:190px; padding:26px; border-bottom:2px solid var(--verde-osc)}
-.tienda-grid article:last-child{border-bottom:0}
-.tienda-grid article > span{
-  font-family:var(--font-display); font-style:italic; color:var(--calafate)
-}
-.tienda-grid h3{
-  margin:18px 0 8px; font-family:var(--font-display); font-size:1.45rem; line-height:1.05
-}
-.tienda-grid p{margin:0; color:var(--texto-sec)}
-.tienda-accion{display:grid; grid-template-columns:1fr; gap:20px; margin-top:28px; align-items:end}
-.espacio-tienda,.espacio-turismo{
+.espacio-tienda{
   min-height:240px; display:grid; place-items:center;
   color:rgba(62,71,54,.58); background:
     linear-gradient(135deg, transparent 49.7%, rgba(83,96,57,.17) 50%, transparent 50.3%),
@@ -1301,24 +876,12 @@ footer::before{display:none}
   border:2px solid var(--verde-osc);
   font-size:.7rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase;
 }
-.tienda-accion .btn{justify-self:start}
-
-.turismo{
-  display:grid; grid-template-columns:1fr; gap:0; padding:0;
-  background:var(--blanco);
-}
-.turismo > div:last-child{padding:64px 24px}
-.espacio-turismo{min-height:340px; border-width:0 0 3px}
-.lista-compromisos{margin:0 0 24px; padding:0; list-style:none; border-top:2px solid var(--verde-osc)}
-.lista-compromisos li{padding:14px 0; border-bottom:2px solid var(--verde-osc)}
 
 .sumate{
   display:block; max-width:none; margin:0;
-  padding:56px max(24px, calc((100vw - var(--max-w)) / 2));
+
 }
-.sumate-intro{margin-bottom:30px}
-.sumate-intro h3{font-size:2.2rem}
-.sumate-intro > p:last-child{color:var(--texto-sec); margin-bottom:0}
+
 .sumate-tabs{border:2px solid var(--verde-osc); background:var(--blanco)}
 .tab-lista{display:grid; grid-template-columns:1fr 1fr; border-bottom:2px solid var(--verde-osc)}
 .tab-lista button{
@@ -1343,29 +906,15 @@ footer::before{display:none}
   font-weight:700; cursor:not-allowed
 }
 @media(min-width:760px){
-  .servicios-grid-tres{grid-template-columns:repeat(3,1fr)}
-  .servicios-grid-cuatro{grid-template-columns:repeat(2,1fr)}
-  .unidades-grid,.lineas-grid{grid-template-columns:repeat(2,1fr)}
-  .unidades-grid article + article,.lineas-grid article + article{
-    border-top:0; border-left:2px solid var(--verde-osc)
-  }
-  .tienda-grid{grid-template-columns:repeat(2,1fr)}
-  .tienda-grid article{border-bottom:2px solid var(--verde-osc)}
-  .tienda-grid article:nth-child(odd){border-right:2px solid var(--verde-osc)}
-  .tienda-grid article:nth-last-child(-n+2){border-bottom:0}
-  .tienda-accion{grid-template-columns:1fr auto}
-  .turismo{grid-template-columns:minmax(300px,.9fr) minmax(380px,1.1fr)}
-  .espacio-turismo{min-height:480px; border-width:0 3px 0 0}
-  .turismo > div:last-child{padding:72px 56px}
+
   .formulario-maqueta{grid-template-columns:repeat(3,1fr)}
   .formulario-maqueta button{grid-column:1 / -1}
 }
 
 @media(min-width:960px){
-  .servicios-grid-cuatro{grid-template-columns:repeat(4,1fr)}
+
   .empresas{grid-template-columns:minmax(300px,.9fr) minmax(420px,1.1fr)}
-  .espacio-empresas{min-height:500px; border-bottom:0; border-right:3px solid var(--verde-osc)}
-  .empresas-contenido{padding:72px 56px}
+
 }
 
 @media(min-width:1181px){
@@ -1377,7 +926,7 @@ footer::before{display:none}
    Sumate mezclados) por bloques propios, cada uno con su <h2> y su
    ancla real -- ver template. Mismo patrón visual que el resto de
    .arquitectura-bloque: borde inferior sólido, fondo alternado. */
-.ubicacion,.contacto-seccion,.sumate,.arrepentimiento,.identificacion-legal{
+.ubicacion,.sumate,.arrepentimiento{
   padding:56px max(24px, calc((100vw - var(--max-w)) / 2));
 }
 .ubicacion{
@@ -1390,32 +939,11 @@ footer::before{display:none}
 .mapa-enlaces{display:flex; flex-wrap:wrap; gap:12px; margin-top:20px}
 .mapa-enlaces .btn{min-height:48px; padding:0 20px}
 
-.contacto-seccion{background:var(--blanco)}
-.contacto-canales{
-  display:grid; grid-template-columns:1fr; gap:2px; margin:24px 0;
-  border:2px solid var(--verde-osc); border-radius:var(--radius-md); overflow:hidden;
-}
-.contacto-item{
-  display:flex; flex-direction:column; gap:2px; padding:16px 20px;
-  background:var(--blanco); text-decoration:none;
-  border-bottom:1px solid var(--linea-suave);
-  transition:background .2s ease;
-}
-.contacto-item:last-child{border-bottom:0}
-.contacto-item:hover,.contacto-item:focus-visible{background:var(--crema)}
-.contacto-item .lista-etiqueta{
-  font-family:var(--font-subhead); font-weight:700; color:var(--verde);
-}
-.contacto-item .lista-detalle{color:var(--texto-sec); font-size:.92rem}
-
 .sumate{background:var(--crema)}
 .sumate-tabs{margin-top:24px}
 
-.arrepentimiento,.identificacion-legal{background:var(--blanco)}
-.texto-legal-nota{
-  color:var(--texto-sec); font-size:.92rem;
-  border-left:3px solid var(--calafate); padding-left:16px;
-}
+.arrepentimiento{background:var(--blanco)}
+
 .lista-legal{
   display:grid; grid-template-columns:1fr; gap:16px; margin:24px 0 0; padding:0;
 }
@@ -1430,16 +958,10 @@ footer::before{display:none}
 .lista-legal dd{margin:0; color:var(--tinta)}
 
 .privacidad-cierre{margin-top:40px}
-.pagina-privacidad .privacidad-intro,.pagina-privacidad .privacidad-seccion{
-  max-width:var(--max-w); margin:0 auto; padding:40px 24px;
-  border-bottom:1px solid var(--linea-suave);
-}
 
 @media(min-width:760px){
   .ubicacion{grid-template-columns:1fr 1fr; align-items:center}
-  .contacto-canales{grid-template-columns:repeat(3,1fr)}
-  .contacto-item{border-bottom:0}
-  .contacto-item + .contacto-item{border-left:1px solid var(--linea-suave)}
+
   .lista-legal{grid-template-columns:repeat(2,1fr)}
 }
 
@@ -1455,27 +977,10 @@ footer::before{display:none}
    esta línea); 92svh después -- la altura más chica que toma el
    viewport en mobile, nunca cambia mientras aparece/desaparece la
    barra de direcciones, así que el hero nunca se corta ni salta. */
-.portada-hero{min-height:min(820px, 92vh); min-height:min(820px, 92svh)}
-.portada-hero-velo{
-  background:linear-gradient(180deg, rgba(20,27,17,.28), rgba(20,27,17,.76));
-}
-.portada-hero-overlay{width:min(760px, calc(100% - 40px)); padding:96px 8px}
-.portada-hero-overlay .titulo-marca{
-  /* Tamaño decorativo limitado en píxeles: el control A++ agranda el
-     contenido, pero no convierte el logotipo en una franja más ancha
-     que el viewport a 320 px. */
-  font-size:clamp(48px, 15vw, 152px); line-height:.72; letter-spacing:.03em;
-}
-.portada-tagline{
-  max-width:24ch; margin:34px auto 36px;
-  font-family:var(--font-display); font-size:clamp(1.55rem, 4vw, 2.45rem);
-  font-style:italic; line-height:1.08; color:var(--blanco);
-}
-.portada-hero-overlay .cta-fila{gap:12px}
 
 .sobre-ameli{
   max-width:860px; min-height:0; padding:96px 24px;
-  border-bottom:0; text-align:center;
+  border-bottom:0;
 }
 .sobre-ameli .titulo-seccion{font-size:clamp(2.8rem, 7vw, 4.8rem)}
 /* text-wrap:pretty evita que la última línea de un párrafo o título
@@ -1502,9 +1007,9 @@ footer::before{display:none}
 .servicios{background:var(--crema); border-bottom:0}
 .servicios-inner{padding:88px 24px 96px}
 .seccion-cabecera{max-width:720px; margin-bottom:40px}
-.seccion-cabecera-centrada{margin-left:auto; margin-right:auto; text-align:center}
+.seccion-cabecera-centrada{margin-left:auto; margin-right:auto; }
 .seccion-cabecera-centrada .eyebrow{justify-content:center}
-.seccion-cabecera-centrada .texto-editorial{max-width:58ch; margin-left:auto; margin-right:auto}
+.seccion-cabecera-centrada .texto-editorial{max-width:58ch;  margin-right:auto}
 .servicios-rutas{display:grid; grid-template-columns:1fr; gap:16px}
 .servicios-rutas > *,.tienda-online > *,.sustentabilidad > *,.ubicacion.visitarnos > *{min-width:0}
 .servicio-ruta{
@@ -1605,14 +1110,7 @@ footer::before{display:none}
 }
 .visitarnos .ubicacion-contenido{padding:72px 24px}
 .visitarnos .ubicacion-direccion{font-size:clamp(1.9rem, 5vw, 2.7rem); max-width:16ch; margin-bottom:12px}
-.contacto-compacto{margin-top:38px; padding-top:28px; border-top:1px solid var(--linea)}
-.contacto-compacto .contacto-canales{
-  grid-template-columns:1fr; margin:12px 0 18px;
-  border:0; border-radius:0; gap:0;
-}
-.contacto-compacto .contacto-item{padding:14px 0; border-bottom:1px solid var(--linea-suave)}
-.contacto-compacto .contacto-item:hover,.contacto-compacto .contacto-item:focus-visible{padding-left:12px}
-.contacto-compacto .lista-detalle,.resenas a{overflow-wrap:anywhere; word-break:break-word}
+
 .mapa-enlaces > *{max-width:100%}
 
 /* Consultas como directorio editorial oscuro: inspirado en la jerarquía
@@ -1722,17 +1220,18 @@ a.consulta-ficha:hover,a.consulta-ficha:focus-visible{transform:translateX(12px)
 @media(max-width:620px){
   html,body,main,section,footer{width:100%; max-width:100%}
   body{overflow-x:hidden; overflow-wrap:anywhere}
-  .portada-hero-overlay .cta-fila,.tienda-acciones{display:grid; width:100%}
-  .portada-hero-overlay .btn,.tienda-acciones .btn{width:100%}
+  .tienda-acciones{display:grid; width:100%}
+  .tienda-acciones .btn{width:100%}
   .sustentabilidad,.ubicacion.visitarnos{
     width:100%; max-width:100%; grid-template-columns:minmax(0,1fr); overflow:hidden;
   }
-  .sustentabilidad > *,.ubicacion.visitarnos > *,
-  .ubicacion-contenido,.mapa-enlaces,.contacto-compacto,
-  .contacto-canales,.contacto-item,.resenas{
+  .sustentabilidad > *,
+.ubicacion.visitarnos > *,
+.ubicacion-contenido,
+.mapa-enlaces{
     width:100%; max-width:100%; min-width:0;
   }
-  .mapa-enlaces .btn,.resenas a{white-space:normal}
+  .mapa-enlaces .btn{white-space:normal}
   .footer-interior{flex-direction:column; align-items:flex-start}
   .enlaces-footer{justify-content:flex-start}
   .header-acciones{gap:6px}
@@ -1930,14 +1429,6 @@ main{counter-reset:seccion}
 
 /* Sello: firma de marca, usado una sola vez y chico (inspirado en el hanko).
    Es decorativo: no lleva texto que leer. */
-.sello{
-  display:inline-grid; place-items:center; width:48px; height:48px; margin-top:20px;
-  background:var(--calafate); color:var(--blanco);
-  font-family:var(--font-display); font-weight:600; font-size:1.7rem; line-height:1;
-  border-radius:4px; transform:rotate(-4deg);
-  box-shadow:inset 0 0 0 2px rgba(255,253,247,.4);
-}
-@media (min-width:900px){ .sobre-ameli .sello{grid-column:2; justify-self:start} }
 
 /* ==================================================================
    CAMPAÑA vigente (tipo "campana" de la hoja Calendario)
@@ -1970,7 +1461,6 @@ main{counter-reset:seccion}
 .campana .btn.campana-cta{background:var(--salvia); color:var(--verde-osc)}
 .campana .btn.campana-cta:hover,.campana .btn.campana-cta:focus-visible{background:var(--blanco)}
 
-
 /* ==================================================================
    DISEÑO COMBINADO "capítulos" (2026-10-14)
    Todo cuelga de html[data-estilo="capitulos"]: sin ese atributo en el <html> el
@@ -1982,7 +1472,7 @@ main{counter-reset:seccion}
    Lo de Amelí no cambia: paleta, logotipo, Cormorant + Karla, formas redondeadas,
    curvas de nivel, campaña y todo el funcionamiento.
    ================================================================== */
-.barra-pedido,.sticker{display:none}
+.barra-pedido{display:none}
 
 /* 1. Encabezado mínimo: ☰ y Aa a la izquierda, logotipo al centro, Menú (acento) a la derecha. */
 html[data-estilo="capitulos"] .site-header-fila{
@@ -2019,36 +1509,9 @@ html[data-estilo="capitulos"] .logo-sub{display:none}
 }
 
 /* 2. Portada: pantalla completa, el nombre grande abajo a la izquierda y dos leyendas tipo sticker. */
-html[data-estilo="capitulos"]{--alto-encabezado:72px; --alto-barra:46px}
-html[data-estilo="capitulos"] .portada-hero{
-  min-height:100vh; min-height:calc(100svh - var(--alto-encabezado) - var(--alto-barra));
-  flex-direction:column; align-items:stretch; justify-content:flex-end;
-}
-html[data-estilo="capitulos"] .portada-hero-velo{
-  background:linear-gradient(180deg, rgba(20,27,17,.18) 0%, rgba(20,27,17,.08) 38%, rgba(20,27,17,.82) 100%);
-}
-html[data-estilo="capitulos"] .portada-hero-overlay{
-  width:100%; max-width:none; margin:0; padding:0 24px clamp(28px,5vw,56px); text-align:left;
-}
-html[data-estilo="capitulos"] .portada-emblema,
-html[data-estilo="capitulos"] .portada-hero-overlay .eyebrow-tag{display:none}
-html[data-estilo="capitulos"] .portada-hero-overlay .titulo-marca{
-  font-size:clamp(4.4rem, 20vw, 12rem); line-height:.8; letter-spacing:.01em; margin:0;
-}
-html[data-estilo="capitulos"] .portada-tagline{text-align:left; margin:16px 0 24px; font-size:clamp(1.15rem,2.8vw,1.5rem)}
-html[data-estilo="capitulos"] .portada-hero-overlay .cta-fila{justify-content:flex-start; gap:12px}
-html[data-estilo="capitulos"] .portada-hero-overlay .btn-principal{background:var(--salvia); color:var(--verde-osc)}
-html[data-estilo="capitulos"] .portada-hero-overlay .btn-principal:focus-visible{background:var(--blanco)}
-@media (hover:hover) and (pointer:fine){ html[data-estilo="capitulos"] .portada-hero-overlay .btn-principal:hover{background:var(--blanco)} }
+html[data-estilo="capitulos"]{--alto-barra:46px}
+
 /* leyendas con el lugar sobre la foto */
-html[data-estilo="capitulos"] .sticker{
-  display:block; position:absolute; z-index:3; margin:0; padding:7px 12px;
-  font-family:var(--font-subhead); font-weight:700; font-size:.66rem; letter-spacing:.16em; text-transform:uppercase;
-  color:var(--blanco); background:rgba(20,27,17,.66); border:1px solid rgba(255,253,247,.6); border-radius:999px;
-}
-html[data-estilo="capitulos"] .sticker-lugar{top:30px; left:32px}
-html[data-estilo="capitulos"] .sticker-coord{top:30px; right:32px; display:none}
-@media (min-width:520px){ html[data-estilo="capitulos"] .sticker-coord{display:block} }
 
 /* 4. Capítulos: títulos grandes, fondos que alternan claro y oscuro con curvas de nivel. */
 html[data-estilo="capitulos"] .titulo-seccion{
@@ -2101,7 +1564,7 @@ html[data-estilo="capitulos"] .barra-pedido{
   transition:background-color 200ms ease, color 200ms ease;
 }
 html[data-estilo="capitulos"] .barra-pedido:active{background:var(--verde); transition-duration:80ms}
-html[data-estilo="capitulos"] .barra-pedido:focus-visible{background:var(--salvia); color:var(--verde-osc)}
+
 @media (hover:hover) and (pointer:fine){ html[data-estilo="capitulos"] .barra-pedido:hover{background:var(--salvia); color:var(--verde-osc)} }
 
 /* ==================================================================
@@ -2116,7 +1579,7 @@ html[data-estilo="capitulos"] .barra-pedido:focus-visible{background:var(--salvi
 footer a:focus-visible,footer button:focus-visible,
 html[data-estilo="capitulos"] .coleccion-tes a:focus-visible,
 html[data-estilo="capitulos"] .coleccion-tes [tabindex]:focus-visible{outline-color:var(--salvia)}
-.portada-hero a:focus-visible{outline-color:var(--blanco)}
+
 html[data-estilo="capitulos"] .barra-pedido:focus-visible{
   outline:3px solid var(--salvia); outline-offset:-6px; background:var(--verde-osc); color:var(--salvia);
 }

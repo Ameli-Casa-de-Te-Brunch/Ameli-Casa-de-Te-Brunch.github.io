@@ -1,0 +1,72 @@
+/* Identidad 2026 en el menú — "el sello como firma" (vista previa local).
+   Mismo papel, tinta y sellos que la portada. El menú es una herramienta de mesa:
+   fondos claros, texto oscuro y las fotos chicas; el sello no estorba la lectura.
+   Los temas por fecha (temas.css) se cargan después y siguen mandando en color.
+   El alto contraste no se toca. */
+
+.sello-id{display:block; overflow:visible; height:auto; flex:none}
+.sello-cabecera{width:26px}
+.sello-pie{width:112px; margin:0 auto 14px}
+.hero-sello{display:none}
+
+html[data-estilo="capitulos"]:not([data-contraste="alto"]){
+  --footer-bg:#1E2A1B;
+  --navcat-bg:rgba(241,230,208,.95);
+}
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) body{background:var(--crema) url('../img/papel.webp'); color:var(--verde-osc)}
+
+/* Encabezado de papel */
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .topbar{background:transparent; border-bottom:1px solid rgba(30,42,27,.18)}
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .topbar::before{display:none}
+html[data-estilo="capitulos"] .marca-top a{display:inline-flex; align-items:center; gap:7px; white-space:nowrap}
+html[data-estilo="capitulos"] .marca-top .sello-cabecera{rotate:-5deg}
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .marca-top{color:var(--verde-osc)}
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .topbar-ctrl .langs-btn,
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .topbar-ctrl .a11y-btn{color:var(--verde-osc); border-color:rgba(30,42,27,.45)}
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .header-menu{background:var(--verde-osc); color:var(--crema)}
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .topbar a:focus-visible,
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .topbar button:focus-visible{outline-color:var(--marron)}
+@media (max-width:420px){ html[data-estilo="capitulos"] .marca-top .sello-cabecera{display:none} }
+
+/* Foto como lámina pegada, sellada. Más baja que antes: primero la carta. */
+html[data-estilo="capitulos"] .hero-foto{position:relative; width:auto; max-width:560px; height:230px; margin:16px auto 0; overflow:visible}
+html[data-estilo="capitulos"] .hero-foto .hero-foto-contenido{position:absolute; left:16px; top:0; width:calc(100% - 32px); height:100%; object-fit:cover; border:7px solid var(--blanco); border-radius:3px; box-shadow:0 16px 26px -18px rgba(30,42,27,.55)}
+html[data-estilo="capitulos"] .hero-foto .marco-precision,
+html[data-estilo="capitulos"] .hero-foto .sticker{display:none}
+html[data-estilo="capitulos"] .hero-sello{display:block; position:absolute; z-index:2; right:8px; bottom:-30px; width:96px; aspect-ratio:1; padding:4px; border-radius:50%; background:var(--blanco); box-shadow:0 6px 14px -8px rgba(30,42,27,.55); rotate:-8deg}
+html[data-estilo="capitulos"] .hero-sello .sello-id{width:100%}
+@media (min-width:900px){ html[data-estilo="capitulos"] .hero-foto{max-width:760px; height:340px} html[data-estilo="capitulos"] .hero-sello{width:128px; right:-24px} }
+
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .topbar-info{background:transparent; box-shadow:none; clip-path:none; border:0; padding-top:38px}
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .topbar-info::before{display:none}
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .estado{background:var(--blanco)}
+
+html[data-estilo="capitulos"] .hero-texto .pregunta{text-wrap:balance}
+
+/* Destacados: kraft, el material de la casa, en lugar del capítulo oscuro */
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .destacados{background:#C6A57B url('../img/papel.webp'); color:var(--verde-osc); box-shadow:0 0 0 100vmax #C6A57B}
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .destacados::before{display:none}
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .destacados h2,
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .destacados .car-indicador,
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .destacados .car-auto{color:var(--verde-osc)}
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .destacados a:focus-visible,
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .destacados button:focus-visible{outline-color:var(--verde-osc)}
+html[data-estilo="capitulos"] .destacados .eyebrow{display:none}
+
+/* Tarjetas como etiquetas: papel claro, filete verde, esquina casi recta */
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .dcard,
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .prod .prod-inner{background:#FDF5EC; border:1px solid rgba(30,42,27,.55); border-radius:3px}
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .dcard h3,
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .prod h3{color:var(--verde-osc)}
+html[data-estilo="capitulos"] .prod.destacado-cat .prod-inner{box-shadow:inset 0 0 0 4px #FDF5EC, inset 0 0 0 5px rgba(30,42,27,.45); padding:6px}
+html[data-estilo="capitulos"] .dcard h3{font-size:calc(23px * var(--afs,1))}
+
+/* Categorías y títulos de sección: el doble filete del sello de lote */
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .navcat a{background:transparent; border:1px solid rgba(30,42,27,.4); border-radius:3px}
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .navcat a.actual{background:var(--verde-osc); border-color:var(--verde-osc); color:var(--crema)}
+html[data-estilo="capitulos"] section.cat header{border-bottom:3px double var(--verde-osc); padding-bottom:10px; margin-bottom:18px}
+
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .buscador{background:#FDF5EC; border-color:rgba(30,42,27,.45)}
+
+/* Pie con el sello */
+html[data-estilo="capitulos"] footer svg.sello-pie{position:static}

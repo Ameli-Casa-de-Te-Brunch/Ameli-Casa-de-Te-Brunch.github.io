@@ -103,3 +103,7 @@ jobs:
       # ver informe de unificación.
       - name: Build unificado local (solo para probar que no rompe, nunca se publica)
         run: python build_unificado.py
+      # Abre el sitio recién armado en el Chrome del runner: falla si una pantalla
+      # se corre de costado, falta un archivo o el menú no dibuja los productos.
+      - name: Revisar pantallas en un navegador
+        run: python herramientas/revisar_pantallas.py

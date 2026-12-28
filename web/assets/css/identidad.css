@@ -1,0 +1,187 @@
+/* Identidad 2026 — "el sello como firma" (vista previa local).
+   Papel, tinta verde cordillera, calafate solo como tinta de sello, kraft como
+   material. Un sello protagonista por tramo; el resto, quieto. */
+
+html[data-estilo="capitulos"]:not([data-contraste="alto"]){
+  --blanco:#FBF5E8;
+  --kraft:#C6A57B;
+}
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) body{background:var(--crema) url('../img/papel.webp'); color:var(--verde-osc)}
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .sello-id{display:block; overflow:visible; height:auto; flex:none}
+
+/* Encabezado: papel en lugar de barra verde */
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .site-header{background:var(--crema) url('../img/papel.webp'); border-bottom:1px solid rgba(30,42,27,.16); box-shadow:none}
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .site-header .logo-enlace,
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .site-header .logo-tipografico{color:var(--verde-osc)}
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .site-header .logo-tipografico{display:inline-flex; align-items:center; gap:8px}
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .site-header .logo-sub{display:none}
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .sello-cabecera{width:30px; rotate:-5deg}
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .site-header .nav-btn,
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .site-header .a11y-btn{color:var(--verde-osc); border-color:rgba(30,42,27,.45); background:transparent}
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .site-header .header-menu{background:var(--verde-osc); color:var(--crema)}
+
+/* Portada: la frase sobre el papel y la foto como una lámina pegada, sellada */
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .hero-id{display:block; min-height:0; padding:36px 20px 56px; position:relative; overflow-x:clip; background:transparent; color:var(--verde-osc)}
+.hero-id-texto{max-width:34rem}
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .hero-id-frase{font-family:var(--font-display); font-weight:500; font-size:calc(clamp(2.9rem,13.2vw,5.4rem) * var(--afs)); line-height:.94; letter-spacing:-.022em; margin:0; color:var(--verde-osc); text-align:left; text-wrap:balance}
+.hero-id-frase em{display:block; font-weight:400}
+.hero-id-bajada{font-size:calc(1.02rem * var(--afs)); margin:18px 0 22px; color:var(--texto-sec)}
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .hero-id .cta-fila{display:flex; flex-wrap:wrap; align-items:center; justify-content:flex-start; gap:8px 22px; margin:0}
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .hero-id .btn-principal{background:var(--verde-osc); color:var(--crema); border-color:var(--verde-osc)}
+.hero-id-enlace{color:var(--verde-osc); font-weight:700; text-underline-offset:5px; min-height:44px; display:inline-flex; align-items:center}
+.hero-id-marco{position:relative; margin-top:30px}
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .hero-id-foto{display:block; width:100%; height:auto; aspect-ratio:4/5; object-fit:cover; object-position:50% 50%; border:8px solid var(--blanco); border-radius:3px; box-shadow:0 1px 1px rgba(30,42,27,.18),0 18px 30px -18px rgba(30,42,27,.45)}
+.hero-id-sello{position:absolute; right:-6px; bottom:-38px; width:132px; aspect-ratio:1; padding:5px; border-radius:50%; background:var(--blanco); box-shadow:0 6px 16px -8px rgba(30,42,27,.5); rotate:-8deg; animation:sellar .42s var(--ease-out) .35s both}
+.hero-id-sello .sello-id{width:100%}
+@keyframes sellar{from{opacity:0; scale:1.35}to{opacity:1; scale:1}}
+html[data-movimiento="reducido"] .hero-id-sello{animation:none}
+@media (prefers-reduced-motion:reduce){.hero-id-sello{animation:none}}
+
+@media (min-width:900px){
+  html[data-estilo="capitulos"]:not([data-contraste="alto"]) .hero-id{display:grid; grid-template-columns:minmax(0,5fr) minmax(0,6fr); align-items:center; gap:56px; max-width:var(--max-w); margin:0 auto; padding:64px 32px 90px}
+  .hero-id-marco{margin-top:0}
+  html[data-estilo="capitulos"]:not([data-contraste="alto"]) .hero-id-foto{aspect-ratio:5/5}
+  html[data-estilo="capitulos"]:not([data-contraste="alto"]) .hero-id-frase{font-size:calc(clamp(3.6rem,6vw,5.4rem) * var(--afs))}
+  .hero-id-sello{width:168px; left:-70px; right:auto; bottom:-30px}
+}
+
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .portada-franja{background:transparent; color:var(--verde-osc); border-block:1px solid rgba(30,42,27,.18)}
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .portada-franja .ficha-tecnica{display:none}
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .portada-franja .horario-detalle{color:var(--verde-osc)}
+
+/* Sin leyendas numeradas encima de cada título: el título alcanza */
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) main .eyebrow-editorial,
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) main .eyebrow{display:none}
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .titulo-seccion{font-weight:500; line-height:.98; letter-spacing:-.018em}
+
+/* Historia */
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .sobre-ameli{position:relative; background:transparent}
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .sobre-ameli .titulo-seccion + .sobre-texto > p:first-child{font-family:var(--font-display); font-size:calc(1.6rem * var(--afs)); line-height:1.25; color:var(--verde-osc)}
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .sello-altura{width:128px; margin:22px 0 0 auto; rotate:-7deg}
+
+/* Colección de tés: kraft + etiquetas de lote */
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .coleccion-tes{background:var(--kraft) url('../img/papel.webp'); color:var(--verde-osc); box-shadow:0 0 0 100vmax var(--kraft); clip-path:inset(0 -100vmax)}
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .coleccion-tes::before{display:none}
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .coleccion-tes .titulo-seccion,
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .coleccion-tes .texto-editorial{color:var(--verde-osc)}
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .sello-hecho{width:150px; margin:14px auto 0; rotate:-4deg}
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .te-card{position:relative; background:var(--blanco); color:var(--verde-osc); border:2px solid var(--verde-osc); border-radius:3px; box-shadow:inset 0 0 0 4px var(--blanco),inset 0 0 0 5px var(--verde-osc); padding:30px 22px 26px; text-align:center}
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .te-card::before,
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .te-card::after,
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .te-card .te-muestra,
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .te-card .linea-etiqueta{display:none}
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .te-card h3{font-size:calc(2rem * var(--afs)); text-transform:uppercase; letter-spacing:.04em; line-height:1; margin:0 0 14px; padding-bottom:14px; border-bottom:1px solid var(--verde-osc); color:var(--verde-osc)}
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .te-card p{color:var(--texto-sec)}
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .coleccion-tes .btn-secundario{background:var(--verde-osc); color:var(--crema); border-color:var(--verde-osc)}
+
+/* Franja con frase */
+.franja-frase{background:var(--verde-osc); color:var(--crema); padding:72px 24px 56px; text-align:left}
+.franja-frase p{font-family:var(--font-display); font-weight:500; font-size:calc(clamp(2.5rem,11vw,4.8rem) * var(--afs)); line-height:.98; letter-spacing:-.02em; margin:0 auto; max-width:14ch}
+.franja-frase em{display:block; font-weight:400}
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .sello-franja{width:64px; margin:28px 0 0 auto; rotate:6deg}
+@media (min-width:900px){ .franja-frase{text-align:center; padding:120px 32px 88px} html[data-estilo="capitulos"]:not([data-contraste="alto"]) .sello-franja{margin:36px auto 0} }
+
+/* Pie */
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) footer{background:var(--verde-osc) !important}
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .sello-pie{width:120px; margin:0 0 18px; rotate:5deg}
+
+/* Consultas: verde de la casa en lugar de negro */
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .consultas-directorio{background:var(--verde-osc); box-shadow:0 0 0 100vmax var(--verde-osc); clip-path:inset(0 -100vmax)}
+
+/* Tamaño de los sellos y de la portada también en alto contraste */
+.sello-id{display:block; overflow:visible; height:auto; flex:none}
+.sello-cabecera{width:30px}
+.sello-altura{width:128px; margin:22px 0 0 auto}
+.sello-hecho{width:150px; margin:14px auto 0}
+.sello-franja{width:64px; margin:28px 0 0 auto}
+.sello-pie{width:120px; margin:0 0 18px}
+.sello-llevar{width:170px; margin:22px 0 4px}
+html[data-contraste="alto"] .site-header .logo-tipografico{display:inline-flex; align-items:center; gap:8px}
+html[data-contraste="alto"] .hero-id{display:block; padding:32px 20px 56px}
+html[data-contraste="alto"] .hero-id-foto{width:100%; height:auto; aspect-ratio:4/5; object-fit:cover}
+
+/* ================= Segunda pasada: resto de la portada ================= */
+
+/* Experiencias: tres renglones de carta en lugar de tres tarjetas altas */
+html[data-estilo="capitulos"] .servicios{background:transparent}
+html[data-estilo="capitulos"] .servicios-rutas{display:block; max-width:760px; margin:28px auto; border-top:3px double var(--verde-osc)}
+html[data-estilo="capitulos"] .servicio-ruta{background:transparent; border:0; border-bottom:1px solid var(--verde-osc); border-radius:0; box-shadow:none; padding:22px 0; min-height:0; color:var(--verde-osc); text-align:left}
+html[data-estilo="capitulos"] .servicio-ruta::before,
+html[data-estilo="capitulos"] .servicio-ruta::after,
+html[data-estilo="capitulos"] .servicio-ruta-num,
+html[data-estilo="capitulos"] .servicio-ruta .linea-etiqueta,
+html[data-estilo="capitulos"] .servicio-categorias{display:none}
+html[data-estilo="capitulos"] .servicio-ruta h3{font-family:var(--font-display); font-weight:600; font-size:calc(1.65rem * var(--afs)); line-height:1.05; margin:0 0 6px; color:var(--verde-osc)}
+html[data-estilo="capitulos"] .servicio-ruta p{margin:0; color:var(--texto-sec)}
+
+/* Carta y pedidos: la foto como lámina, sin adornos encima */
+html[data-estilo="capitulos"] .tienda-online{background:transparent}
+html[data-estilo="capitulos"] .marco-foto .marco-precision,
+html[data-estilo="capitulos"] .marco-foto .ficha-tecnica,
+html[data-estilo="capitulos"] .titulo-superpuesto{display:none}
+html[data-estilo="capitulos"] .marco-foto{background:transparent; min-height:0; height:auto; aspect-ratio:4/5; width:100%; border:8px solid var(--blanco); border-radius:3px; box-shadow:0 18px 30px -18px rgba(30,42,27,.45); overflow:hidden; align-self:center}
+html[data-estilo="capitulos"] .espacio-tienda{object-fit:cover; border-radius:0}
+html[data-estilo="capitulos"] .tienda-opciones{display:block; margin:24px 0; border-top:3px double var(--verde-osc)}
+html[data-estilo="capitulos"] .tienda-opciones article{background:transparent; border:0; border-bottom:1px solid var(--verde-osc); border-radius:0; box-shadow:none; padding:18px 0; min-height:0}
+html[data-estilo="capitulos"] .tienda-opciones .linea-etiqueta{display:none}
+html[data-estilo="capitulos"] .tienda-opciones h3{font-family:var(--font-display); font-weight:600; font-size:calc(1.5rem * var(--afs)); margin:0 0 4px; color:var(--verde-osc)}
+html[data-estilo="capitulos"] .tienda-opciones p{margin:0; color:var(--texto-sec)}
+
+/* Preguntas */
+html[data-estilo="capitulos"] .preguntas-frecuentes{background:transparent}
+html[data-estilo="capitulos"] .faq-lista{border-top:3px double var(--verde-osc)}
+html[data-estilo="capitulos"] .faq-lista details{background:transparent; border:0; border-bottom:1px solid var(--verde-osc); border-radius:0; box-shadow:none}
+html[data-estilo="capitulos"] .faq-lista summary{font-family:var(--font-display); font-weight:600; font-size:calc(1.3rem * var(--afs)); line-height:1.15; color:var(--verde-osc)}
+
+/* Visitarnos: el sello "Para llevar" reemplaza al cuadro decorativo */
+html[data-estilo="capitulos"] .marco-ubicacion{display:none}
+html[data-estilo="capitulos"] .visitarnos{display:block; max-width:760px; margin-inline:auto; background:transparent}
+html[data-estilo="capitulos"] .visitarnos .ubicacion-contenido{background:transparent; padding-inline:0}
+html[data-estilo="capitulos"] .visitarnos .btn-claro{background:transparent; color:var(--verde-osc); border:1.5px solid var(--verde-osc)}
+html[data-estilo="capitulos"] .sello-llevar{rotate:-5deg}
+
+/* Consultas: renglones en lugar de fichas altas */
+html[data-estilo="capitulos"] .consulta-ficha{min-height:0; padding:18px 0}
+
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .servicios,
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .servicios::before{background-image:none}
+
+html[data-estilo="capitulos"] .servicio-ruta h3,
+html[data-estilo="capitulos"] .tienda-opciones h3{max-width:none; text-wrap:balance}
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .tienda-online h2,
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .tienda-online .texto-editorial{color:var(--verde-osc)}
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .tienda-acciones .btn-principal{background:var(--verde-osc); color:var(--crema); border-color:var(--verde-osc)}
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .tienda-acciones .btn-secundario{background:transparent; color:var(--verde-osc); border:1.5px solid var(--verde-osc)}
+html[data-estilo="capitulos"] .visitarnos .ubicacion-contenido{padding:56px 20px}
+
+/* Pantallas angostas: sin el sello del encabezado, el botón Menú no baja de renglón */
+html[data-estilo="capitulos"] .site-header .sello-cabecera.sello-id{display:block}
+@media (max-width:359px){ html[data-estilo="capitulos"] .site-header .sello-cabecera.sello-id{display:none} }
+html[data-contraste="alto"] .hero-id{overflow-x:clip}
+
+/* Lugares para fotos: lámina enmarcada; el recuadro punteado solo existe en la vista previa */
+html[data-estilo="capitulos"] .foto-lugar{display:block; box-sizing:border-box; width:calc(100% - 40px); margin:28px auto; max-width:760px; grid-column:1/-1}
+html[data-estilo="capitulos"] .foto-lugar img{display:block; width:100%; height:100%; object-fit:cover}
+html[data-estilo="capitulos"] section > .foto-lugar{margin-top:32px}
+html[data-estilo="capitulos"] figure.foto-lugar{border:8px solid var(--blanco); border-radius:3px; box-shadow:0 18px 30px -18px rgba(30,42,27,.45); overflow:hidden}
+html[data-estilo="capitulos"] .foto-vertical{aspect-ratio:4/5; max-width:480px}
+html[data-estilo="capitulos"] .foto-apaisada{aspect-ratio:4/3}
+html[data-estilo="capitulos"] .foto-par{display:flex; gap:12px; box-sizing:border-box; max-width:800px; margin:28px auto; padding:0 20px}
+html[data-estilo="capitulos"] .foto-par .foto-lugar{flex:1; width:auto; min-width:0; margin:0}
+@media (max-width:599px){ html[data-estilo="capitulos"] .foto-par figure.foto-lugar{border-width:5px} }
+html[data-estilo="capitulos"] .foto-panorama{aspect-ratio:2/1; max-width:1100px}
+html[data-estilo="capitulos"] .foto-hueco{display:grid; place-items:center; padding:20px; text-align:center; border:2px dashed currentColor; border-radius:3px; opacity:.55}
+html[data-estilo="capitulos"] .foto-hueco p{margin:0; font-family:var(--font-display); font-style:italic; font-size:calc(1.3rem * var(--afs))}
+html[data-estilo="capitulos"] .ubicacion-contenido .foto-lugar{width:100%; margin:24px 0}
+
+/* En pantalla ancha las fotos acompañan al texto. La última fila flexible evita que una foto alta separe los párrafos. */
+@media (min-width:900px){
+  html[data-estilo="capitulos"] .sobre-ameli{grid-template-rows:auto auto 1fr}
+  html[data-estilo="capitulos"] .sobre-ameli .titulo-seccion{position:static; grid-row:2}
+  html[data-estilo="capitulos"] .sobre-ameli > .foto-lugar{grid-column:1; grid-row:3; align-self:start; width:100%; max-width:440px; margin:32px 0 0}
+  html[data-estilo="capitulos"] .sobre-texto{grid-column:2; grid-row:2 / 4; align-self:start}
+  html[data-estilo="capitulos"] .visitarnos{max-width:1100px}
+  html[data-estilo="capitulos"] .visitarnos .ubicacion-contenido{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,440px); grid-template-rows:repeat(6, max-content) 1fr; column-gap:64px; justify-items:start}
+  html[data-estilo="capitulos"] .visitarnos .ubicacion-contenido > *{grid-column:1}
+  html[data-estilo="capitulos"] .visitarnos .ubicacion-contenido > .foto-lugar{grid-column:2; grid-row:1 / 8; align-self:start; margin:0}
+}
