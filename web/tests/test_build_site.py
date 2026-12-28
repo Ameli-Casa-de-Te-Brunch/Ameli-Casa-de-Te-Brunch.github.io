@@ -405,7 +405,8 @@ class SandboxConstruirTestCase(unittest.TestCase):
                      self.sandbox / "templates" / "404.template.html")
         for sub in ("css", "js", "fonts", "img"):
             origen = self._rutas_originales["ASSETS_SRC"] / sub
-            for archivo in origen.iterdir():
+            # lo compartido vive en comun/: una subcarpeta propia puede no existir
+            for archivo in (origen.iterdir() if origen.is_dir() else ()):
                 if archivo.is_file():
                     shutil.copy2(archivo, self.sandbox / "assets" / sub / archivo.name)
 
