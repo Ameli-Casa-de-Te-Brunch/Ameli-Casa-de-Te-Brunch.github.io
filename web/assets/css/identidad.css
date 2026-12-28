@@ -185,3 +185,30 @@ html[data-estilo="capitulos"] .ubicacion-contenido .foto-lugar{width:100%; margi
   html[data-estilo="capitulos"] .visitarnos .ubicacion-contenido > *{grid-column:1}
   html[data-estilo="capitulos"] .visitarnos .ubicacion-contenido > .foto-lugar{grid-column:2; grid-row:1 / 8; align-self:start; margin:0}
 }
+
+/* Acabado (2026-12-28): en computadora todas las secciones arrancan en la misma línea
+   (la del contenedor de 1160 px), los teses alinean título y carrusel, y el botón de
+   experiencias usa el verde de la identidad. */
+::selection{background:#C6A57B; color:#1E2A1B}
+input,textarea{caret-color:#8B2F2F}
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .servicios .btn-principal{background:var(--verde-osc); color:var(--crema)}
+@media (min-width:900px){
+  html[data-estilo="capitulos"]:not([data-contraste="alto"]) .hero-id{padding-inline:24px}
+  html[data-estilo="capitulos"] .coleccion-tes .seccion-cabecera-centrada{max-width:none}
+  html[data-estilo="capitulos"] .servicios-inner{max-width:808px}
+  html[data-estilo="capitulos"] .servicios .seccion-cabecera-centrada{max-width:none}
+  html[data-estilo="capitulos"] .tienda-online{padding-inline:max(0px, calc((100% - 1160px) / 2))}
+  html[data-estilo="capitulos"] .tienda-online .tienda-contenido{padding-inline:24px 48px}
+  html[data-estilo="capitulos"] .preguntas-frecuentes,
+  html[data-estilo="capitulos"] .consultas-directorio{padding-inline:max(24px, calc((100% - 1112px) / 2))}
+  html[data-estilo="capitulos"] .visitarnos{max-width:1160px}
+  html[data-estilo="capitulos"] .visitarnos .ubicacion-contenido{padding-inline:24px}
+  html[data-estilo="capitulos"] .footer-interior{padding-inline:24px}
+}
+
+/* Sobre el kraft, el salvia casi no se ve (1,5:1): barra del carrusel y foco en verde oscuro.
+   El sello "Hecho acá" acompaña al título, que va alineado a la izquierda. */
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .sello-hecho{margin:14px 0 0}
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .coleccion-tes .tes-rail{scrollbar-color:#1E2A1B transparent}
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .coleccion-tes a:focus-visible,
+html[data-estilo="capitulos"]:not([data-contraste="alto"]) .coleccion-tes [tabindex]:focus-visible{outline-color:#1E2A1B}

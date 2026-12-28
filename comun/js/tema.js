@@ -55,3 +55,6 @@
   }
   if (tema) document.documentElement.setAttribute('data-tema', tema);
 })();
+
+/* Safari en iPhone solo pinta :active si hay un oyente táctil en el documento. */
+document.addEventListener('touchstart', function () {}, {passive: true});
