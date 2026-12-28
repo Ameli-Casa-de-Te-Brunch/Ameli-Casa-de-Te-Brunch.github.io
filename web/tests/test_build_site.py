@@ -405,7 +405,8 @@ class SandboxConstruirTestCase(unittest.TestCase):
                      self.sandbox / "templates" / "404.template.html")
         for sub in ("css", "js", "fonts", "img"):
             origen = self._rutas_originales["ASSETS_SRC"] / sub
-            for archivo in origen.iterdir():
+            # lo compartido vive en comun/: una subcarpeta propia puede no existir
+            for archivo in (origen.iterdir() if origen.is_dir() else ()):
                 if archivo.is_file():
                     shutil.copy2(archivo, self.sandbox / "assets" / sub / archivo.name)
 
@@ -1179,7 +1180,7 @@ class TestConstruirPreviewYProduccion(SandboxConstruirTestCase):
         build_site.construir(produccion=False)
         contenido = (build_site.DIST_PATH / "index.html").read_text(encoding="utf-8")
         imgs = re.findall(r'<img\b[^>]*>', contenido)
-        for clase in ("portada-hero-fondo", "espacio-tienda"):
+        for clase in ("hero-id-foto", "espacio-tienda"):
             etiquetas = [img for img in imgs if f'class="{clase}"' in img]
             self.assertEqual(len(etiquetas), 1, f"tiene que haber exactamente un <img> con la clase {clase}")
             etiqueta = etiquetas[0]
@@ -1191,7 +1192,7 @@ class TestConstruirPreviewYProduccion(SandboxConstruirTestCase):
             self.assertIn(".webp", etiqueta)
             for ruta in re.findall(r'assets/img/[\w.-]+\.webp', etiqueta):
                 self.assertTrue((build_site.DIST_PATH / ruta).exists(), f"{ruta} no existe en dist/")
-        portada = next(i for i in imgs if "portada-hero-fondo" in i)
+        portada = next(i for i in imgs if "hero-id-foto" in i)
         self.assertIn('loading="eager"', portada)
         self.assertIn('fetchpriority="high"', portada)
         tienda = next(i for i in imgs if "espacio-tienda" in i)
@@ -1275,12 +1276,32 @@ class TestConstruirPreviewYProduccion(SandboxConstruirTestCase):
         finally:
             build_site.MENU_DATA_PATH = original
 
+    def test_la_banda_de_la_frase_esta_en_la_pagina_y_no_en_el_menu_de_navegacion(self):
+        self.escribir_config(config_valido(presentacion_sobre_ameli="Primer párrafo."))
+        build_site.construir(produccion=False)
+        contenido = (build_site.DIST_PATH / "index.html").read_text(encoding="utf-8")
+        navegacion = contenido[contenido.index('id="navPanel"'):contenido.index("</dialog>")]
+        self.assertNotIn("franja-frase", navegacion)
+        self.assertGreater(contenido.index('class="franja-frase"'), contenido.index('id="contenido"'))
+
+    def test_un_lugar_de_foto_vacio_se_ve_en_la_vista_previa_y_nunca_en_produccion(self):
+        with tempfile.TemporaryDirectory() as carpeta:
+            carpeta = Path(carpeta)
+            for clave in build_site.FOTOS_PORTADA:
+                self.assertIn("foto-hueco", build_site._bloque_foto(clave, False, carpeta))
+                self.assertEqual(build_site._bloque_foto(clave, True, carpeta), "")
+            (carpeta / "foto-te.webp").write_bytes(b"x")
+            puesta = build_site._bloque_foto("te", True, carpeta)
+            self.assertIn('src="assets/img/foto-te.webp"', puesta)
+            self.assertRegex(puesta, r'alt="[^"]{10,}"')
+
     def test_el_sello_es_decorativo_y_aparece_una_sola_vez(self):
         self.escribir_config(config_valido(presentacion_sobre_ameli="Primer párrafo.\n\nSegundo párrafo."))
         build_site.construir(produccion=False)
         contenido = (build_site.DIST_PATH / "index.html").read_text(encoding="utf-8")
-        self.assertEqual(contenido.count('class="sello"'), 1)
-        self.assertIn('class="sello" aria-hidden="true"', contenido)
+        altura = [i for i in re.findall(r"<img\b[^>]*>", contenido) if "sello-altura" in i]
+        self.assertEqual(len(altura), 1)
+        self.assertIn('alt=""', altura[0])
 
     def test_esquema_local_solo_en_produccion_y_con_datos_confirmados(self):
         build_site.construir(produccion=False)

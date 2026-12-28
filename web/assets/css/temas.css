@@ -32,15 +32,13 @@ html[data-tema="encantada"]:not([data-contraste="alto"]){
   --linea:rgba(92,61,132,.22);
   --linea-suave:rgba(92,61,132,.12);
 }
-html[data-tema="encantada"]:not([data-contraste="alto"]) .portada-hero-velo{
-  background:linear-gradient(180deg, rgba(31,18,48,.34), rgba(31,18,48,.78));
-}
+
 html[data-tema="encantada"]:not([data-contraste="alto"]) .consultas-directorio{
   background:#1B1226;
 }
 
 /* Papel picado colgando del borde superior de la portada. */
-html[data-tema="encantada"]:not([data-contraste="alto"]) .portada-hero::before{
+html[data-tema="encantada"]:not([data-contraste="alto"]) .hero-id::before{
   content:""; position:absolute; top:0; left:0; right:0; height:46px; z-index:3;
   background:url("../img/tema-encantada-papel-picado.svg") repeat-x left top / auto 46px;
   pointer-events:none;
@@ -48,7 +46,7 @@ html[data-tema="encantada"]:not([data-contraste="alto"]) .portada-hero::before{
 /* Pétalos de cempasúchil que caen despacio. La capa es una baldosa de
    480 px que se repite en vertical y se desplaza exactamente 480 px por
    vuelta: el loop no tiene salto. Solo transform (no repinta). */
-html[data-tema="encantada"]:not([data-contraste="alto"]) .portada-hero::after{
+html[data-tema="encantada"]:not([data-contraste="alto"]) .hero-id::after{
   content:""; position:absolute; left:0; right:0; top:-480px; bottom:0; z-index:1;
   background:url("../img/tema-encantada-petalos.svg") repeat left top / 480px 480px;
   opacity:.8; pointer-events:none;

@@ -18,6 +18,7 @@ DEFAULT_JSON = HERE.parent / "data" / "menu.json"
 DEFAULT_TEMPLATE = HERE.parent / "templates" / "menu.template.html"
 DEFAULT_OUT = HERE.parent / "dist" / "index.html"
 ASSETS_DIR = HERE.parent / "assets"
+COMUN_DIR = HERE.parent / "comun"  # lo que comparte con la web institucional
 
 # Horario actual del local -- se repite acá porque el Excel todavía no lo
 # tiene como dato estructurado (solo existe como texto de display en
@@ -36,6 +37,7 @@ def copiar_assets(destino_dir: Path):
     tienen que viajar con el HTML para que las rutas relativas del CSS funcionen."""
     if not ASSETS_DIR.exists():
         return
+    shutil.copytree(COMUN_DIR, destino_dir / "assets", dirs_exist_ok=True)
     shutil.copytree(ASSETS_DIR, destino_dir / "assets", dirs_exist_ok=True)
 
 

@@ -18,8 +18,7 @@ import aplicar_calendario as ac  # noqa: E402
 import calendario  # noqa: E402
 import render  # noqa: E402
 
-AGENDA_MENU = ROOT / "assets" / "js" / "agenda.js"
-AGENDA_WEB = ROOT / "web" / "assets" / "js" / "agenda.js"
+AGENDA = ROOT / "comun" / "js" / "agenda.js"  # una sola copia para la web y el menú
 MENU_JS = ROOT / "assets" / "js" / "menu.js"
 MENU_CSS = ROOT / "assets" / "css" / "menu.css"
 SITE_CSS = ROOT / "web" / "assets" / "css" / "site.css"
@@ -146,11 +145,7 @@ class TestHojaConTiposNuevos(unittest.TestCase):
 
 class TestAgendaJs(unittest.TestCase):
     def setUp(self):
-        self.js = AGENDA_MENU.read_text(encoding="utf-8")
-
-    def test_identico_en_menu_y_web(self):
-        self.assertEqual(self.js, AGENDA_WEB.read_text(encoding="utf-8"),
-                         "agenda.js se desalineó entre assets/js y web/assets/js")
+        self.js = AGENDA.read_text(encoding="utf-8")
 
     def test_sin_red_html_ni_ejecucion_dinamica(self):
         for prohibido in ("fetch(", "XMLHttpRequest", "eval(", "new Function", "innerHTML", "outerHTML",

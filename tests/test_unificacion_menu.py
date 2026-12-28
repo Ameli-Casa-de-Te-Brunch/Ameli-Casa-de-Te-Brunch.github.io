@@ -28,7 +28,7 @@ class TestUnificacionMenu(unittest.TestCase):
         self.assertLess(PLANTILLA.index('class="topbar-info"'), PLANTILLA.index('class="hero-texto"'))
 
     def test_las_curvas_de_nivel_existen_y_se_usan_como_mascara(self):
-        self.assertTrue((RAIZ / "assets" / "img" / "curvas-nivel.svg").is_file())
+        self.assertTrue((RAIZ / "comun" / "img" / "curvas-nivel.svg").is_file())
         self.assertIn("mask:url('../img/curvas-nivel.svg')", CSS)
 
     def test_las_bandas_a_todo_el_ancho_no_agrandan_el_scroll(self):

@@ -19,8 +19,7 @@ sys.path.insert(0, str(ROOT / "build"))
 import calendario  # noqa: E402
 import render  # noqa: E402
 
-TEMA_JS_MENU = ROOT / "assets" / "js" / "tema.js"
-TEMA_JS_WEB = ROOT / "web" / "assets" / "js" / "tema.js"
+TEMA_JS = ROOT / "comun" / "js" / "tema.js"  # una sola copia para la web y el menú
 TEMAS_CSS = {"menú": ROOT / "assets" / "css" / "temas.css", "web": ROOT / "web" / "assets" / "css" / "temas.css"}
 IMG_DIRS = {"menú": ROOT / "assets" / "img", "web": ROOT / "web" / "assets" / "img"}
 TEMPLATES = {"menú": ROOT / "templates" / "menu.template.html", "web": ROOT / "web" / "templates" / "index.template.html"}
@@ -135,11 +134,7 @@ class TestJsonEmbebido(unittest.TestCase):
 
 class TestTemaJs(unittest.TestCase):
     def setUp(self):
-        self.js = TEMA_JS_MENU.read_text(encoding="utf-8")
-
-    def test_identico_en_menu_y_web(self):
-        self.assertEqual(self.js, TEMA_JS_WEB.read_text(encoding="utf-8"),
-                         "tema.js se desalineó entre assets/js y web/assets/js")
+        self.js = TEMA_JS.read_text(encoding="utf-8")
 
     def test_sin_red_ni_ejecucion_dinamica(self):
         for prohibido in ("fetch(", "XMLHttpRequest", "eval(", "new Function", "innerHTML",
@@ -199,7 +194,7 @@ class TestTemasCss(unittest.TestCase):
             self.assertTrue(urls)
             for url in urls:
                 self.assertRegex(url, r"^\.\./img/tema-[a-z0-9-]+\.svg$")
-                self.assertTrue((IMG_DIRS[sitio] / Path(url).name).exists(), f"{sitio}: falta {url}")
+                self.assertTrue(any((d / Path(url).name).exists() for d in (IMG_DIRS[sitio], ROOT / "comun" / "img")), f"{sitio}: falta {url}")
 
     def test_el_menu_no_tiene_animaciones(self):
         css = TEMAS_CSS["menú"].read_text(encoding="utf-8")

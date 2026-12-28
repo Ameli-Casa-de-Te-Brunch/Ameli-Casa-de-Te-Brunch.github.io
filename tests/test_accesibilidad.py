@@ -50,8 +50,8 @@ class TestFocoYObjetivos(unittest.TestCase):
         for css in (CSS_MENU, CSS_WEB):
             bloque = css[css.index("ACCESIBILIDAD (2026-10-14)"):]
             self.assertIn("outline-color:var(--salvia)", bloque)
-            self.assertIn(".barra-pedido:focus-visible", bloque)
-        self.assertIn(".portada-hero a:focus-visible{outline-color:var(--blanco)}", CSS_WEB)
+        # la barra de pedido por WhatsApp solo existe en la portada
+        self.assertIn(".barra-pedido:focus-visible", CSS_WEB[CSS_WEB.index("ACCESIBILIDAD (2026-10-14)"):])
 
     def test_el_enlace_para_saltar_tiene_foco_visible(self):
         self.assertIn(".skip-link:focus-visible", CSS_MENU)

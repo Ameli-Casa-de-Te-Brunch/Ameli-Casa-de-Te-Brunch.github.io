@@ -9,7 +9,7 @@ No hace falta republicar para que empiece o termine.
 1. `data/calendario.json` lista los eventos (tema, desde, hasta, prioridad).
 2. Los dos builds (web y menú) validan ese archivo con `build/calendario.py` y
    lo embeben en la página como un bloque JSON de datos.
-3. `assets/js/tema.js` (idéntico en `web/assets/js/` y `assets/js/`) mira la
+3. `comun/js/tema.js` (una sola copia para la web y el menú) mira la
    fecha de hoy **en Mendoza** y, si cae dentro de un evento, pone
    `<html data-tema="nombre">`.
 4. `temas.css` de cada sitio solo tiene reglas bajo `html[data-tema="nombre"]`.
@@ -40,7 +40,7 @@ apagan borrando el evento o con `No` en su fila de la hoja).
 1. Agregar el CSS bajo `html[data-tema="nuevo"]:not([data-contraste="alto"])`
    en `web/assets/css/temas.css` y en `assets/css/temas.css`.
 2. Los adornos van como SVG propios con nombre plano `tema-nuevo-*.svg` en
-   `web/assets/img/` y `assets/img/` (nada de URLs externas ni `data:`, la CSP
+   `comun/img/` si lo usan los dos sitios, o `web/assets/img/` si es solo de la portada (nada de URLs externas ni `data:`, la CSP
    del sitio solo permite imágenes propias).
 3. Agregar el id a `TEMAS_CONOCIDOS` en `build/calendario.py`.
 4. Agregar el evento al calendario. Los tests de `tests/test_calendario.py`
@@ -49,7 +49,7 @@ apagan borrando el evento o con `No` en su fila de la hoja).
 ## Cierres, horarios especiales y avisos
 
 Además de temas, el calendario tiene tres tipos de evento más (los lee
-`assets/js/agenda.js`, idéntico en la web y el menú):
+`comun/js/agenda.js`, el mismo para la web y el menú):
 
 - `cierre`: el local no abre. El cartel del menú dice "Cerrado hoy" y los dos
   sitios muestran un aviso rojo ("Hoy estamos cerrados." o el mensaje).

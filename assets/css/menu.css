@@ -6,11 +6,10 @@
   /* Amelí Digital v3 -- paleta oficial de la guía de marca, con Blanco
      Cálido y Crema como superficies dominantes y Verde Oliva reservado a
      marca/acción/navegación activa (ver README, sección de diseño). */
-  --verde:#536039; --verde-osc:#3E4736; --verde-suave:#8B966E; --footer-bg:var(--verde-osc);
-  --crema:#F2EAE1; --blanco:#FFFDF7; --marron:#8B2F2F;
-  --rosa:#E7D2CE; --manteca:#F0E8DE; --tinta:#000000;
+  --verde-suave:#8B966E; --footer-bg:var(--verde-osc);
+  --marron:#8B2F2F;
+  --rosa:#E7D2CE; --manteca:#F0E8DE; 
   --dorado:#C4A668; --tostado:#9C7B52;
-  --texto-sec:#5e5849;
   --marron-texto:#8B2F2F;
   /* Sombras muy suaves, casi nunca visibles a propósito -- ver nota más
      abajo, junto a --radius-*: el sitio institucional resuelve sus
@@ -23,8 +22,6 @@
   --sombra-nav:0 4px 12px rgba(62,72,41,.1);
   /* Mismos tokens de línea que --linea/--linea-suave en site.css (idéntico
      color base, rgba de --verde) -- para bordes finos en vez de sombra. */
-  --linea:rgba(83,96,57,.22);
-  --linea-suave:rgba(83,96,57,.12);
   --radio:18px;
   --sobre-verde:#FFFDF7;
   --navcat-bg:rgba(242,234,225,.92);
@@ -39,14 +36,12 @@
   --scrim:linear-gradient(180deg, rgba(62,72,41,0) 0%, rgba(62,72,41,.05) 50%, rgba(35,41,24,.35) 100%);
   /* sistema de radios y espaciado -- --radio queda de alias por compatibilidad
      con las dos reglas que ya lo usaban (.momentos, .dcard) */
-  --radius-xs:8px; --radius-sm:14px; --radius-md:20px; --radius-lg:28px; --radius-pill:999px;
+  --radius-xs:8px; --radius-lg:28px; 
   --radio:var(--radius-md);
   --space-1:4px; --space-2:8px; --space-3:12px; --space-4:16px; --space-6:24px; --space-8:32px; --space-12:48px; --space-16:64px;
-  --afs:1;
   /* Curva de ease-out fuerte para popovers/paneles que entran en pantalla --
      mismo valor que --ease-out en web/assets/css/site.css, para no crear
      una curva paralela entre los dos sitios. */
-  --ease-out:cubic-bezier(.23,1,.32,1);
 }
 /* Sin variante de modo oscuro a propósito: el feedback de los clientes fue
    que los tonos oscuros (fondo/verde invertidos) se leían mal en la mesa —
@@ -56,11 +51,11 @@
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{font-family:'Karla',sans-serif;background:var(--blanco);color:var(--tinta);max-width:480px;margin:0 auto;min-height:100dvh;position:relative}
 ::selection{background:var(--rosa)}
-.topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;max-width:480px;margin:0 auto;padding:18px 20px 0}
-.marca-top{font-family:'Cormorant Garamond',serif;font-size:calc(27px * var(--afs,1));font-weight:600;color:var(--verde);line-height:1;font-variant-caps:small-caps;letter-spacing:.06em}
-.marca-top a{color:inherit;text-decoration:none;display:inline-block}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;max-width:480px;margin:0 auto;}
+.marca-top{font-family:'Cormorant Garamond',serif;font-weight:600;line-height:1;font-variant-caps:small-caps;letter-spacing:.06em}
+.marca-top a{color:inherit;text-decoration:none;}
 .topbar-ctrl{display:flex;align-items:center;gap:8px;position:relative}
-.topbar-info{max-width:480px;margin:0 auto;padding:10px 20px 0;text-align:center}
+.topbar-info{text-align:center}
 .topbar-info .sub{font-family:'Karla',sans-serif;font-size:calc(11px * var(--afs,1));letter-spacing:.08em;text-transform:uppercase;color:var(--texto-sec);font-weight:600}
 .topbar-info .lugar{margin-top:6px;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:calc(14px * var(--afs,1));color:var(--texto-sec)}
 .estado{display:inline-flex;align-items:center;gap:6px;margin-top:9px;font-size:calc(11px * var(--afs,1));font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--verde-osc);background:var(--crema);padding:6px 12px;border-radius:999px}
@@ -73,7 +68,7 @@ body{font-family:'Karla',sans-serif;background:var(--blanco);color:var(--tinta);
    de animación de Emil Kowalski: sin propósito nombrable, visto en
    cada visita). El punto de color ya comunica el estado solo. */
 
-.hero-foto{margin:16px 16px 0;height:220px;border-radius:var(--radius-lg);position:relative;overflow:hidden;display:block;width:calc(100% - 32px)}
+.hero-foto{position:relative;overflow:hidden;display:block;}
 .hero-foto-contenido{width:100%;height:100%;object-fit:cover;display:block;background:#F3ECDD}
 /* Marco de precisión -- mismo motivo decorativo que .marco-precision en
    site.css (web institucional), variante clara (misma rgba que usa ahí
@@ -88,7 +83,7 @@ body{font-family:'Karla',sans-serif;background:var(--blanco);color:var(--tinta);
 .hero-foto .esquina-br{bottom:0;right:0;border-bottom:1px solid;border-right:1px solid}
 .hero-texto{max-width:480px;margin:0 auto;padding:18px 20px 4px;text-align:center}
 .hero-texto .saludo{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:calc(16px * var(--afs,1));color:var(--texto-sec)}
-.hero-texto .pregunta{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:calc(27px * var(--afs,1));color:var(--tinta);margin-top:2px}
+.hero-texto .pregunta{font-family:'Cormorant Garamond',serif;font-weight:600;color:var(--tinta);margin-top:2px}
 
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 
@@ -137,8 +132,7 @@ body{font-family:'Karla',sans-serif;background:var(--blanco);color:var(--tinta);
 .momentos{margin:8px 16px 0;background:var(--crema);border-radius:var(--radio);border:1px solid var(--linea-suave);padding:20px 18px 22px;position:relative;z-index:5}
 .momentos h2{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:calc(22px * var(--afs,1));text-align:center;color:var(--verde-osc)}
 .momentos h2 em{font-style:italic}
-.momentos p.hint{text-align:center;font-size:calc(12px * var(--afs,1));color:var(--texto-sec);margin-top:3px}
-.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:14px}
+
 .chip{border:none;background:var(--blanco);color:var(--verde-osc);font-family:'Karla',sans-serif;font-weight:600;font-size:calc(13px * var(--afs,1));padding:9px 15px;border-radius:999px;cursor:pointer;transition:all .22s ease;touch-action:manipulation;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
 .chip.activo{background:var(--verde);color:var(--sobre-verde);transform:scale(1.04)}
 .chip:active{transform:scale(.95)}
@@ -150,7 +144,7 @@ body{font-family:'Karla',sans-serif;background:var(--blanco);color:var(--tinta);
 .grad-0{background:var(--verde)}
 .grad-1{background:var(--marron)}
 .grad-2{background:var(--verde-osc)}
-.foto img,.sheet-foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+.foto img,.sheet-foto img{position:absolute;inset:0;width:100%;height:100%;z-index:0}
 /* Las fotos de producto son ilustraciones en acuarela sobre papel claro: se muestran
    enteras (sin recortar la jarra o la taza) sobre el mismo tono de papel. */
 .foto:has(img),.sheet-foto:has(img){background:#fdf5ec}
@@ -164,8 +158,7 @@ body{font-family:'Karla',sans-serif;background:var(--blanco);color:var(--tinta);
 .stagger-3{transition-delay:120ms}.stagger-4{transition-delay:160ms}.stagger-5{transition-delay:200ms}
 .stagger-6{transition-delay:200ms}.stagger-7{transition-delay:200ms}.stagger-8{transition-delay:200ms}
 .stagger-9{transition-delay:200ms}
-.limpiar{display:none;margin:12px auto 0;background:none;border:none;color:var(--marron-texto);font-size:calc(12.5px * var(--afs,1));font-weight:700;letter-spacing:.06em;text-transform:uppercase;cursor:pointer}
-.limpiar.visible{display:block}
+
 .navcat{position:sticky;top:0;z-index:20;background:var(--navcat-bg);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);padding:12px 0 12px 16px;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;border-bottom:1px solid rgba(83,96,57,.12);margin-top:26px;box-shadow:none;transition:box-shadow .25s ease}
 @media (prefers-reduced-transparency: reduce){
   .navcat{background:var(--crema);-webkit-backdrop-filter:none;backdrop-filter:none}
@@ -177,8 +170,8 @@ body{font-family:'Karla',sans-serif;background:var(--blanco);color:var(--tinta);
 .navcat a:active{transform:scale(.96)}
 .navcat a:last-child{margin-right:16px}
 .destacados{padding:26px 0 6px;position:relative}
-.eyebrow{padding:0 20px;font-size:calc(11px * var(--afs,1));font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--verde-osc)}
-.destacados h2{padding:2px 20px 0;font-family:'Cormorant Garamond',serif;font-size:calc(28px * var(--afs,1));font-weight:500;color:var(--verde-osc)}
+.eyebrow{padding:0 20px;font-size:calc(11px * var(--afs,1));font-weight:700;text-transform:uppercase;color:var(--verde-osc)}
+.destacados h2{padding:2px 20px 0;font-family:'Cormorant Garamond',serif;font-weight:500;color:var(--verde-osc)}
 /* touch-action:pan-y -- el gesto horizontal (arrastre propio + scroll-
    snap nativo) lo maneja este elemento; el navegador se queda con el
    pan vertical, así que un swipe diagonal no queda ambiguo entre
@@ -266,7 +259,7 @@ section.cat.visible .lista .prod{opacity:1;transform:translateY(0)}
 .prod .cont{padding:12px 14px 14px}
 .prod .fila{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
 .prod h3{font-family:'Cormorant Garamond',serif;font-size:calc(18px * var(--afs,1));font-weight:600;line-height:1.2;color:var(--tinta)}
-.prod .precio{font-weight:700;font-size:calc(14px * var(--afs,1));color:var(--verde-osc);white-space:nowrap}
+.prod .precio{font-weight:700;font-size:calc(14px * var(--afs,1));color:var(--verde-osc);}
 .prod .precio small{font-weight:500;font-size:calc(11px * var(--afs,1));color:var(--texto-sec)}
 .prod .desc{font-size:calc(13px * var(--afs,1));color:var(--texto-sec);margin-top:6px;line-height:1.5}
 .prod .etiquetas{margin-top:6px;display:flex;gap:6px;flex-wrap:wrap}
@@ -298,9 +291,7 @@ footer .datos a{color:inherit;text-decoration:underline;text-underline-offset:3p
    genérico, el color tampoco imita la marca de terceros. El menú
    usaba antes #3BA55D (el verde oficial de la app); se corrige acá
    para que "Pedir por WhatsApp" se vea igual en los dos sitios. */
-.wsp{position:fixed;bottom:calc(18px + env(safe-area-inset-bottom, 0px));right:16px;z-index:40;background:var(--verde);color:var(--sobre-verde);text-decoration:none;display:flex;align-items:center;gap:8px;padding:13px 18px;border-radius:999px;font-weight:700;font-size:calc(14px * var(--afs,1));box-shadow:0 10px 24px -8px rgba(0,0,0,.45);transition:transform .2s;touch-action:manipulation;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
-.wsp:active{transform:scale(.94)}
-@media(min-width:481px){.wsp{right:calc(50% - 224px)}}
+
 .vacio{display:none;text-align:center;padding:8px 0 4px;font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--texto-sec);font-size:calc(16px * var(--afs,1))}
 section.cat.sin-resultados .vacio{display:block}
 
@@ -338,11 +329,6 @@ section.cat.sin-resultados .vacio{display:block}
 .alerg-tag.positivo{background:var(--alerg-pos-bg);color:var(--alerg-pos-color)}
 .alerg-tag.advertencia{background:var(--alerg-warn-bg);color:var(--alerg-warn-color)}
 .sheet-leche{font-size:calc(13px * var(--afs,1));color:var(--texto-sec);margin-top:10px;font-style:italic}
-.sheet-acciones{display:flex;gap:10px;margin-top:20px;align-items:stretch}
-.btn-pedir{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;background:var(--verde);color:var(--sobre-verde);text-decoration:none;padding:0 16px;border-radius:999px;font-weight:700;font-size:calc(14px * var(--afs,1));transition:transform .12s ease;touch-action:manipulation;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
-.btn-pedir[hidden]{display:none}
-.btn-pedir:active{transform:scale(.96)}
-.btn-pedir svg{width:17px;height:17px}
 
 /* ===== escritorio: no es la interfaz móvil estirada -- contenedor más
    ancho, grillas de más columnas, fotos más grandes. El bottom sheet
@@ -367,7 +353,7 @@ section.cat.sin-resultados .vacio{display:block}
   .destacado-cat .foto{flex:0 0 42%;height:auto;min-height:240px}
   .prod.destacado-cat .cont{flex:1;display:flex;flex-direction:column;justify-content:center}
   footer{padding:56px 40px 110px}
-  .wsp{right:calc(50% - 624px)}
+
 }
 
 @media (prefers-reduced-motion: reduce){*{animation:none!important;transition:opacity 150ms ease,color 150ms ease,background-color 150ms ease,border-color 150ms ease!important}html{scroll-behavior:auto}}
@@ -528,7 +514,7 @@ html[data-lectura="simple"] .prod p{line-height:1.85}
    una herramienta de uso rápido, así que su encabezado NO es fijo (la
    barra de categorías ya lo es) y no lleva numeración de secciones.
    ================================================================== */
-:root{--salvia:#C7D6A6; --verde-linea:#6B7A57}
+
 /* Las bandas a todo el ancho son solo color (box-shadow + clip-path): no suman ancho de scroll. Las curvas de nivel quedan dentro de la columna a propósito: una capa más ancha que la pantalla agrandaría el área de scroll en el celular. */
 
 /* 1. Encabezado: banda verde oscuro a todo el ancho, logotipo claro. */
@@ -609,9 +595,6 @@ footer::after{
 }
 
 /* 6. Botón flotante: círculo con ícono, igual que en la portada. */
-.wsp{width:56px; height:56px; padding:0; gap:0; justify-content:center; border-radius:50%}
-.wsp svg{width:24px; height:24px}
-@media (max-width:859px){ .wsp{width:52px; height:52px} }
 
 /* ==================================================================
    CAMPAÑA vigente (tipo "campana" de la hoja Calendario): tarjeta verde
@@ -650,14 +633,13 @@ footer::after{
 .campana-cta:active{transform:scale(.97)}
 @media (min-width:900px){ .campana{margin:20px 40px 0} }
 
-
 /* ==================================================================
    DISEÑO COMBINADO "capítulos" (2026-10-14)
    Todo cuelga de html[data-estilo="capitulos"]; sin el atributo, el menú es el anterior.
    Mismas reglas que la portada: base verde oscura con curvas de nivel y un solo acento
    (salvia), leyendas con el lugar sobre la foto, y barra de pedido fija abajo.
    ================================================================== */
-.barra-pedido,.sticker{display:none}
+.sticker{display:none}
 
 /* Encabezado: Inicio a la izquierda, logotipo al centro, idioma y accesibilidad a la derecha. */
 html[data-estilo="capitulos"]{--alto-barra:46px}
@@ -708,17 +690,7 @@ html[data-estilo="capitulos"] .destacados h2{color:var(--blanco); font-weight:50
 html[data-estilo="capitulos"] .destacados .car-indicador{color:rgba(255,253,247,.7)}
 
 /* Barra de pedido fija abajo (reemplaza al botón flotante). */
-html[data-estilo="capitulos"] .wsp{display:none}
-html[data-estilo="capitulos"] .barra-pedido{
-  display:flex; position:fixed; left:0; right:0; bottom:0; z-index:45;
-  justify-content:center; align-items:center; text-align:center;
-  min-height:calc(var(--alto-barra) + env(safe-area-inset-bottom, 0px)); padding:0 16px env(safe-area-inset-bottom, 0px);
-  background:var(--verde-osc); color:var(--salvia); text-decoration:none;
-  font-family:'Karla',sans-serif; font-weight:700; font-size:calc(11.5px * var(--afs,1)); letter-spacing:.16em; text-transform:uppercase;
-  border-top:1px solid rgba(199,214,166,.35);
-  transition:background-color 200ms ease, color 200ms ease;
-}
-html[data-estilo="capitulos"] .barra-pedido:active{background:var(--verde); transition-duration:80ms}
+
 html[data-estilo="capitulos"] footer{padding-bottom:calc(60px + env(safe-area-inset-bottom, 0px))}
 
 /* ==================================================================
@@ -748,9 +720,6 @@ footer .datos a{display:inline-block; padding:12px 0}
 .destacados a:focus-visible,.destacados button:focus-visible,
 .campana a:focus-visible,
 footer a:focus-visible,footer button:focus-visible{outline-color:var(--salvia)}
-html[data-estilo="capitulos"] .barra-pedido:focus-visible{
-  outline:3px solid var(--salvia); outline-offset:-6px; background:var(--verde-osc); color:var(--salvia);
-}
 
 /* Texto agrandado (A+ y A++): una columna, precios que bajan de renglón, logotipo en fila. */
 html[data-afs="1.3"] .lista,html[data-afs="2"] .lista{grid-template-columns:1fr}
@@ -761,7 +730,6 @@ html[data-afs="1.3"] .lista,html[data-afs="2"] .lista{grid-template-columns:1fr}
   html[data-estilo="capitulos"][data-afs="1.3"] .topbar-ctrl .header-menu,
   html[data-estilo="capitulos"][data-afs="2"] .topbar-ctrl .header-menu{display:none}
 }
-
 
 /* Invitación a abrir la ficha (2026-10-31): la gente no tocaba las tarjetas para leer la descripción.
    Cada tarjeta compacta lleva una píldora "+ Ver más" sobre la foto; arriba, una pista con texto. */
