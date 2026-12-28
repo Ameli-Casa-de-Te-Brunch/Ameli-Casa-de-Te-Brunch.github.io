@@ -60,8 +60,11 @@ jobs:
       # dependencias (todo lo que tocan estos tests es stdlib puro) -- si
       # algo de esto falla, ni se intenta tocar la hoja de disponibilidad
       # ni renderizar.
+      # -b guarda la salida de cada prueba y la muestra solo si falla: varias
+      # simulan errores de las hojas y sus '::warning::' aparecían como
+      # anotaciones del run aunque nada hubiera fallado.
       - name: Ejecutar pruebas automáticas
-        run: python -m unittest discover -s tests -v
+        run: python -m unittest discover -s tests -v -b
       - name: Validar data/menu.json (antes de disponibilidad)
         run: python build/validate_json_publico.py data/menu.json
       # CI solo renderiza: no tiene (ni debe tener) el Excel maestro, así que
