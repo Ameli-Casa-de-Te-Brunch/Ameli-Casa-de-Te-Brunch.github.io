@@ -169,7 +169,8 @@ a:focus-visible, button:focus-visible{
   padding:0 4px; border-radius:var(--radius-sm);
   transition:color .2s ease, background .2s ease;
 }
-.nav-principal a:hover, .nav-principal a:focus-visible{color:var(--verde); background:var(--crema)}
+.nav-principal a:focus-visible{color:var(--verde); background:var(--crema)}
+@media (hover:hover) and (pointer:fine){ .nav-principal a:hover{color:var(--verde); background:var(--crema)} }
 .nav-principal a:active{background:var(--linea-suave); transition:background 120ms var(--ease-out)}
 
 .header-acciones{display:flex; align-items:center; gap:12px}
@@ -197,7 +198,7 @@ a:focus-visible, button:focus-visible{
   transition:border-color .2s ease, background .2s ease;
   touch-action:manipulation; user-select:none; -webkit-user-select:none; -webkit-touch-callout:none;
 }
-.a11y-btn:hover{border-color:var(--verde)}
+@media (hover:hover) and (pointer:fine){ .a11y-btn:hover{border-color:var(--verde)} }
 .a11y-btn[aria-expanded="true"]{background:var(--verde); color:var(--blanco); border-color:var(--verde)}
 /* Mejora progresiva: mientras site.js no haya terminado de inicializar
    (o no cargue, o falle), el botón queda oculto e inhabilitado.
@@ -225,7 +226,7 @@ a:focus-visible, button:focus-visible{
   transition:border-color .2s ease, background .2s ease;
   touch-action:manipulation; user-select:none; -webkit-user-select:none; -webkit-touch-callout:none;
 }
-.nav-btn:hover{border-color:var(--verde)}
+@media (hover:hover) and (pointer:fine){ .nav-btn:hover{border-color:var(--verde)} }
 .nav-btn[aria-expanded="true"]{background:var(--verde); color:var(--blanco); border-color:var(--verde)}
 .nav-btn[data-nav-pending]{visibility:hidden}
 
@@ -267,7 +268,7 @@ a:focus-visible, button:focus-visible{
   display:flex; align-items:center; justify-content:center; cursor:pointer;
   touch-action:manipulation; user-select:none; -webkit-user-select:none; -webkit-touch-callout:none;
 }
-.nav-cerrar:hover{border-color:var(--verde)}
+@media (hover:hover) and (pointer:fine){ .nav-cerrar:hover{border-color:var(--verde)} }
 .nav-panel .nav-principal{margin-top:52px}
 
 /* <dialog> nativo: reset de los estilos por defecto del navegador
@@ -309,7 +310,7 @@ a:focus-visible, button:focus-visible{
   display:flex; align-items:center; justify-content:center; cursor:pointer;
   touch-action:manipulation; user-select:none; -webkit-user-select:none; -webkit-touch-callout:none;
 }
-.a11y-cerrar:hover{border-color:var(--verde)}
+@media (hover:hover) and (pointer:fine){ .a11y-cerrar:hover{border-color:var(--verde)} }
 .nav-btn:active, .a11y-btn:active, .nav-cerrar:active, .a11y-cerrar:active{
   transform:scale(.93); transition:transform 120ms var(--ease-out);
 }
@@ -343,7 +344,7 @@ a:focus-visible, button:focus-visible{
   background:none; color:var(--texto-sec); cursor:pointer;
   font-family:var(--font-subhead); font-weight:700; font-size:.85rem;
 }
-.a11y-reset:hover{border-color:var(--calafate); color:var(--calafate)}
+@media (hover:hover) and (pointer:fine){ .a11y-reset:hover{border-color:var(--calafate); color:var(--calafate)} }
 
 /* ================= PORTADA ================= */
 .portada{
@@ -595,7 +596,8 @@ footer .btn{background:var(--blanco); color:var(--verde-osc)}
   min-height:48px; display:inline-flex; align-items:center;
   transition:border-color .2s ease;
 }
-.enlaces-footer a:hover, .enlaces-footer a:focus-visible{border-color:var(--blanco)}
+.enlaces-footer a:focus-visible{border-color:var(--blanco)}
+@media (hover:hover) and (pointer:fine){ .enlaces-footer a:hover{border-color:var(--blanco)} }
 footer p.legal{
   position:relative; z-index:1;
   text-align:center; font-size:.75rem; color:rgba(255,253,247,.65);
@@ -853,7 +855,8 @@ footer::before{display:none}
   background:var(--blanco); color:var(--verde-osc);
   border:2px solid var(--verde-osc); box-shadow:none;
 }
-.btn-secundario:hover,.btn-secundario:focus-visible{box-shadow:none; background:var(--crema)}
+.btn-secundario:focus-visible{box-shadow:none; background:var(--crema)}
+@media (hover:hover) and (pointer:fine){ .btn-secundario:hover{box-shadow:none; background:var(--crema)} }
 
 .empresas h3{
   margin:8px 0 16px; font-family:var(--font-display); font-size:1.7rem; line-height:1.05;
@@ -1063,7 +1066,8 @@ footer::before{display:none}
 .tienda-acciones{display:flex; flex-wrap:wrap; gap:12px}
 .tienda-online .btn-principal{background:var(--blanco); color:var(--verde-osc)}
 .tienda-online .btn-secundario{background:transparent; color:var(--blanco); border-color:rgba(255,253,247,.65)}
-.tienda-online .btn-secundario:hover,.tienda-online .btn-secundario:focus-visible{background:rgba(255,253,247,.1)}
+.tienda-online .btn-secundario:focus-visible{background:rgba(255,253,247,.1)}
+@media (hover:hover) and (pointer:fine){ .tienda-online .btn-secundario:hover{background:rgba(255,253,247,.1)} }
 .tienda-online .espacio-tienda{
   min-height:400px; border:0; border-radius:0;
   color:rgba(255,253,247,.54);
@@ -1141,7 +1145,8 @@ footer::before{display:none}
    a diferencia de animar padding (ver philosophy de Emil Kowalski,
    "Only animate transform and opacity"). */
 a.consulta-ficha{transition:transform .2s var(--ease-out),background .2s ease}
-a.consulta-ficha:hover,a.consulta-ficha:focus-visible{transform:translateX(12px); background:rgba(255,253,247,.05)}
+a.consulta-ficha:focus-visible{transform:translateX(12px); background:rgba(255,253,247,.05)}
+@media (hover:hover) and (pointer:fine){ a.consulta-ficha:hover{transform:translateX(12px); background:rgba(255,253,247,.05)} }
 .consulta-ficha > span:first-child{
   color:var(--salvia); font-size:.72rem; font-weight:700;
   letter-spacing:.08em; text-transform:uppercase;
@@ -1459,7 +1464,8 @@ main{counter-reset:seccion}
 }
 .campana-mensaje{max-width:46ch; color:rgba(255,253,247,.88); font-size:1.05rem; margin:0 0 26px}
 .campana .btn.campana-cta{background:var(--salvia); color:var(--verde-osc)}
-.campana .btn.campana-cta:hover,.campana .btn.campana-cta:focus-visible{background:var(--blanco)}
+.campana .btn.campana-cta:focus-visible{background:var(--blanco)}
+@media (hover:hover) and (pointer:fine){ .campana .btn.campana-cta:hover{background:var(--blanco)} }
 
 /* ==================================================================
    DISEÑO COMBINADO "capítulos" (2026-10-14)
@@ -1583,3 +1589,12 @@ html[data-estilo="capitulos"] .coleccion-tes [tabindex]:focus-visible{outline-co
 html[data-estilo="capitulos"] .barra-pedido:focus-visible{
   outline:3px solid var(--salvia); outline-offset:-6px; background:var(--verde-osc); color:var(--salvia);
 }
+
+/* Sentirse nativo (2026-12-28): sin demora de doble toque, sin selección al mantener
+   apretado un control, y cada control marca su pulsación. */
+:where(a, button, summary, input, label){touch-action:manipulation}
+:where(button, summary, .a11y-switch){user-select:none; -webkit-user-select:none; -webkit-touch-callout:none}
+summary:active,.logo-enlace:active,.hero-id-enlace:active,.enlaces-footer a:active,.a11y-switch:active{opacity:.6}
+.consulta-ficha:active,.a11y-opts button:active,.a11y-reset:active,.a11y-cerrar:active{transform:scale(.97)}
+/* viewport-fit=cover: con el celular acostado, el contenido no queda bajo la cámara. */
+body{padding-left:env(safe-area-inset-left, 0px); padding-right:env(safe-area-inset-right, 0px)}

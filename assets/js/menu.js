@@ -902,7 +902,15 @@ function observarCategorias(){
   },{threshold:.12});
   document.querySelectorAll('section.cat').forEach(s=>observerCats.observe(s));
 }
-window.addEventListener('scroll', ()=>{ $('navcat').classList.toggle('scrolled', window.scrollY>4); }, {passive:true});
+window.addEventListener('scroll', ()=>{
+  $('navcat').classList.toggle('scrolled', window.scrollY>4);
+  /* Arriba de la primera sección no hay categoría actual: sin esto quedaba marcada
+     la última que se había visto (por ejemplo "Sin TACC" al volver al principio). */
+  const primera=document.querySelector('section.cat'), actual=document.querySelector('.navcat a.actual');
+  if(actual && primera && primera.getBoundingClientRect().top > window.innerHeight*.4){
+    actual.classList.remove('actual'); $('navcat').scrollTo({left:0, behavior:'smooth'});
+  }
+}, {passive:true});
 
 render(); aplicarFiltro();
 /* Enlace directo a un producto: se abre la ficha y "atrás" vuelve al menú. */

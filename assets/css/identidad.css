@@ -70,3 +70,20 @@ html[data-estilo="capitulos"]:not([data-contraste="alto"]) .buscador{background:
 
 /* Pie con el sello */
 html[data-estilo="capitulos"] footer svg.sello-pie{position:static}
+
+/* Acabado (2026-12-28). */
+::selection{background:#C6A57B; color:#1E2A1B}
+input,textarea{caret-color:#8B2F2F}
+html[data-estilo="capitulos"] .destacados h2{text-wrap:balance}
+@media (min-width:768px){
+  /* flechas a la altura del título: antes tapaban la etiqueta de la primera y la última tarjeta */
+  html[data-estilo="capitulos"] .car-flecha{top:46px; transform:none}
+  html[data-estilo="capitulos"] .car-flecha.prev{left:auto; right:82px}
+  html[data-estilo="capitulos"] .car-flecha.next{right:40px}
+  html[data-estilo="capitulos"] .car-flecha:active{transform:scale(.92)}
+}
+@media (min-width:900px){
+  html[data-estilo="capitulos"] .hero-texto{padding-inline:40px}
+  html[data-estilo="capitulos"] .navcat{padding-left:40px}
+  html[data-estilo="capitulos"] .carrusel{scroll-padding-inline:40px}
+}

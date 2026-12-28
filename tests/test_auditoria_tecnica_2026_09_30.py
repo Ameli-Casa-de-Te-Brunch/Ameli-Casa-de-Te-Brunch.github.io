@@ -123,12 +123,14 @@ class TestCarruselEstadoCoherenteSinScroll(unittest.TestCase):
     def test_mobile_conserva_drag_y_recalculo_en_scroll(self):
         """En mobile scrollWidth siempre es mayor que clientWidth con
         estas tarjetas, así que sinScroll da false y el indicador se
-        recalcula normalmente -- el listener de scroll (que dispara el
-        recálculo) y el arrastre táctil nativo (touch-action:pan-y en
-        .carrusel, sin cambios en esta ronda) siguen intactos."""
+        recalcula normalmente. El arrastre con el dedo es el scroll nativo
+        de .carrusel: cualquier touch-action que no permita el eje X lo
+        anula (pasó con pan-y hasta 2026-12-28)."""
         self.assertIn("car.addEventListener('scroll'", self.js)
         self.assertIn("actualizarEstadoCarrusel(); ticking=false;", self.js)
-        self.assertIn("touch-action:pan-y", self.css)
+        regla = re.search(r"^\.carrusel\{[^}]*\}", self.css, re.M).group()
+        self.assertIn("overflow-x:auto", regla)
+        self.assertNotIn("touch-action", regla)
 
     def test_recalcula_en_resize_para_cruzar_el_limite_768px_en_vivo(self):
         self.assertIn("window.addEventListener('resize'", self.js)

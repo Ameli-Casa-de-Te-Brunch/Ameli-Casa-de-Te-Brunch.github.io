@@ -108,14 +108,15 @@ body{font-family:'Karla',sans-serif;background:var(--blanco);color:var(--tinta);
   .langs-menu{transform:scale(.95);opacity:0}
 }
 .langs-menu button{display:flex;width:100%;align-items:center;gap:8px;text-align:left;background:none;border:none;color:var(--tinta);font-family:'Karla',sans-serif;font-size:calc(14px * var(--afs,1));padding:10px 12px;border-radius:9px;cursor:pointer;min-height:48px}
-.langs-menu button:hover,.langs-menu button:focus-visible{background:var(--crema)}
+.langs-menu button:focus-visible{background:var(--crema)}
+@media (hover:hover) and (pointer:fine){ .langs-menu button:hover{background:var(--crema)} }
 .langs-menu button[aria-current="true"]{font-weight:700;color:var(--verde-osc)}
 .langs-menu button[aria-current="true"]::after{content:'✓';margin-left:auto;color:var(--verde)}
 
-.aviso-alergias{margin:18px 16px 0;padding:12px 16px;background:var(--stc-bg);border:1px solid var(--stc-border);border-radius:12px;color:var(--stc-color);font-size:calc(13px * var(--afs,1));text-align:center;line-height:1.5}
+.aviso-alergias{margin:18px 20px 0;padding:12px 16px;background:var(--stc-bg);border:1px solid var(--stc-border);border-radius:12px;color:var(--stc-color);font-size:calc(13px * var(--afs,1));text-align:center;line-height:1.5}
 .aviso-alergias a{color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:2px}
 
-.buscador{margin:14px 16px 0;position:relative;display:flex;align-items:center;gap:8px;background:var(--blanco);border:1.5px solid var(--verde-suave);border-radius:999px;padding:0 8px 0 14px}
+.buscador{margin:14px 20px 0;position:relative;display:flex;align-items:center;gap:8px;background:var(--blanco);border:1.5px solid var(--verde-suave);border-radius:999px;padding:0 8px 0 14px}
 .buscador:focus-within{border-color:var(--verde);box-shadow:0 0 0 3px rgba(91,110,74,.22)}
 .buscador svg{flex-shrink:0;color:var(--texto-sec)}
 /* 16px, no 14px: piso de iOS Safari -- un <input> con texto por debajo
@@ -172,11 +173,9 @@ body{font-family:'Karla',sans-serif;background:var(--blanco);color:var(--tinta);
 .destacados{padding:26px 0 6px;position:relative}
 .eyebrow{padding:0 20px;font-size:calc(11px * var(--afs,1));font-weight:700;text-transform:uppercase;color:var(--verde-osc)}
 .destacados h2{padding:2px 20px 0;font-family:'Cormorant Garamond',serif;font-weight:500;color:var(--verde-osc)}
-/* touch-action:pan-y -- el gesto horizontal (arrastre propio + scroll-
-   snap nativo) lo maneja este elemento; el navegador se queda con el
-   pan vertical, así que un swipe diagonal no queda ambiguo entre
-   "mover el carrusel" y "scrollear la página". */
-.carrusel{display:flex;gap:14px;overflow-x:auto;padding:16px 20px 10px;scroll-snap-type:x mandatory;scrollbar-width:none;cursor:grab;user-select:none;touch-action:pan-y}
+/* Sin touch-action: el carrusel es un scroll nativo y con pan-y el dedo no podía
+   moverlo de costado (2026-12-28). El navegador distingue solo los dos gestos. */
+.carrusel{display:flex;gap:14px;overflow-x:auto;padding:16px 20px 10px;scroll-snap-type:x mandatory;scroll-padding-inline:20px;scrollbar-width:none;cursor:grab;user-select:none}
 .carrusel.arrastrando{cursor:grabbing;scroll-snap-type:none}
 .carrusel::-webkit-scrollbar{display:none}
 .dcard{flex:0 0 78%;scroll-snap-align:start;background:var(--crema);border-radius:var(--radio);border:1px solid var(--linea-suave);overflow:hidden;position:relative;cursor:pointer;transition:transform .12s ease}
@@ -225,7 +224,7 @@ body{font-family:'Karla',sans-serif;background:var(--blanco);color:var(--tinta);
   .car-flecha:active{transform:translateY(-50%) scale(.92)}
 }
 @media(min-width:768px) and (hover:hover) and (pointer:fine){
-  .car-flecha:hover{border-color:var(--verde)}
+  @media (hover:hover) and (pointer:fine){ .car-flecha:hover{border-color:var(--verde)} }
 }
 /* Estado deshabilitado real (auditoría 2026-09-30): cuando el carrusel
    no tiene nada para desplazar (scrollWidth<=clientWidth, ver
@@ -394,7 +393,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--marron);outline-off
 .a11y-reset{margin-top:8px;min-height:48px;width:100%;border-radius:999px;border:1.5px solid var(--linea-suave);background:none;color:var(--texto-sec);cursor:pointer;font-family:'Karla',sans-serif;font-weight:700;font-size:calc(13.5px * var(--afs,1));touch-action:manipulation;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;transition:border-color .2s ease,color .2s ease}
 .a11y-reset:active{transform:scale(.97)}
 @media (hover:hover) and (pointer:fine){
-  .a11y-reset:hover{border-color:var(--marron);color:var(--marron)}
+  @media (hover:hover) and (pointer:fine){ .a11y-reset:hover{border-color:var(--marron);color:var(--marron)} }
 }
 
 /* alto contraste: texto secundario pasa a full-tinta, se saca ruido decorativo de bajo contraste */
@@ -497,7 +496,7 @@ html[data-lectura="simple"] .prod p{line-height:1.85}
 
 /* Aviso del día (cierres, horarios especiales y avisos del calendario; lo
    escribe assets/js/agenda.js). Vacío = oculto. */
-.aviso-dia{max-width:480px;margin:12px 16px 0;padding:10px 14px;border:1px solid var(--linea);border-radius:var(--radius-md);background:var(--crema);color:var(--verde-osc);font-size:calc(14px * var(--afs,1));line-height:1.45;text-align:center}
+.aviso-dia{max-width:480px;margin:12px 20px 0;padding:10px 14px;border:1px solid var(--linea);border-radius:var(--radius-md);background:var(--crema);color:var(--verde-osc);font-size:calc(14px * var(--afs,1));line-height:1.45;text-align:center}
 .aviso-dia[hidden]{display:none}
 @keyframes aviso-entra{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
 .aviso-dia:not([hidden]){animation:aviso-entra 240ms var(--ease-out) both}
@@ -541,7 +540,7 @@ html[data-lectura="simple"] .prod p{line-height:1.85}
 .topbar-ctrl .a11y-btn{padding:0; width:48px; justify-content:center}
 @media (hover:hover) and (pointer:fine){
   .topbar-ctrl .langs-btn:hover,
-  .topbar-ctrl .a11y-btn:hover{border-color:var(--blanco)}
+  @media (hover:hover) and (pointer:fine){ .topbar-ctrl .a11y-btn:hover{border-color:var(--blanco)} }
 }
 .header-menu{
   min-height:48px; display:inline-flex; align-items:center; padding:0 17px;
@@ -629,7 +628,8 @@ footer::after{
   font-weight:700; font-size:calc(14px * var(--afs,1)); text-decoration:none;
   touch-action:manipulation; transition:transform 120ms var(--ease-out), background .2s ease;
 }
-.campana-cta:hover,.campana-cta:focus-visible{background:var(--blanco)}
+.campana-cta:focus-visible{background:var(--blanco)}
+@media (hover:hover) and (pointer:fine){ .campana-cta:hover{background:var(--blanco)} }
 .campana-cta:active{transform:scale(.97)}
 @media (min-width:900px){ .campana{margin:20px 40px 0} }
 
@@ -768,3 +768,11 @@ html[data-afs="1.3"] .lista,html[data-afs="2"] .lista{grid-template-columns:1fr}
 section.cat h3.sub-cat{font-family:'Cormorant Garamond',serif;font-size:calc(21px * var(--afs,1));font-weight:600;color:var(--verde-osc);margin:0 0 10px;padding-bottom:4px;border-bottom:1px solid rgba(83,96,57,.18)}
 .grupo > p.desc-cat{margin:-4px 0 10px}
 #contenido-menu.buscando .grupo:not(:has(.prod:not(.oculto))){display:none}
+
+/* Sentirse nativo (2026-12-28): sin demora de doble toque, sin selección al mantener
+   apretado un control, y la pulsación se ve al instante (sin el retardo de la entrada). */
+:where(a, button, summary, input, label, .prod, .dcard){touch-action:manipulation}
+:where(button, summary, .a11y-switch, .prod){user-select:none; -webkit-user-select:none; -webkit-touch-callout:none}
+.prod:active{transition-delay:0ms}
+.a11y-opts button:active,.a11y-cerrar:active,.car-auto:active,.langs-menu button:active{transform:scale(.97)}
+.a11y-switch:active{opacity:.7}
